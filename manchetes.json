@@ -1,6 +1,6 @@
 {
- "sites": 76,
- "manchetesEm": "2026-12-30T03:02:15.191Z",
+ "sites": 70,
+ "manchetesEm": "2026-12-30T03:07:48.098Z",
  "manchetes": [
   {
    "t": "Concurso em Campo Limpo de Goiás abre 105 vagas",
@@ -82,16 +82,6 @@
    ],
    "u": "https://folhadobico.com.br/tocantinopolis-mulher-relata-ter-levado-soco-no-rosto-e-ex-companheiro-e-preso/?utm_source=rss&utm_medium=rss&utm_campaign=tocantinopolis-mulher-relata-ter-levado-soco-no-rosto-e-ex-companheiro-e-preso",
    "q": "2026-12-29T13:20:46.000Z",
-   "r": 1,
-   "perto": 1
-  },
-  {
-   "t": "Estado, Palmas, Araguaína e Gurupi decretam ponto facultativo na véspera de Ano Novo; veja como fica o serviço público",
-   "v": [
-    "Cleber Toledo"
-   ],
-   "u": "https://clebertoledo.com.br/tocantins/estado-palmas-araguaina-e-gurupi-decretam-ponto-facultativo-na-vespera-de-ano-novo-veja-como-fica-o-servico-publico/",
-   "q": "2026-12-28T11:19:35.000Z",
    "r": 1,
    "perto": 1
   },
@@ -181,18 +171,6 @@
    "r": 5
   },
   {
-   "t": "Prazo para negociar dívidas de energia com condições especiais termina nesta quinta-feira (31) no Tocantins",
-   "v": [
-    "Bico 24 Horas",
-    "Gazeta do Cerrado",
-    "Surgiu",
-    "Cleber Toledo"
-   ],
-   "u": "https://bico24horas.com.br/cidades/prazo-para-negociar-dividas-de-energia-com-condicoes-especiais-termina-nesta-quinta-feira-31-no-tocantins/",
-   "q": "2026-12-29T18:54:08.000Z",
-   "r": 4
-  },
-  {
    "t": "ARAGUATINS: Justiça suspende eleição da Mesa Diretora e barra posse de Weudys Dias",
    "v": [
     "Folha do Bico",
@@ -204,25 +182,14 @@
    "r": 3
   },
   {
-   "t": "Polícia Civil procura homem suspeito de tentar matar jovem com 15 golpes de faca em Gurupi",
+   "t": "MPMA ajuíza ações para cobrar reformas em escolas e regularização da merenda em Cajari",
    "v": [
-    "Bico 24 Horas",
-    "Portal Benício",
-    "Gazeta do Cerrado"
+    "John Cutrim",
+    "Blog do Minard",
+    "MPMA"
    ],
-   "u": "https://bico24horas.com.br/policial/policia-civil-procura-homem-suspeito-de-tentar-matar-jovem-com-15-golpes-de-faca-em-gurupi/",
-   "q": "2026-12-29T22:58:27.000Z",
-   "r": 3
-  },
-  {
-   "t": "Posse de Vicentinho Jr terá megastructure na Praça dos Girassóis com foco em sustentabilidade",
-   "v": [
-    "Portal do Amaral",
-    "Bico 24 Horas",
-    "Surgiu"
-   ],
-   "u": "https://portaldoamaral.com.br/posse-de-vicentinho-jr-tera-megastructure-na-praca-dos-girassois-com-foco-em-sustentabilidade/",
-   "q": "2026-12-29T22:47:53.000Z",
+   "u": "https://johncutrim.com.br/mpma-ajuiza-acoes-para-cobrar-reformas-em-escolas-e-regularizacao-da-merenda-em-cajari/?utm_source=rss&utm_medium=rss&utm_campaign=mpma-ajuiza-acoes-para-cobrar-reformas-em-escolas-e-regularizacao-da-merenda-em-cajari",
+   "q": "2026-12-29T19:50:52.000Z",
    "r": 3
   },
   {
@@ -234,6 +201,17 @@
    ],
    "u": "https://imirante.com/noticias/sao-jose-de-ribamar/2026/12/29/menino-morre-apos-afogamento-piscina-condominio-jose-ribamar",
    "q": "2026-12-29T19:10:00.000Z",
+   "r": 3
+  },
+  {
+   "t": "Prazo para negociar dívidas de energia com condições especiais termina nesta quinta-feira (31) no Tocantins",
+   "v": [
+    "Bico 24 Horas",
+    "Gazeta do Cerrado",
+    "Surgiu"
+   ],
+   "u": "https://bico24horas.com.br/cidades/prazo-para-negociar-dividas-de-energia-com-condicoes-especiais-termina-nesta-quinta-feira-31-no-tocantins/",
+   "q": "2026-12-29T18:54:08.000Z",
    "r": 3
   },
   {
@@ -270,6 +248,17 @@
    "r": 3
   },
   {
+   "t": "MP recorre da decisão que suspendeu reajuste do subsídio do transporte coletivo de São Luís",
+   "v": [
+    "Clodoaldo Corrêa",
+    "Diego Emir",
+    "MPMA"
+   ],
+   "u": "https://clodoaldocorrea.com.br/2026/12/mp-recorre-da-decisao-que-suspendeu-reajuste-do-subsidio-do-transporte-coletivo-de-sao-luis/",
+   "q": "2026-12-28T22:20:13.000Z",
+   "r": 3
+  },
+  {
    "t": "Gás de cozinha sobe 10,23% no Maranhão e registra maior alta do país",
    "v": [
     "Imirante",
@@ -277,16 +266,6 @@
    ],
    "u": "https://imirante.com/noticias/maranhao/2026/12/29/gas-cozinha-sobe-1023-registra-maior-alta-pais",
    "q": "2026-12-30T01:06:00.000Z",
-   "r": 2
-  },
-  {
-   "t": "Dois jovens de 18 anos são detidos por suspeita de matar homem de 43 anos em Chapada de Areia (TO)",
-   "v": [
-    "Surgiu",
-    "Portal Benício"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/dois-jovens-de-18-anos-sao-detidos-por-suspeita-de-matar-homem-de-43-anos-em-chapada-de-areia-to/",
-   "q": "2026-12-30T00:31:41.000Z",
    "r": 2
   },
   {
@@ -310,6 +289,16 @@
    "r": 2
   },
   {
+   "t": "Polícia Civil procura homem suspeito de tentar matar jovem com 15 golpes de faca em Gurupi",
+   "v": [
+    "Bico 24 Horas",
+    "Gazeta do Cerrado"
+   ],
+   "u": "https://bico24horas.com.br/policial/policia-civil-procura-homem-suspeito-de-tentar-matar-jovem-com-15-golpes-de-faca-em-gurupi/",
+   "q": "2026-12-29T22:58:27.000Z",
+   "r": 2
+  },
+  {
    "t": "Anvisa manda recolher lote de água Indaiá",
    "v": [
     "Jornal Pequeno",
@@ -317,6 +306,16 @@
    ],
    "u": "https://jornalpequeno.com.br/2026/12/29/anvisa-manda-recolher-lote-de-agua-indaia/",
    "q": "2026-12-29T22:24:06.000Z",
+   "r": 2
+  },
+  {
+   "t": "Posse de Vicentinho Jr contará com estrutura completa e sustentável na Praça dos Girassóis, em Palmas",
+   "v": [
+    "Bico 24 Horas",
+    "Surgiu"
+   ],
+   "u": "https://bico24horas.com.br/estado/posse-de-vicentinho-jr-contara-com-estrutura-completa-e-sustentavel-na-praca-dos-girassois-em-palmas/",
+   "q": "2026-12-29T22:15:48.000Z",
    "r": 2
   },
   {
@@ -360,6 +359,16 @@
    "r": 2
   },
   {
+   "t": "Pipes atribui paralisação de balsa em Araguacema à falta de autorização da SPU; ATR contesta informação e cobra esclarecimentos",
+   "v": [
+    "Cleber Toledo",
+    "Gazeta do Cerrado"
+   ],
+   "u": "https://clebertoledo.com.br/tocantins/pipes-atribui-paralisacao-de-balsa-em-araguacema-a-falta-de-autorizacao-da-spu-atr-contesta-informacao-e-cobra-esclarecimentos/",
+   "q": "2026-12-29T20:17:31.000Z",
+   "r": 2
+  },
+  {
    "t": "Vila Galé Collection Ópera São Luís estreia no Réveillon com 100% de ocupação",
    "v": [
     "O Imparcial",
@@ -367,26 +376,6 @@
    ],
    "u": "https://oimparcial.com.br/noticias/2026/12/vila-gale-collection-opera-sao-luis-estreia-no-reveillon-com-100-de-ocupacao/",
    "q": "2026-12-29T20:01:16.000Z",
-   "r": 2
-  },
-  {
-   "t": "MPMA ajuíza ações para cobrar reformas em escolas e regularização da merenda em Cajari",
-   "v": [
-    "John Cutrim",
-    "Blog do Minard"
-   ],
-   "u": "https://johncutrim.com.br/mpma-ajuiza-acoes-para-cobrar-reformas-em-escolas-e-regularizacao-da-merenda-em-cajari/?utm_source=rss&utm_medium=rss&utm_campaign=mpma-ajuiza-acoes-para-cobrar-reformas-em-escolas-e-regularizacao-da-merenda-em-cajari",
-   "q": "2026-12-29T19:50:52.000Z",
-   "r": 2
-  },
-  {
-   "t": "Rússia e China condenam ataque a Cuba, e EUA defendem ação de Trump na ONU",
-   "v": [
-    "Jornal Opção Tocantins",
-    "Cleber Toledo"
-   ],
-   "u": "https://www.jornalopcao.com.br/ultimas-noticias/russia-e-china-condenam-ataque-a-cuba-e-eua-defendem-acao-de-trump-na-onu-908637/",
-   "q": "2026-12-29T19:09:22.000Z",
    "r": 2
   },
   {
@@ -457,16 +446,6 @@
    ],
    "u": "https://oimparcial.com.br/noticias/2026/12/justica-mantem-preso-motorista-que-atropelou-mulher-na-litoranea/",
    "q": "2026-12-29T15:57:35.000Z",
-   "r": 2
-  },
-  {
-   "t": "Conselho de Segurança da ONU se reúne em emergência sobre ataque dos EUA a Cuba",
-   "v": [
-    "O Imparcial",
-    "Portal Benício"
-   ],
-   "u": "https://oimparcial.com.br/noticias/2026/12/conselho-de-seguranca-da-onu-se-reune-em-emergencia-sobre-ataque-dos-eua-a-cuba/",
-   "q": "2026-12-29T15:56:02.000Z",
    "r": 2
   },
   {
@@ -550,16 +529,6 @@
    "r": 2
   },
   {
-   "t": "MP recorre da decisão que suspendeu reajuste do subsídio do transporte coletivo de São Luís",
-   "v": [
-    "Clodoaldo Corrêa",
-    "Diego Emir"
-   ],
-   "u": "https://clodoaldocorrea.com.br/2026/12/mp-recorre-da-decisao-que-suspendeu-reajuste-do-subsidio-do-transporte-coletivo-de-sao-luis/",
-   "q": "2026-12-28T22:20:13.000Z",
-   "r": 2
-  },
-  {
    "t": "Incêndio atinge prédio de secretarias estaduais em São Luís",
    "v": [
     "Balsas Notícias",
@@ -570,14 +539,13 @@
    "r": 2
   },
   {
-   "t": "Estados Unidos atacam alvos militares em Cuba. Países de esquerda condenam a ofensiva",
+   "t": "Goiânia moderniza semáforos para dar prioridade aos ônibus",
    "v": [
-    "Portal Benício",
-    "Cleber Toledo"
+    "Jornal Opção Tocantins"
    ],
-   "u": "https://www.portalbenicio.com.br/estados-unidos-atacam-alvos-militares-em-cuba-paises-de-esquerda-condenaram-a-ofensiva/",
-   "q": "2026-12-28T13:07:39.000Z",
-   "r": 2
+   "u": "https://www.jornalopcao.com.br/publieditorial/goiania-moderniza-semaforos-para-dar-prioridade-aos-onibus-3-908535/",
+   "q": "2026-12-30T03:00:00.000Z",
+   "r": 1
   },
   {
    "t": "AUGUSTINÓPOLIS: Idoso morre à espera de UTI no HRAUG. Empresa suspendeu atendimentos por falta de pagamentos",
@@ -605,6 +573,15 @@
    ],
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/policia-jogos-de-azar-bar.ghtml",
    "q": "2026-12-30T00:33:02.000Z",
+   "r": 1
+  },
+  {
+   "t": "Dois jovens de 18 anos são detidos por suspeita de matar homem de 43 anos em Chapada de Areia (TO)",
+   "v": [
+    "Surgiu"
+   ],
+   "u": "https://surgiu.com.br/2026/12/29/dois-jovens-de-18-anos-sao-detidos-por-suspeita-de-matar-homem-de-43-anos-em-chapada-de-areia-to/",
+   "q": "2026-12-30T00:31:41.000Z",
    "r": 1
   },
   {
@@ -687,6 +664,15 @@
    ],
    "u": "https://oimparcial.com.br/saude/2026/12/check-up-de-fim-e-inicio-de-ano-reforca-a-importancia-dos-cuidados-preventivos-com-a-saude/",
    "q": "2026-12-29T23:02:02.000Z",
+   "r": 1
+  },
+  {
+   "t": "Villa do Vinho reforça estoque para o Réveillon e oferece compra consignada de bebidas",
+   "v": [
+    "O Imparcial"
+   ],
+   "u": "https://oimparcial.com.br/noticias/2026/12/villa-do-vinho-reforca-estoque-para-o-reveillon-e-oferece-compra-consignada-de-bebidas/",
+   "q": "2026-12-29T22:48:12.000Z",
    "r": 1
   },
   {
@@ -987,6 +973,15 @@
    "r": 1
   },
   {
+   "t": "Vanderson Curika e Leila Rocha disputam Prefeitura de Barrolândia em eleição suplementar no dia 14 de fevereiro",
+   "v": [
+    "Cleber Toledo"
+   ],
+   "u": "https://clebertoledo.com.br/politica/vanderson-curika-e-leila-rocha-disputam-prefeitura-de-barrolandia-em-eleicao-suplementar-no-dia-14-de-fevereiro/",
+   "q": "2026-12-29T20:19:54.000Z",
+   "r": 1
+  },
+  {
    "t": "Retrospectiva 2026: Secult leva atividades culturais a municípios do Bico do Papagaio",
    "v": [
     "Bico 24 Horas"
@@ -1020,15 +1015,6 @@
    ],
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/29/onibus-para-mosqueiro-tem-reforco-no-feriado-de-ano-novo-em-belem-veja-horarios.ghtml",
    "q": "2026-12-29T19:49:33.000Z",
-   "r": 1
-  },
-  {
-   "t": "ATR dá 24 horas à Pipes para explicar paralisação da balsa de Araguacema e estuda operação emergencial para evitar novo colapso em Caseara",
-   "v": [
-    "Gazeta do Cerrado"
-   ],
-   "u": "https://gazetadocerrado.com.br/tocantins/atr-da-24-horas-a-pipes-para-explicar-paralisacao-da-balsa-de-araguacema-e-estuda-operacao-emergencial-para-evitar-novo-colapso-em-caseara/",
-   "q": "2026-12-29T19:39:48.000Z",
    "r": 1
   },
   {
@@ -1074,6 +1060,15 @@
    ],
    "u": "https://marrapa.com/2026/12/29/nomes-educadores-fisicos-folha-secreta-camara-sao-luis/",
    "q": "2026-12-29T19:06:31.000Z",
+   "r": 1
+  },
+  {
+   "t": "Seciju formaliza doação de 60 pistolas e 180 carregadores à Guarda Metropolitana em solenidade com governador Wanderlei e prefeito Eduardo",
+   "v": [
+    "Cleber Toledo"
+   ],
+   "u": "https://clebertoledo.com.br/tocantins/seciju-formaliza-doacao-de-60-pistolas-e-180-carregadores-a-guarda-metropolitana-em-solenidade-com-governador-wanderlei-e-prefeito-eduardo/",
+   "q": "2026-12-29T18:49:23.000Z",
    "r": 1
   },
   {
@@ -1167,25 +1162,25 @@
    "r": 1
   },
   {
-   "t": "Condutor de lancha é preso após acidente que deixou Diógenes desaparecido e familiares do goleiro mortos",
+   "t": "Mãe, filho do goleiro Diógenes e babá morrem em acidente em Búzios, no RJ",
    "v": [
+    "Jovem Pan",
     "Terra",
     "CartaCapital",
-    "CNN Brasil",
-    "Hugo Gloss",
-    "G1"
+    "G1",
+    "CNN Brasil"
    ],
-   "u": "https://www.terra.com.br/esportes/santos/condutor-de-lancha-e-preso-apos-acidente-que-deixou-diogenes-desaparecido-e-familiares-do-goleiro-mortos,1d78ca2b77b2b1b2557f6e38b21dc780gpiwlbqv.html",
-   "q": "2026-12-30T02:58:31.000Z",
-   "r": 14,
+   "u": "https://jovempan.com.br/brasil/mae-filho-do-goleiro-diogenes-e-baba-morrem-em-acidente-em-buzios-no-rj/",
+   "q": "2026-12-30T03:06:10.000Z",
+   "r": 13,
    "a": "Brasil"
   },
   {
    "t": "Trump faz encontro esvaziado com aliados do Escudo das Américas após ataque a Cuba",
    "v": [
     "Folha",
-    "Metrópoles",
     "UOL",
+    "Metrópoles",
     "Gazeta do Povo",
     "Brasil de Fato"
    ],
@@ -1199,9 +1194,9 @@
    "v": [
     "Gazeta do Povo",
     "Canal Rural",
-    "Exame",
     "Brasil de Fato",
-    "Agência Brasil"
+    "Agência Brasil",
+    "Exame"
    ],
    "u": "https://www.gazetadopovo.com.br/economia/governo-lula-aciona-lei-da-reciprocidade-contra-restricoes-da-uniao-europeia-a-carne-brasileira/",
    "q": "2026-12-30T02:06:52.000Z",
@@ -1229,11 +1224,25 @@
     "Veja",
     "CNN Brasil",
     "Congresso em Foco",
-    "Exame"
+    "G1 Política"
    ],
    "u": "https://www.gazetadopovo.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/",
    "q": "2026-12-30T00:27:18.000Z",
    "r": 6,
+   "a": "Brasil"
+  },
+  {
+   "t": "São Paulo pode registrar 38°C nesta quarta-feira e bater recorde histórico de calor em dezembro",
+   "v": [
+    "G1",
+    "Poder360",
+    "Veja",
+    "Olhar Digital",
+    "Exame"
+   ],
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/sao-paulo-pode-registrar-38c-nesta-quarta-feira-e-bater-recorde-historico-de-calor-em-dezembro.ghtml",
+   "q": "2026-12-30T03:00:00.000Z",
+   "r": 5,
    "a": "Brasil"
   },
   {
@@ -1279,6 +1288,20 @@
    "a": "Brasil"
   },
   {
+   "t": "Neymar faz apelo por goleiro do Santos desaparecido: “Tu é forte”",
+   "v": [
+    "Gazeta Esportiva",
+    "G1",
+    "ge",
+    "Metrópoles",
+    "CNN Brasil"
+   ],
+   "u": "https://www.gazetaesportiva.com/times/santos/neymar-publica-mensagens-de-apoio-a-diogenes-apos-acidente-de-lancha/",
+   "q": "2026-12-30T02:20:17.000Z",
+   "r": 4,
+   "a": "Brasil"
+  },
+  {
    "t": "Água Indaiá: saiba o que fazer se comprou garrafas de 500 ml do lote barrado pela Anvisa",
    "v": [
     "Veja",
@@ -1292,26 +1315,13 @@
    "a": "Brasil"
   },
   {
-   "t": "Com 37,2°C, São Paulo iguala recorde de calor para dezembro",
-   "v": [
-    "Poder360",
-    "Exame",
-    "Veja",
-    "Olhar Digital"
-   ],
-   "u": "https://www.poder360.com.br/poder-brasil/com-372c-sao-paulo-iguala-recorde-de-calor-para-dezembro/",
-   "q": "2026-12-30T00:44:26.000Z",
-   "r": 4,
-   "a": "Brasil"
-  },
-  {
    "t": "Dois homens morrem após mal súbito durante onda de calor em praia de Búzios (RJ)",
    "v": [
     "ICL Notícias",
-    "G1",
     "G1 Saúde",
     "CNN Brasil",
-    "O Globo"
+    "O Globo",
+    "Brasil de Fato"
    ],
    "u": "https://iclnoticias.com.br/2-homens-morrem-mal-subito-onda-calor-buzios-rj/",
    "q": "2026-12-30T00:00:51.000Z",
@@ -1332,15 +1342,15 @@
    "a": "Brasil"
   },
   {
-   "t": "Dezoito senadores democratas exigem que Trump interrompa ações militares contra Cuba",
+   "t": "Agressão dos Estados Unidos a Cuba divide governos da América Latina na ONU",
    "v": [
-    "Jovem Pan",
-    "Folha",
-    "Exame",
-    "CNN Brasil"
+    "Brasil de Fato",
+    "Agência Brasil",
+    "Gazeta do Povo",
+    "Exame"
    ],
-   "u": "https://jovempan.com.br/colunistas/eliseu-caetano/dezoito-senadores-democratas-exigem-que-trump-interrompa-acoes-militares-contra-cuba/",
-   "q": "2026-12-29T23:03:23.000Z",
+   "u": "https://www.brasildefato.com.br/2026/12/29/agressao-dos-estados-unidos-a-cuba-divide-governos-da-america-latina-na-onu/",
+   "q": "2026-12-29T21:08:43.000Z",
    "r": 4,
    "a": "Brasil"
   },
@@ -1355,6 +1365,31 @@
    "u": "https://veja.abril.com.br/esporte/neymar-e-pai-de-cinco-nasce-mariah-terceira-filha-do-jogador-com-bruna-biancardi/",
    "q": "2026-12-29T21:07:19.000Z",
    "r": 4,
+   "a": "Brasil"
+  },
+  {
+   "t": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
+   "v": [
+    "G1",
+    "G1 Economia",
+    "Folha",
+    "UOL"
+   ],
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
+   "q": "2026-12-30T03:00:01.000Z",
+   "r": 3,
+   "a": "Brasil"
+  },
+  {
+   "t": "Vigilância Sanitária interdita casa de repouso onde incêndio matou duas idosas na Zona Leste de SP",
+   "v": [
+    "O Globo",
+    "CNN Brasil",
+    "Correio Braziliense"
+   ],
+   "u": "https://oglobo.globo.com/brasil/noticia/2026/12/29/vigilancia-sanitaria-interdita-casa-de-repouso-onde-incendio-matou-duas-idosas-na-zona-leste-de-sp.ghtml",
+   "q": "2026-12-30T01:56:52.000Z",
+   "r": 3,
    "a": "Brasil"
   },
   {
@@ -1394,14 +1429,14 @@
    "a": "Brasil"
   },
   {
-   "t": "Ataque a Cuba escancarou 'fragmentação ideológica' na América Latina, diz pesquisadora",
+   "t": "Democratas têm poucas opções para deter rapidamente ofensiva de Trump contra Cuba",
    "v": [
-    "Exame",
-    "Brasil de Fato",
-    "Agência Brasil"
+    "Folha",
+    "CNN Brasil",
+    "Exame"
    ],
-   "u": "https://exame.com/mundo/ataque-a-cuba-escancarou-fragmentacao-ideologica-na-america-latina-diz-pesquisadora/",
-   "q": "2026-12-29T22:20:41.000Z",
+   "u": "https://www1.folha.uol.com.br/mundo/2026/12/democratas-tem-poucas-opcoes-para-deter-rapidamente-ofensiva-de-trump-contra-cuba.shtml",
+   "q": "2026-12-29T22:56:00.000Z",
    "r": 3,
    "a": "Brasil"
   },
@@ -1415,6 +1450,52 @@
    "u": "https://www.gazetadopovo.com.br/republica/lula-entrega-a-luciana-santos-do-pcdob-ministerio-que-ofereceu-ao-podemos/",
    "q": "2026-12-29T18:35:01.000Z",
    "r": 3,
+   "a": "Brasil"
+  },
+  {
+   "t": "Ciclone deve provocar chuvas intensas no Sul nesta quarta, e onda de calor se estende até janeiro; veja a previsão",
+   "v": [
+    "G1",
+    "Exame"
+   ],
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/30/ciclone-deve-provocar-chuvas-intensas-no-sul-nesta-quarta-e-onda-de-calor-se-estende-ate-janeiro-veja-a-previsao.ghtml",
+   "q": "2026-12-30T03:00:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "EUA flexibilizam restrições a voos sobre Cuba, mas interrupções seguem",
+   "v": [
+    "G1",
+    "Gazeta do Povo"
+   ],
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-flexibilizam-restricoes-a-voos-sobre-cuba-mas-interrupcoes-seguem.ghtml",
+   "q": "2026-12-30T03:00:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Calendário 2027: governo divulga lista de feriados e pontos facultativos; veja datas",
+   "v": [
+    "G1",
+    "O Globo",
+    "Exame"
+   ],
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/calendario-2027-governo-divulga-lista-de-feriados-e-pontos-facultativos-veja-datas.ghtml",
+   "q": "2026-12-30T03:00:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
+   "v": [
+    "G1",
+    "G1 Economia",
+    "Folha"
+   ],
+   "u": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
+   "q": "2026-12-30T03:00:00.000Z",
+   "r": 2,
    "a": "Brasil"
   },
   {
@@ -1462,18 +1543,6 @@
    "a": "Brasil"
   },
   {
-   "t": "Neymar faz apelo por goleiro do Santos desaparecido: “Tu é forte”",
-   "v": [
-    "Gazeta Esportiva",
-    "G1",
-    "ge"
-   ],
-   "u": "https://www.gazetaesportiva.com/times/santos/neymar-publica-mensagens-de-apoio-a-diogenes-apos-acidente-de-lancha/",
-   "q": "2026-12-30T02:20:17.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
    "t": "Trump: paciência dos EUA com ditadura cubana ‘não é ilimitada’",
    "v": [
     "Revista Oeste",
@@ -1492,17 +1561,6 @@
    ],
    "u": "https://www.metropoles.com/esportes/aparece-meu-parceiro-implora-neymar-apos-desaparecimento-de-diogenes",
    "q": "2026-12-30T02:06:11.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Lei antidesmatamento da Europa começa a valer sob impasse no rastreamento do agro brasileiro",
-   "v": [
-    "Folha",
-    "UOL"
-   ],
-   "u": "https://c-level.folha.uol.com.br/agro/2026/12/lei-antidesmatamento-da-europa-comeca-a-valer-sob-impasse-no-rastreamento-do-agro-brasileiro.shtml",
-   "q": "2026-12-30T02:00:00.000Z",
    "r": 2,
    "a": "Brasil"
   },
@@ -1547,17 +1605,6 @@
    ],
    "u": "https://www1.folha.uol.com.br/cotidiano/2026/12/baixada-santista-vira-polo-de-predios-altos-com-entrega-de-maior-arranha-ceu-de-sp-fora-da-capital.shtml",
    "q": "2026-12-30T02:00:00.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Vigilância Sanitária interdita casa de repouso onde incêndio matou duas idosas na Zona Leste de SP",
-   "v": [
-    "O Globo",
-    "Correio Braziliense"
-   ],
-   "u": "https://oglobo.globo.com/brasil/noticia/2026/12/29/vigilancia-sanitaria-interdita-casa-de-repouso-onde-incendio-matou-duas-idosas-na-zona-leste-de-sp.ghtml",
-   "q": "2026-12-30T01:56:52.000Z",
    "r": 2,
    "a": "Brasil"
   },
@@ -1639,28 +1686,6 @@
    "a": "Brasil"
   },
   {
-   "t": "Imagens mostram o momento do bombardeio dos EUA a Cuba; governo prendeu opositores",
-   "v": [
-    "G1",
-    "Gazeta do Povo"
-   ],
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/imagens-mostram-o-momento-do-bombardeio-dos-eua-a-cuba.ghtml",
-   "q": "2026-12-30T01:04:31.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Quina 7198: duas apostas de MT acertam quatro números e ganham R$ 10,2 mil",
-   "v": [
-    "G1",
-    "Olhar Digital"
-   ],
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/quina-7198-duas-apostas-de-mt-acertam-quatro-numeros-e-ganham-r-102-mil.ghtml",
-   "q": "2026-12-30T01:01:02.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
    "t": "Nunes autoriza R$ 1,4 bilhão a consórcio que vai implantar bonde no centro de SP sem licitação",
    "v": [
     "ICL Notícias",
@@ -1679,20 +1704,6 @@
    ],
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-determina-que-light-restabeleca-luz-na-zona-sul-do-rio-diretor-diz-que-empresa-nao-preparou-sistema-para-onda-de-calor/",
    "q": "2026-12-30T00:49:47.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Contas do Governo Federal fecham novembro com déficit de R$9 bilhões",
-   "v": [
-    "G1",
-    "CNN Brasil",
-    "O Globo",
-    "G1 Política",
-    "G1 Economia"
-   ],
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/contas-do-governo-federal-fecham-novembro-com-deficit-de-r9-bilhoes.ghtml",
-   "q": "2026-12-30T00:41:20.000Z",
    "r": 2,
    "a": "Brasil"
   },
@@ -1770,17 +1781,6 @@
    ],
    "u": "https://www.gazetaesportiva.com/times/santos/veja-fotos-do-goleiro-diogenes-com-a-camisa-do-santos/",
    "q": "2026-12-30T00:15:45.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Braide anuncia mais dois nomes da equipe de governo do Maranhão; veja quem são",
-   "v": [
-    "G1",
-    "Exame"
-   ],
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/29/braide-anuncia-mais-dois-nomes-da-equipe-de-governo-do-maranhao-veja-quem-sao.ghtml",
-   "q": "2026-12-30T00:05:01.000Z",
    "r": 2,
    "a": "Brasil"
   },
@@ -1906,17 +1906,6 @@
    "a": "Brasil"
   },
   {
-   "t": "Governo divulga calendário oficial de feriados nacionais e pontos facultativos em 2027",
-   "v": [
-    "Exame",
-    "O Globo"
-   ],
-   "u": "https://exame.com/brasil/governo-confirma-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027/",
-   "q": "2026-12-29T21:12:23.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
    "t": "Ataque a Cuba durante recesso de fim de ano deixa parlamentares dos EUA com sensação de “déjà vu”",
    "v": [
     "CNN Brasil",
@@ -1946,17 +1935,6 @@
    ],
    "u": "https://www.congressoemfoco.com.br/noticia/132865/cleitinho-protesta-contra-aumento-do-auxilio-moradia-para-senadores",
    "q": "2026-12-29T20:23:49.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Gilmar Mendes relaciona crise humanitária em Cuba ao embargo dos Estados Unidos",
-   "v": [
-    "Gazeta do Povo",
-    "Brasil de Fato"
-   ],
-   "u": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-relaciona-crise-humanitaria-em-cuba-ao-embargo-dos-estados-unidos/",
-   "q": "2026-12-29T20:06:35.000Z",
    "r": 2,
    "a": "Brasil"
   },
@@ -2061,12 +2039,32 @@
    "a": "Brasil"
   },
   {
+   "t": "Os vizinhos exigiram que ela trocasse a cerca por causa dos 10 cães deles, mas se recusaram a pagar: quando voltaram para casa, encontraram um muro de concreto",
+   "v": [
+    "O Antagonista"
+   ],
+   "u": "https://oantagonista.com.br/ladooa/entretenimento/os-vizinhos-exigiram-que-ela-trocasse-a-cerca-por-causa-dos-10-caes-deles-mas-se-recusaram-a-pagar-quando-voltaram-para-casa-encontraram-um-muro-de-concreto/",
+   "q": "2026-12-30T03:03:00.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
    "t": "Composição do Metrô do Recife colide com poste durante manobra em oficina",
    "v": [
     "Terra"
    ],
    "u": "https://www.terra.com.br/noticias/composicao-do-metro-do-recife-colide-com-poste-durante-manobra-em-oficina,7647d2a8d0ba15fc937e5ebfc236bb9949gu5pmq.html",
    "q": "2026-12-30T02:58:28.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Personagem de Charles Dickens ensina o sentido cristão da verdadeira alegria",
+   "v": [
+    "Gazeta do Povo"
+   ],
+   "u": "https://www.gazetadopovo.com.br/ideias/personagem-de-charles-dickens-ensina-o-sentido-cristao-da-verdadeira-alegria/",
+   "q": "2026-12-30T02:56:00.000Z",
    "r": 1,
    "a": "Brasil"
   },
@@ -2192,16 +2190,6 @@
    "a": "Brasil"
   },
   {
-   "t": "Bombeiros mantêm buscas pelo goleiro Diógenes no mar de Búzios com apoio de mergulhadores, motos aquáticas e drone",
-   "v": [
-    "G1"
-   ],
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/29/bombeiros-mantem-buscas-pelo-goleiro-diogenes-no-mar-de-buzios-com-apoio-de-mergulhadores-motos-aquaticas-e-drone.ghtml",
-   "q": "2026-12-30T02:24:38.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
    "t": "Calor deve levar máximas a 38 °C em 11 municípios de São Paulo",
    "v": [
     "Canal Rural"
@@ -2252,12 +2240,62 @@
    "a": "Brasil"
   },
   {
+   "t": "Trump fez um gol de placa",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-fez-um-gol-de-placa.shtml",
+   "q": "2026-12-30T02:00:00.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Trump fez um gol de placa",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-fez-um-gol-de-placa.shtml",
+   "q": "2026-12-30T02:00:00.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
    "t": "Onda de calor: temperatura na capital iguala marca mais alta em 83 anos",
    "v": [
     "Metrópoles"
    ],
    "u": "https://www.metropoles.com/sao-paulo/onda-de-calor-temperatura-na-capital-mais-alta-em-83-anos",
    "q": "2026-12-30T01:59:59.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Duas mulheres são presas suspeitas de maus-tratos contra menino autista de 12 anos no Litoral",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://tnonline.uol.com.br/noticias/parana/duas-mulheres-sao-presas-suspeitas-de-maus-tratos-contra-menino-autista-de-12-anos-no-litoral-1185913",
+   "q": "2026-12-30T01:59:12.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Aviso",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/colunas/joanna-moura/2026/12/aviso.shtml",
+   "q": "2026-12-30T01:59:00.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Ônibus com 39 passageiros pega fogo na BR-101 e todos escapam sem ferimentos",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://tnonline.uol.com.br/noticias/cotidiano/onibus-com-39-passageiros-pega-fogo-na-br-101-e-todos-escapam-sem-ferimentos-1185912",
+   "q": "2026-12-30T01:57:14.000Z",
    "r": 1,
    "a": "Brasil"
   },
@@ -2278,16 +2316,6 @@
    ],
    "u": "https://www.poder360.com.br/poder-internacional/teremos-uma-cuba-livre-diz-trump/",
    "q": "2026-12-30T01:52:34.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Rua Gastronômica de Manaus é inaugurada com bares, quiosques e homenagens",
-   "v": [
-    "G1"
-   ],
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/rua-gastronomica-de-manaus-e-inaugurada-com-bares-quiosques-e-homenagens.ghtml",
-   "q": "2026-12-30T01:51:27.000Z",
    "r": 1,
    "a": "Brasil"
   },
@@ -2342,16 +2370,6 @@
    "a": "Brasil"
   },
   {
-   "t": "Comprador leva um carro com 60 mil km no painel e, na primeira revisão, o desgaste do volante conta uma história bem mais longa",
-   "v": [
-    "O Antagonista"
-   ],
-   "u": "https://oantagonista.com.br/ladooa/entretenimento/comprador-leva-um-carro-com-60-mil-km-no-painel-e-na-primeira-revisao-o-desgaste-do-volante-conta-uma-historia-bem-mais-longa/",
-   "q": "2026-12-30T01:28:00.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
    "t": "Emilie Kiser revela como conseguiu perdoar o marido após morte trágica do filho de 3 anos: “Ele implorou” emilie kiser",
    "v": [
     "Hugo Gloss"
@@ -2388,56 +2406,6 @@
    ],
    "u": "https://revistaoeste.com/agronegocio/a-conta-que-lula-vai-deixar-para-os-jovens/",
    "q": "2026-12-30T01:00:00.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Trump fez um gol de placa",
-   "v": [
-    "UOL"
-   ],
-   "u": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-fez-um-gol-de-placa.shtml",
-   "q": "2026-12-30T01:00:00.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Trump fez um gol de placa",
-   "v": [
-    "UOL"
-   ],
-   "u": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-fez-um-gol-de-placa.shtml",
-   "q": "2026-12-30T01:00:00.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Duas mulheres são presas suspeitas de maus-tratos contra menino autista de 12 anos no Litoral",
-   "v": [
-    "UOL"
-   ],
-   "u": "https://tnonline.uol.com.br/noticias/parana/duas-mulheres-sao-presas-suspeitas-de-maus-tratos-contra-menino-autista-de-12-anos-no-litoral-1185913",
-   "q": "2026-12-30T00:59:12.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Aviso",
-   "v": [
-    "UOL"
-   ],
-   "u": "https://www1.folha.uol.com.br/colunas/joanna-moura/2026/12/aviso.shtml",
-   "q": "2026-12-30T00:59:00.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Ônibus com 39 passageiros pega fogo na BR-101 e todos escapam sem ferimentos",
-   "v": [
-    "UOL"
-   ],
-   "u": "https://tnonline.uol.com.br/noticias/cotidiano/onibus-com-39-passageiros-pega-fogo-na-br-101-e-todos-escapam-sem-ferimentos-1185912",
-   "q": "2026-12-30T00:57:14.000Z",
    "r": 1,
    "a": "Brasil"
   },
@@ -2592,18 +2560,34 @@
    "a": "Brasil"
   },
   {
-   "t": "Trump faz encontro esvaziado com aliados do Escudo das Américas após ataque a Cuba",
+   "t": "Advogado sofre tentativa de golpe e mostra as nádegas para criminosos",
    "v": [
-    "Folha Mundo",
-    "Observador",
-    "G1 Mundo",
-    "CNN Portugal",
-    "RFI"
+    "Correio Braziliense"
    ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/trump-faz-encontro-esvaziado-com-aliados-do-escudo-das-americas-apos-ataque-a-cuba.shtml",
-   "q": "2026-12-30T02:39:00.000Z",
-   "r": 6,
-   "a": "Mundo"
+   "u": "https://www.correiobraziliense.com.br/brasil/2026/12/7561109-advogado-sofre-tentativa-de-golpe-e-mostra-as-nadegas.html",
+   "q": "2026-12-29T23:39:00.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Torre de igreja histórica em Cuiabá desaba após fortes chuvas",
+   "v": [
+    "ICL Notícias"
+   ],
+   "u": "https://iclnoticias.com.br/torre-igreja-cuiaba-desaba-apos-fortes-chuvas/",
+   "q": "2026-12-29T23:30:45.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Katy Perry estaria prestes a dar novo passo no relacionamento com Justin Trudeau, diz fonte; saiba qual Katy Perry e Justin Trudeau",
+   "v": [
+    "Hugo Gloss"
+   ],
+   "u": "https://hugogloss.uol.com.br/famosos/katy-perry-justin-trudeau-noivado/",
+   "q": "2026-12-29T23:28:46.000Z",
+   "r": 1,
+   "a": "Brasil"
   },
   {
    "t": "Israel: drones do Irão podiam atacar de Cuba resort de Trump",
@@ -2612,7 +2596,7 @@
     "G1 Mundo",
     "BBC News Brasil",
     "CNN Portugal",
-    "Folha Mundo"
+    "RFI"
    ],
    "u": "https://observador.pt/2026/12/30/eua-receberam-informacoes-de-israel-de-que-cuba-podia-atacar-com-drones-iranianos-resort-de-trump/",
    "q": "2026-12-30T00:25:40.000Z",
@@ -2620,50 +2604,14 @@
    "a": "Mundo"
   },
   {
-   "t": "2h Benfica ganhou 3-1 ao Sporting no dérbi lisboeta de fim de ano",
+   "t": "2h. Cuba. Trump diz que ataque pode ser início de liberdade",
    "v": [
-    "RTP",
     "Observador",
+    "G1 Mundo",
     "CNN Portugal"
    ],
-   "u": "https://www.rtp.pt/noticias/noticiario-antena1/2h-benfica-ganhou-3-1-ao-sporting-no-derbi-lisboeta-de-fim-de-ano_a1_1788488",
-   "q": "2026-12-30T02:44:03.000Z",
-   "r": 3,
-   "a": "Mundo"
-  },
-  {
-   "t": "Caças dos EUA colidem em pista de aeroporto no Arizona",
-   "v": [
-    "Folha Mundo",
-    "Observador",
-    "G1 Mundo"
-   ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/cacas-dos-eua-colidem-em-pista-de-aeroporto-no-arizona.shtml",
-   "q": "2026-12-30T01:35:00.000Z",
-   "r": 3,
-   "a": "Mundo"
-  },
-  {
-   "t": "Zelensky alerta para ataque russo antes do Ano Novo",
-   "v": [
-    "Observador",
-    "RTP",
-    "G1 Mundo"
-   ],
-   "u": "https://observador.pt/2026/12/29/presidente-da-ucrania-antecipa-ataque-massivo-da-russia-antes-de-nova-tregua-de-ano-novo/",
-   "q": "2026-12-29T22:40:53.000Z",
-   "r": 3,
-   "a": "Mundo"
-  },
-  {
-   "t": "\"Cuba não está só\": MPLA condena ataque dos EUA",
-   "v": [
-    "Observador",
-    "CNN Portugal",
-    "Folha Mundo"
-   ],
-   "u": "https://observador.pt/2026/12/29/__trashed-1071/",
-   "q": "2026-12-29T21:23:29.000Z",
+   "u": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2513/",
+   "q": "2026-12-30T02:13:26.000Z",
    "r": 3,
    "a": "Mundo"
   },
@@ -2680,6 +2628,18 @@
    "a": "Mundo"
   },
   {
+   "t": "Empresa de mineração canadiana que explora níquel e cobalto em Cuba dispara 90% na bolsa após o ataque dos EUA",
+   "v": [
+    "CNN Portugal",
+    "G1 Mundo",
+    "DW Brasil"
+   ],
+   "u": "https://cnnportugal.iol.pt/acoes-sherritt/sherritt-international/empresa-de-mineracao-canadiana-que-explora-niquel-e-cobalto-em-cuba-dispara-90-na-bolsa-apos-o-ataque-dos-eua/20261229/6b340fa30cf2c49bb0c8f706",
+   "q": "2026-12-29T19:52:55.000Z",
+   "r": 3,
+   "a": "Mundo"
+  },
+  {
    "t": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
    "v": [
     "G1 Mundo",
@@ -2688,18 +2648,6 @@
    ],
    "u": "https://g1.globo.com/mundo/noticia/2026/12/29/por-que-cachorro-dado-de-presente-ao-papa-causa-controversia-no-vaticano.ghtml",
    "q": "2026-12-29T18:30:54.000Z",
-   "r": 3,
-   "a": "Mundo"
-  },
-  {
-   "t": "Putin diz que míssil russo que entrou na Finlândia sofreu \"falha técnica\", mas analistas têm dúvidas: \"O perfil de voo invulgar não aponta para isso\"",
-   "v": [
-    "CNN Portugal",
-    "DW Brasil",
-    "Folha Mundo"
-   ],
-   "u": "https://cnnportugal.iol.pt/missil-russo/finlandia/putin-diz-que-missil-russo-que-entrou-na-finlandia-sofreu-falha-tecnica-mas-analistas-tem-duvidas-o-perfil-de-voo-invulgar-nao-aponta-para-isso/20261229/6b33d8b60cf2bb75e800efa8",
-   "q": "2026-12-29T16:28:05.000Z",
    "r": 3,
    "a": "Mundo"
   },
@@ -2716,35 +2664,13 @@
    "a": "Mundo"
   },
   {
-   "t": "1h EUA/Cuba. Trump diz que não pede autorização nem desculpa",
+   "t": "1h. Benfica vence Sporting por 3-1 em dérbi na Luz",
    "v": [
-    "RTP",
-    "G1 Mundo"
-   ],
-   "u": "https://www.rtp.pt/noticias/noticiario-antena1/1h-euacuba-trump-diz-que-nao-pede-autorizacao-nem-desculpa_a1_1788485",
-   "q": "2026-12-30T01:17:03.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "00h Benfica entrou a perder mas acabou a vencer o Sporting por 3-1",
-   "v": [
-    "RTP",
+    "Observador",
     "CNN Portugal"
    ],
-   "u": "https://www.rtp.pt/noticias/noticiario-antena1/00h-benfica-entrou-a-perder-mas-acabou-a-vencer-o-sporting-por-3-1_a1_1788483",
-   "q": "2026-12-30T00:41:02.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Lula liga para líder de Cuba, presta solidariedade após ataques e cita outras intervenções dos EUA",
-   "v": [
-    "Folha Mundo",
-    "G1 Mundo"
-   ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml",
-   "q": "2026-12-30T00:18:00.000Z",
+   "u": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2489/",
+   "q": "2026-12-30T01:15:00.000Z",
    "r": 2,
    "a": "Mundo"
   },
@@ -2760,24 +2686,35 @@
    "a": "Mundo"
   },
   {
-   "t": "Maioria dos norte-americanos é contra ataques ordenados por Trump",
+   "t": "Dois caças F-16 colidem em aeroporto e causam incêndio",
    "v": [
-    "RTP",
-    "RFI"
+    "Observador",
+    "G1 Mundo"
    ],
-   "u": "https://www.rtp.pt/noticias/mundo/maioria-dos-norte-americanos-e-contra-ataques-ordenados-por-trump_n1788478",
-   "q": "2026-12-29T22:56:59.000Z",
+   "u": "https://observador.pt/2026/12/29/dois-cacas-f-16-colidem-em-aeroporto-nos-eua-e-causam-incendio/",
+   "q": "2026-12-29T23:48:23.000Z",
    "r": 2,
    "a": "Mundo"
   },
   {
-   "t": "Ventura retoma processo de revisão da Constituição esta quarta-feira",
+   "t": "Zelensky alerta para ataque russo antes do Ano Novo",
    "v": [
-    "RTP",
+    "Observador",
+    "G1 Mundo"
+   ],
+   "u": "https://observador.pt/2026/12/29/presidente-da-ucrania-antecipa-ataque-massivo-da-russia-antes-de-nova-tregua-de-ano-novo/",
+   "q": "2026-12-29T22:40:53.000Z",
+   "r": 2,
+   "a": "Mundo"
+  },
+  {
+   "t": "\"Cuba não está só\": MPLA condena ataque dos EUA",
+   "v": [
+    "Observador",
     "CNN Portugal"
    ],
-   "u": "https://www.rtp.pt/noticias/politica/ventura-retoma-processo-de-revisao-da-constituicao-esta-quarta-feira_n1788473",
-   "q": "2026-12-29T22:32:14.000Z",
+   "u": "https://observador.pt/2026/12/29/__trashed-1071/",
+   "q": "2026-12-29T21:23:29.000Z",
    "r": 2,
    "a": "Mundo"
   },
@@ -2789,28 +2726,6 @@
    ],
    "u": "https://www.bbc.com/portuguese/articles/cq7778krpre1o?at_medium=RSS&at_campaign=rss",
    "q": "2026-12-29T20:36:30.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Ataque dos EUA desata onda de repressão em Cuba, dizem ONGs",
-   "v": [
-    "Folha Mundo",
-    "DW Brasil"
-   ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-desata-onda-de-repressao-em-cuba-dizem-ongs.shtml",
-   "q": "2026-12-29T20:35:00.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Multiplicam-se os protestos pelo mundo, mas há quem apoie a intervenção a Cuba",
-   "v": [
-    "RTP",
-    "G1 Mundo"
-   ],
-   "u": "https://www.rtp.pt/noticias/mundo/multiplicam-se-os-protestos-pelo-mundo-mas-ha-quem-apoie-a-intervencao-a-cuba_v1788454",
-   "q": "2026-12-29T20:33:49.000Z",
    "r": 2,
    "a": "Mundo"
   },
@@ -2848,35 +2763,24 @@
    "a": "Mundo"
   },
   {
-   "t": "Especialistas consideram difícil Cuba manter indústria de drones militares",
+   "t": "Juristas dizem que ataque dos EUA a Cuba viola Direito internacional",
    "v": [
-    "Folha Mundo",
+    "DW Brasil",
+    "BBC News Brasil"
+   ],
+   "u": "https://www.dw.com/pt-br/juristas-dizem-que-ataque-dos-eua-a-cuba-viola-direito-internacional/a-80312134?maca=bra-rss-br-all-1030-xml-mrss",
+   "q": "2026-12-29T19:57:00.000Z",
+   "r": 2,
+   "a": "Mundo"
+  },
+  {
+   "t": "América Latina 'não é o quintal' dos EUA: Rússia condena ataques norte-americanos a Cuba na ONU",
+   "v": [
+    "RFI",
     "G1 Mundo"
    ],
-   "u": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/especialistas-consideram-dificil-cuba-manter-industria-de-drones-militares.shtml",
-   "q": "2026-12-29T19:06:00.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar governo",
-   "v": [
-    "G1 Mundo",
-    "Folha Mundo"
-   ],
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/29/rei-da-espanha-encarrega-lider-da-direita-nunez-feijoo-de-formar-governo.ghtml",
-   "q": "2026-12-29T18:21:05.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Cuba e Estados Unidos: o empenho da Santa Sé em prol do diálogo",
-   "v": [
-    "Vatican News",
-    "RFI"
-   ],
-   "u": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cuba-estados-unidos-america-trump-papa-vaticano-francisco-leao.html",
-   "q": "2026-12-29T18:00:00.000Z",
+   "u": "https://www.rfi.fr/br/am%C3%A9ricas/20261229-am%C3%A9rica-latina-n%C3%A3o-%C3%A9-o-quintal-dos-eua-r%C3%BAssia-condena-ataques-norte-americanos-a-cuba-na-onu",
+   "q": "2026-12-29T18:55:03.000Z",
    "r": 2,
    "a": "Mundo"
   },
@@ -2892,13 +2796,24 @@
    "a": "Mundo"
   },
   {
-   "t": "Cuba chama ataque dos EUA de 'agressão covarde' e diz que ele põe toda a América Latina em perigo",
+   "t": "Programa de drones de Cuba levanta dúvidas sobre ameaça aos Estados Unidos",
    "v": [
-    "G1 Mundo",
-    "Folha Mundo"
+    "RFI",
+    "G1 Mundo"
    ],
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/29/cuba-fala-sobre-ataque-dos-eua-em-reuniao-do-conselho-da-onu.ghtml",
-   "q": "2026-12-29T16:59:47.000Z",
+   "u": "https://www.rfi.fr/br/am%C3%A9ricas/20261229-programa-de-drones-de-cuba-levanta-d%C3%BAvidas-sobre-amea%C3%A7a-aos-estados-unidos",
+   "q": "2026-12-29T17:00:43.000Z",
+   "r": 2,
+   "a": "Mundo"
+  },
+  {
+   "t": "Putin diz que míssil russo que entrou na Finlândia sofreu \"falha técnica\", mas analistas têm dúvidas: \"O perfil de voo invulgar não aponta para isso\"",
+   "v": [
+    "CNN Portugal",
+    "DW Brasil"
+   ],
+   "u": "https://cnnportugal.iol.pt/missil-russo/finlandia/putin-diz-que-missil-russo-que-entrou-na-finlandia-sofreu-falha-tecnica-mas-analistas-tem-duvidas-o-perfil-de-voo-invulgar-nao-aponta-para-isso/20261229/6b33d8b60cf2bb75e800efa8",
+   "q": "2026-12-29T16:28:05.000Z",
    "r": 2,
    "a": "Mundo"
   },
@@ -2936,34 +2851,12 @@
    "a": "Mundo"
   },
   {
-   "t": "Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa",
+   "t": "EUA flexibilizam restrições a voos sobre Cuba, mas interrupções seguem",
    "v": [
-    "Folha Mundo",
     "G1 Mundo"
    ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml",
-   "q": "2026-12-29T12:15:00.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Número de mortos em Gaza desde o início da guerra chega a 75 mil",
-   "v": [
-    "G1 Mundo",
-    "Folha Mundo"
-   ],
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/29/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml",
-   "q": "2026-12-29T03:57:16.000Z",
-   "r": 2,
-   "a": "Mundo"
-  },
-  {
-   "t": "Trump: \"Este pode ser o início da liberdade para Cuba\"",
-   "v": [
-    "Observador"
-   ],
-   "u": "https://observador.pt/2026/12/30/trump-este-pode-ser-o-inicio-da-liberdade-para-cuba-teremos-cuba-livre/",
-   "q": "2026-12-30T01:51:42.000Z",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-flexibilizam-restricoes-a-voos-sobre-cuba-mas-interrupcoes-seguem.ghtml",
+   "q": "2026-12-30T03:00:00.000Z",
    "r": 1,
    "a": "Mundo"
   },
@@ -3018,22 +2911,12 @@
    "a": "Mundo"
   },
   {
-   "t": "VÍDEO: euforia na Luz após o apito final do Benfica-Sporting",
+   "t": "VÍDEO: Benfica em comunhão com os adeptos após vencer o Sporting",
    "v": [
     "CNN Portugal"
    ],
-   "u": "https://cnnportugal.iol.pt/videos/video-euforia-na-luz-apos-o-apito-final-do-benfica-sporting/6b34511d0cf26fcef58ba1ba",
-   "q": "2026-12-30T00:32:00.000Z",
-   "r": 1,
-   "a": "Mundo"
-  },
-  {
-   "t": "Com a alegria possível",
-   "v": [
-    "Observador"
-   ],
-   "u": "https://observador.pt/opiniao/com-a-alegria-possivel/",
-   "q": "2026-12-30T00:25:50.000Z",
+   "u": "https://cnnportugal.iol.pt/videos/video-benfica-em-comunhao-com-os-adeptos-apos-vencer-o-sporting/6b3453210cf2176bbb413146",
+   "q": "2026-12-30T00:40:00.000Z",
    "r": 1,
    "a": "Mundo"
   },
@@ -3044,16 +2927,6 @@
    ],
    "u": "https://www.publico.pt/2026/12/30/opiniao/opiniao/facam-amor-nao-horas-extraordinarias-2199216",
    "q": "2026-12-30T00:25:00.000Z",
-   "r": 1,
-   "a": "Mundo"
-  },
-  {
-   "t": "E dos cubanos ninguém fala?",
-   "v": [
-    "Observador"
-   ],
-   "u": "https://observador.pt/opiniao/e-dos-cubanos-ninguem-fala/",
-   "q": "2026-12-30T00:24:53.000Z",
    "r": 1,
    "a": "Mundo"
   },
@@ -3158,12 +3031,12 @@
    "a": "Mundo"
   },
   {
-   "t": "\"Felicíssimo foi um dos nossos melhores jogadores\"",
+   "t": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
    "v": [
-    "CNN Portugal"
+    "G1 Mundo"
    ],
-   "u": "https://cnnportugal.iol.pt/videos/felicissimo-foi-um-dos-nossos-melhores-jogadores/6b34460a0cf2176bbb41313f",
-   "q": "2026-12-29T23:45:00.000Z",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
+   "q": "2026-12-29T23:42:49.000Z",
    "r": 1,
    "a": "Mundo"
   },
@@ -3328,6 +3201,16 @@
    "a": "Mundo"
   },
   {
+   "t": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar governo",
+   "v": [
+    "G1 Mundo"
+   ],
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/29/rei-da-espanha-encarrega-lider-da-direita-nunez-feijoo-de-formar-governo.ghtml",
+   "q": "2026-12-29T18:21:05.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
    "t": "CNBB se diz solidária a cubanos e fala em 'momento de sofrimento'",
    "v": [
     "Folha Mundo"
@@ -3364,16 +3247,6 @@
    ],
    "u": "https://www.dw.com/pt-br/como-cidades-globais-se-preparam-para-era-de-calor-extremo/a-75287872?maca=bra-rss-br-all-1030-xml-mrss",
    "q": "2026-12-29T16:44:00.000Z",
-   "r": 1,
-   "a": "Mundo"
-  },
-  {
-   "t": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
-   "v": [
-    "BBC News Brasil"
-   ],
-   "u": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
-   "q": "2026-12-29T16:31:16.000Z",
    "r": 1,
    "a": "Mundo"
   },
@@ -3434,6 +3307,96 @@
    ],
    "u": "https://www.rfi.fr/br/am%C3%A9ricas/20261229-san%C3%A7%C3%B5es-americanas-contra-cuba-afetam-empresas-e-empregos-no-canad%C3%A1",
    "q": "2026-12-29T14:39:04.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Catástrofes climáticas causaram mais de R$ 750 bilhões em prejuízos no mundo em 2026",
+   "v": [
+    "RFI"
+   ],
+   "u": "https://www.rfi.fr/br/mundo/20261229-cat%C3%A1strofes-clim%C3%A1ticas-causaram-mais-de-r-750-bilh%C3%B5es-em-preju%C3%ADzos-no-mundo-em-2026",
+   "q": "2026-12-29T14:22:42.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Por que especialistas questionam a \"ameaça de Cuba\" alegada por Trump",
+   "v": [
+    "DW Brasil"
+   ],
+   "u": "https://www.dw.com/pt-br/por-que-especialistas-questionam-a-ameaça-de-cuba-alegada-por-trump/a-80313333?maca=bra-rss-br-all-1030-xml-mrss",
+   "q": "2026-12-29T14:19:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Chefe de Direitos Humanos na ONU alerta para aumento de ataques a pessoas Lgbtiq+",
+   "v": [
+    "ONU News"
+   ],
+   "u": "https://news.un.org/feed/view/pt/story/2026/12/1855261",
+   "q": "2026-12-29T12:00:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "“Decisões de vida ou morte”: chefe da ajuda alerta para crise no Sudão em 2027",
+   "v": [
+    "ONU News"
+   ],
+   "u": "https://news.un.org/feed/view/pt/story/2026/12/1855264",
+   "q": "2026-12-29T12:00:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Crise de verbas impede atendimento de saúde no leste do Mediterrâneo, diz OMS",
+   "v": [
+    "ONU News"
+   ],
+   "u": "https://news.un.org/feed/view/pt/story/2026/12/1855256",
+   "q": "2026-12-29T12:00:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
+   "v": [
+    "ONU News"
+   ],
+   "u": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+   "q": "2026-12-29T12:00:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Escritor cubano exilado na França vê ataques dos EUA como aviso ao regime de Havana: 'Senti alívio'",
+   "v": [
+    "RFI"
+   ],
+   "u": "https://www.rfi.fr/br/am%C3%A9ricas/20261229-escritor-cubano-exilado-na-fran%C3%A7a-v%C3%AA-ataques-dos-eua-como-aviso-ao-regime-de-havana-senti-al%C3%ADvio",
+   "q": "2026-12-29T11:32:20.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
+   "v": [
+    "BBC News Brasil"
+   ],
+   "u": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
+   "q": "2026-12-29T10:26:41.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "O que esperar da agenda cultural de 2027 na Europa",
+   "v": [
+    "DW Brasil"
+   ],
+   "u": "https://www.dw.com/pt-br/o-que-esperar-da-agenda-cultural-de-2027-na-europa/a-80230517?maca=bra-rss-br-all-1030-xml-mrss",
+   "q": "2026-12-29T07:55:00.000Z",
    "r": 1,
    "a": "Mundo"
   }
