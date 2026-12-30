@@ -1,29 +1,45 @@
 {
- "sites": 70,
- "manchetesEm": "2026-12-30T16:51:55.291Z",
+ "sites": 74,
+ "manchetesEm": "2026-12-30T18:08:49.398Z",
  "manchetes": [
   {
-   "t": "PRF apreende cerca de 204 kg de cocaína em caminhonete na BR-230, em Balsas",
+   "t": "PRF apreende cerca de 204 kg de cocaína em caminhonete na BR-230 em Balsas",
    "v": [
+    "Enquanto Isso no Maranhão",
     "O Imparcial",
     "Imirante",
-    "G1 Maranhão"
+    "G1 Maranhão",
+    "Balsas Notícias"
    ],
-   "u": "https://oimparcial.com.br/balsas/policia/2026/12/prf-cocaina-br230-balsas/",
-   "q": "2026-12-30T11:06:45.000Z",
-   "r": 3,
+   "u": "https://www.enquantoissonomaranhao.com.br/prf-apreende-cerca-de-204-kg-de-cocaina-em-caminhonete-na-br-230-em-balsas/?utm_source=rss&utm_medium=rss&utm_campaign=prf-apreende-cerca-de-204-kg-de-cocaina-em-caminhonete-na-br-230-em-balsas",
+   "q": "2026-12-30T15:37:21.000Z",
+   "r": 5,
    "f": "https://s2-g1.glbimg.com/pEJIjHZ0S1ByZVJx0Olss8s8M50=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/C/IkgGgdTzOeNkYym4EILg/whatsapp-image-2026-12-29-at-21.18.16.jpeg",
    "fn": "G1 Maranhão",
    "perto": 1
   },
   {
-   "t": "Homem é encontrado morto com sinais de violência em cemitério de Imperatriz",
+   "t": "TOCANTINÓPOLIS: Inscrições para 86 vagas em quatro cursos da UFNT pelo Exato terminam segunda-feira (4)",
+   "v": [
+    "Bico 24 Horas",
+    "Jornal Opção Tocantins",
+    "G1 Piauí"
+   ],
+   "u": "https://bico24horas.com.br/bico-do-papagaio/tocantinopolis-inscricoes-para-86-vagas-em-quatro-cursos-da-ufnt-pelo-exato-terminam-segunda-feira-4/",
+   "q": "2026-12-30T18:04:35.000Z",
+   "r": 3,
+   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30165151/1798649509-criancas-escola.webp",
+   "fn": "Jornal Opção Tocantins",
+   "perto": 1
+  },
+  {
+   "t": "Homem é morto a golpes de facão dentro do cemitério",
    "v": [
     "Imirante",
     "G1 Maranhão"
    ],
-   "u": "https://imirante.com/noticias/imperatriz/2026/12/30/homem-encontrado-morto-sinais-violencia-cemiterio-imperatriz",
-   "q": "2026-12-30T14:50:03.000Z",
+   "u": "https://imirante.com/mirantenews/noticias/imperatriz/2026/12/30/homem-morto-golpes-facao-dentro-cemiterio",
+   "q": "2026-12-30T16:53:00.000Z",
    "r": 2,
    "f": "https://s2-g1.glbimg.com/igONyc3p4piJFfKE3B2wzuqsLRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/k/Hj0bC3SF63Ai1zD0FGcg/montagens-1920-x-1080-px-.png",
    "fn": "G1 Maranhão",
@@ -156,8 +172,23 @@
    ],
    "u": "https://www.jornalopcao.com.br/acidente/goleiro-do-santos-morre-a-uma-semana-de-completar-26-anos-apos-acidente-de-lancha-em-buzios-908798/",
    "q": "2026-12-30T14:55:20.000Z",
-   "r": 7,
+   "r": 8,
    "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30135030/1798638629-images-37.webp"
+  },
+  {
+   "t": "Paulo Velten é o único nome do Tribunal de Justiça do Maranhão entre 78 desembargadores que disputam três vagas no STJ",
+   "v": [
+    "Enquanto Isso no Maranhão",
+    "Gilberto Léda",
+    "Imirante",
+    "O Imparcial",
+    "Jornal Pequeno"
+   ],
+   "u": "https://www.enquantoissonomaranhao.com.br/paulo-velten-e-o-unico-nome-do-tribunal-de-justica-do-maranhao-entre-78-desembargadores-que-disputam-tres-vagas-no-stj/?utm_source=rss&utm_medium=rss&utm_campaign=paulo-velten-e-o-unico-nome-do-tribunal-de-justica-do-maranhao-entre-78-desembargadores-que-disputam-tres-vagas-no-stj",
+   "q": "2026-12-30T15:42:39.000Z",
+   "r": 7,
+   "f": "https://gilbertoleda.com.br/wp-content/uploads/2026/12/image-249-1024x693.png",
+   "fn": "Gilberto Léda"
   },
   {
    "t": "Didi do PP registra chapa única que será aclamada para o comando da Famem",
@@ -165,13 +196,27 @@
     "Clodoaldo Corrêa",
     "Diego Emir",
     "Marrapá",
-    "Imirante",
-    "Blog do Minard"
+    "Blog do Minard",
+    "John Cutrim"
    ],
    "u": "https://clodoaldocorrea.com.br/2026/12/didi-do-pp-registra-chapa-unica-que-sera-aclamada-para-o-comando-da-famem/",
    "q": "2026-12-29T21:46:25.000Z",
-   "r": 5,
+   "r": 6,
    "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-29-at-18.42.07.jpeg"
+  },
+  {
+   "t": "Homem é preso por agiotagem após cobrar dívida com juros de 30% e agredir mulher no TO, diz polícia",
+   "v": [
+    "G1 Tocantins",
+    "Difusora News",
+    "G1 Maranhão",
+    "Gazeta do Cerrado",
+    "Imirante"
+   ],
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/30/homem-e-preso-por-agiotagem-apos-cobrar-divida-com-juros-de-30percent-e-agredir-mulher-no-to.ghtml",
+   "q": "2026-12-30T17:48:30.000Z",
+   "r": 5,
+   "f": "https://s2-g1.glbimg.com/DBel1xfr6c5Hh9wEE7ozOwR3ZbE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/a/HuOUOQQcGRlvZz2WYXSQ/foto-e-montagem-vertical-2026-12-30t143853.910.png"
   },
   {
    "t": "Menino morre uma semana após acidente de moto que matou mãe e irmã na véspera de Natal no TO",
@@ -187,31 +232,43 @@
    "f": "https://s2-g1.glbimg.com/tPq274cfPc-psCClBYyZqCXTJB8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/t/Y64BVdRRmdMS38c03x1Q/foto-e-montagem-vertical-2026-12-30t120754.888.png"
   },
   {
-   "t": "Homem é preso suspeito de agredir ex-companheira com cadeira de ferro e socos no rosto em Timon",
+   "t": "Maranhão recebe mais de R$ 47,5 milhões em novo repasse da Aldir Blanc",
    "v": [
-    "G1 Maranhão",
-    "Gazeta do Cerrado",
+    "Difusora News",
+    "Folha do Maranhão",
     "Imirante",
-    "Bico 24 Horas"
+    "Diego Emir"
    ],
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/30/homem-e-preso-suspeito-de-agredir-ex-companheira-com-cadeira-de-ferro-e-socos-no-rosto-em-timon.ghtml",
-   "q": "2026-12-30T14:23:24.000Z",
-   "r": 4,
-   "f": "https://s2-g1.glbimg.com/0t89LNaEQRRgznml7BNVRFu_U10=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/G/UAfClARcuVxJYtEn0Fmg/colagem-1798640531534.jpg"
+   "u": "https://difusoranews.com/maranhao-recebe-mais-de-r-475-milhoes-em-novo-repasse-da-aldir-blanc/",
+   "q": "2026-12-30T12:57:42.000Z",
+   "r": 4
   },
   {
-   "t": "Braide anuncia Denise Gasparinho Dualibe e Kátia Bogéa para o governo estadual",
+   "t": "Ação cobra reformas e regularização da merenda em duas escolas de Cajari",
    "v": [
-    "Jornal Pequeno",
+    "Difusora News",
+    "John Cutrim",
+    "Blog do Minard",
+    "MPMA"
+   ],
+   "u": "https://difusoranews.com/acao-cobra-reformas-e-regularizacao-da-merenda-em-duas-escolas-de-cajari/",
+   "q": "2026-12-30T12:32:11.000Z",
+   "r": 4,
+   "f": "https://johncutrim.com.br/wp-content/uploads/2026/12/cajari.jpg",
+   "fn": "John Cutrim"
+  },
+  {
+   "t": "Braide anuncia Denise Gasparinho para a Sema e Kátia Bogéa para nova fundação de patrimônio cultural",
+   "v": [
     "Gilberto Léda",
     "O Imparcial",
+    "John Cutrim",
     "Blog do Minard"
    ],
-   "u": "https://jornalpequeno.com.br/2026/12/29/braide-anuncia-denise-gasparinho-dualibe-e-katia-bogea-para-o-governo-estadual/",
-   "q": "2026-12-30T01:07:20.000Z",
+   "u": "https://gilbertoleda.com.br/2026/12/29/braide-anuncia-denise-gasparinho-para-a-sema-e-katia-bogea-para-nova-fundacao-de-patrimonio-cultural/",
+   "q": "2026-12-30T00:42:25.000Z",
    "r": 4,
-   "f": "https://gilbertoleda.com.br/wp-content/uploads/2026/12/1012479574-878x1024.jpg",
-   "fn": "Gilberto Léda"
+   "f": "https://gilbertoleda.com.br/wp-content/uploads/2026/12/1012479574-878x1024.jpg"
   },
   {
    "t": "Confira a previsão do tempo para São Luís nesta quarta-feira",
@@ -227,16 +284,16 @@
    "fn": "G1 Maranhão"
   },
   {
-   "t": "Três desembargadores do Amapá disputam vagas de ministro do STJ",
+   "t": "Homem condenado por estuprar vítima vulnerável e divulgar vídeo do abuso é preso em Bacabal",
    "v": [
-    "Gilberto Léda",
-    "O Imparcial",
-    "Cleber Toledo"
+    "G1 Maranhão",
+    "Difusora News",
+    "Imirante"
    ],
-   "u": "https://gilbertoleda.com.br/2026/12/30/tres-desembargadores-do-amapa-disputam-vagas-de-ministro-do-stj/",
-   "q": "2026-12-30T15:17:00.000Z",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/30/homem-condenado-por-estuprar-vitima-vulneravel-e-divulgar-video-do-abuso-e-preso-em-bacabal.ghtml",
+   "q": "2026-12-30T15:45:35.000Z",
    "r": 3,
-   "f": "https://gilbertoleda.com.br/wp-content/uploads/2026/12/image-249-1024x693.png"
+   "f": "https://s2-g1.glbimg.com/3Rs7cXJOzS3Q28u7p4bBlSGKlzg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/c/cfcagWSyK9EYAvKU6SDg/colagem-1798645442849.jpg"
   },
   {
    "t": "Brandão rebate fake news sobre precatórios do Fundef e promete acionar Justiça",
@@ -252,17 +309,70 @@
    "fn": "Gilberto Léda"
   },
   {
-   "t": "Paulo Velten volta a disputar vaga de ministro do STJ e é o único representante do Maranhão",
+   "t": "Braide leva mais duas auxiliares da prefeitura de São Luís para o governo",
+   "v": [
+    "Clodoaldo Corrêa",
+    "Imirante",
+    "Neto Ferreira"
+   ],
+   "u": "https://clodoaldocorrea.com.br/2026/12/braide-leva-mais-duas-auxiliares-da-prefeitura-de-sao-luis-para-o-governo/",
+   "q": "2026-12-30T11:27:19.000Z",
+   "r": 3,
+   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-08.13.04.jpeg"
+  },
+  {
+   "t": "Destaque no Fantástico, vereadora de Ribamar é ligada a um dos autores da ação contra a Câmara de São Luís",
+   "v": [
+    "Clodoaldo Corrêa",
+    "Folha do Maranhão",
+    "John Cutrim"
+   ],
+   "u": "https://clodoaldocorrea.com.br/2026/12/destaque-no-fantastico-vereadora-de-ribamar-e-ligada-a-um-dos-autores-da-acao-contra-a-camara-de-sao-luis/",
+   "q": "2026-12-29T14:25:38.000Z",
+   "r": 3,
+   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/aldirlais.png"
+  },
+  {
+   "t": "Trump deve enviar representante à posse de Lula",
    "v": [
     "Imirante",
-    "Jornal Pequeno",
-    "Clodoaldo Corrêa"
+    "Jornal Opção Tocantins"
    ],
-   "u": "https://imirante.com/noticias/sao-luis/2026/12/30/ipolitica-paulo-velten-tenta-segunda-vez-chegar-stj",
-   "q": "2026-12-30T13:09:54.000Z",
-   "r": 3,
-   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2022/05/paulovelten.png",
-   "fn": "Clodoaldo Corrêa"
+   "u": "https://imirante.com/noticias/brasil/2026/12/30/ipolitica-trump-deve-enviar-representante-posse-lula",
+   "q": "2026-12-30T17:58:29.000Z",
+   "r": 2,
+   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30174853/1798652931-whatsapp-image-2026-08-17-at-21-40-07.webp",
+   "fn": "Jornal Opção Tocantins"
+  },
+  {
+   "t": "Tentativa de assalto deixa suspeito morto e policial ferido no Cohatrac em São Luís",
+   "v": [
+    "Enquanto Isso no Maranhão",
+    "Imirante"
+   ],
+   "u": "https://www.enquantoissonomaranhao.com.br/tentativa-de-assalto-deixa-suspeito-morto-e-policial-ferido-no-cohatrac-em-sao-luis/?utm_source=rss&utm_medium=rss&utm_campaign=tentativa-de-assalto-deixa-suspeito-morto-e-policial-ferido-no-cohatrac-em-sao-luis",
+   "q": "2026-12-30T17:45:17.000Z",
+   "r": 2
+  },
+  {
+   "t": "Virada São Luís terá shows e queima de fogos em dois dias de festa",
+   "v": [
+    "Jornal Pequeno",
+    "Diego Emir"
+   ],
+   "u": "https://jornalpequeno.com.br/2026/12/30/virada-sao-luis-tera-shows-e-queima-de-fogos-em-dois-dias-de-festa/",
+   "q": "2026-12-30T16:58:52.000Z",
+   "r": 2
+  },
+  {
+   "t": "Justiça determina nova eleição da Mesa Diretora da Câmara de Penalva em até 15 dias",
+   "v": [
+    "Folha do Maranhão",
+    "Folha do Bico"
+   ],
+   "u": "https://folhadomaranhao.com/2026/12/justica-determina-nova-eleicao-da-mesa-diretora-da-camara-de-penalva-em-ate-15-dias/",
+   "q": "2026-12-30T16:39:28.000Z",
+   "r": 2
   },
   {
    "t": "Velório do goleiro Diógenes e familiares será na Vila Belmiro",
@@ -312,24 +422,13 @@
    "f": "https://s2-g1.glbimg.com/jTEC7e609xprHHOXRzWKuTv9bW4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/A/AllkZzRE2LYiBBC8frCg/montagens-1920-x-1080-px-.png"
   },
   {
-   "t": "Homem condenado por estuprar vítima vulnerável e divulgar vídeo do abuso é preso em Bacabal",
+   "t": "Especulado no Sampaio, Pimentinha deixa o MAC",
    "v": [
-    "G1 Maranhão",
+    "Difusora News",
     "Imirante"
    ],
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/30/homem-condenado-por-estuprar-vitima-vulneravel-e-divulgar-video-do-abuso-e-preso-em-bacabal.ghtml",
-   "q": "2026-12-30T15:45:35.000Z",
-   "r": 2,
-   "f": "https://s2-g1.glbimg.com/3Rs7cXJOzS3Q28u7p4bBlSGKlzg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/c/cfcagWSyK9EYAvKU6SDg/colagem-1798645442849.jpg"
-  },
-  {
-   "t": "Virada São Luís tem palco de 65 metros de largura e estrutura com cerca de 10 mil metros quadrados",
-   "v": [
-    "Imirante",
-    "Diego Emir"
-   ],
-   "u": "https://imirante.com/entretenimento/sao-luis/2026/12/30/virada-luis-palco-65-metros-largura-veja",
-   "q": "2026-12-30T15:00:36.000Z",
+   "u": "https://difusoranews.com/especulado-no-sampaio-pimentinha-deixa-o-mac/",
+   "q": "2026-12-30T15:27:28.000Z",
    "r": 2
   },
   {
@@ -374,27 +473,6 @@
    "r": 2
   },
   {
-   "t": "Consumidores podem negociar contas de energia atrasadas até esta quinta-feira (31); veja como",
-   "v": [
-    "G1 Tocantins",
-    "Bico 24 Horas"
-   ],
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/30/consumidores-podem-negociar-contas-de-energia-atrasadas-ate-esta-quinta-feira-31-veja-como.ghtml",
-   "q": "2026-12-30T11:46:30.000Z",
-   "r": 2,
-   "f": "https://s2-g1.glbimg.com/AeT1jufANgSkk6Ry4gUdyosYZ0w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/c/k/j54CHQSyaU78AHkdwmow/whatsapp-image-2020-04-13-at-09.18.20.jpeg"
-  },
-  {
-   "t": "Maranhão é contemplado com novo repasse da Política Nacional Aldir Blanc",
-   "v": [
-    "Imirante",
-    "Diego Emir"
-   ],
-   "u": "https://imirante.com/entretenimento/sao-luis/2026/12/30/maranhao-contemplado-novo-repasse-politica-nacional-aldir-blanc",
-   "q": "2026-12-30T11:34:23.000Z",
-   "r": 2
-  },
-  {
    "t": "Dois suspeitos de matar policial rodoviário federal são presos no MA e em GO",
    "v": [
     "Imirante",
@@ -407,27 +485,6 @@
    "fn": "G1 Maranhão"
   },
   {
-   "t": "Acessibilidade no réveillon de São Luís: o que foi informado sobre as festas da Prefeitura e do Estado",
-   "v": [
-    "O Imparcial",
-    "Imirante"
-   ],
-   "u": "https://oimparcial.com.br/sao-luis/cidades/2026/12/acessibilidade-reveillons-sao-luis-2027/",
-   "q": "2026-12-30T11:30:00.000Z",
-   "r": 2
-  },
-  {
-   "t": "Braide leva mais duas auxiliares da prefeitura de São Luís para o governo",
-   "v": [
-    "Clodoaldo Corrêa",
-    "Imirante"
-   ],
-   "u": "https://clodoaldocorrea.com.br/2026/12/braide-leva-mais-duas-auxiliares-da-prefeitura-de-sao-luis-para-o-governo/",
-   "q": "2026-12-30T11:27:19.000Z",
-   "r": 2,
-   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-08.13.04.jpeg"
-  },
-  {
    "t": "Licenciamento de veículos no Tocantins em 2027 tem calendário divulgado; veja prazos",
    "v": [
     "Gazeta do Cerrado",
@@ -437,17 +494,6 @@
    "q": "2026-12-30T11:25:58.000Z",
    "r": 2,
    "f": "https://uploads.gazetadocerrado.com.br/2026/12/detran-to.jpg"
-  },
-  {
-   "t": "IFPI abre inscrições para 850 vagas em cursos superiores a distância; saiba como se inscrever",
-   "v": [
-    "G1 Piauí",
-    "Surgiu"
-   ],
-   "u": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/noticia/2026/12/30/ifpi-inscricoes-cursos.ghtml",
-   "q": "2026-12-30T11:18:50.000Z",
-   "r": 2,
-   "f": "https://s2-g1.glbimg.com/VxepZ3tnfV2SrL_6Yc3x6iRZAKs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/P/NaW8qCQMytcBftITJPuQ/edicao-imagens-g1-2026-10-17t081142.028.png"
   },
   {
    "t": "Daniel Vorcaro passa mal no presídio e é levado a hospital em Brasília",
@@ -473,47 +519,37 @@
    "f": "https://bico24horas.com.br/wp-content/uploads/2026/12/1010481115.jpg"
   },
   {
-   "t": "Janeiro começa com bandeira verde e sem cobrança extra na conta de energia",
+   "t": "TCE-MA suspende temporariamente uso de R$ 183 milhões do Fundef pelo governo do MA",
    "v": [
-    "O Imparcial",
-    "Imirante"
-   ],
-   "u": "https://oimparcial.com.br/noticias/2026/12/janeiro-comeca-com-bandeira-verde-e-sem-cobranca-extra-na-conta-de-energia/",
-   "q": "2026-12-29T22:01:56.000Z",
-   "r": 2
-  },
-  {
-   "t": "MPMA aciona Prefeitura de Cajari e cobra reformas em duas escolas da rede municipal",
-   "v": [
-    "Blog do Minard",
-    "MPMA"
-   ],
-   "u": "https://blogdominard.com.br/2026/12/mpma-aciona-prefeitura-de-cajari-e-cobra-reformas-em-duas-escolas-da-rede-municipal/",
-   "q": "2026-12-29T18:36:59.000Z",
-   "r": 2,
-   "f": "https://www.mpma.mp.br/wp-content/uploads/2026/12/Educacao-150x150.jpeg",
-   "fn": "MPMA"
-  },
-  {
-   "t": "Marcelo Tavares suspende gastos com recursos do Fundef",
-   "v": [
-    "Marrapá",
+    "John Cutrim",
     "Folha do Maranhão"
    ],
-   "u": "https://marrapa.com/2026/12/29/marcelo-tavares-suspende-gastos-recursos-fundef/",
-   "q": "2026-12-29T15:05:46.000Z",
-   "r": 2
+   "u": "https://johncutrim.com.br/tce-ma-suspende-temporariamente-uso-de-r-183-milhoes-do-fundef-pelo-governo-do-ma/?utm_source=rss&utm_medium=rss&utm_campaign=tce-ma-suspende-temporariamente-uso-de-r-183-milhoes-do-fundef-pelo-governo-do-ma",
+   "q": "2026-12-29T15:46:19.000Z",
+   "r": 2,
+   "f": "https://johncutrim.com.br/wp-content/uploads/2026/12/brandao-carlos-brandao-marcelo-tavares-e1798559026906.jpg"
   },
   {
-   "t": "Destaque no Fantástico, vereadora de Ribamar é ligada a um dos autores da ação contra a Câmara de São Luís",
+   "t": "Disputa pela Famem caminha para consenso após articulação de Fufuca e adesão de prefeitos a Didi do PP",
+   "v": [
+    "John Cutrim",
+    "Diego Emir"
+   ],
+   "u": "https://johncutrim.com.br/disputa-pela-famem-caminha-para-consenso-apos-articulacao-de-fufuca-e-adesao-de-prefeitos-a-didi/?utm_source=rss&utm_medium=rss&utm_campaign=disputa-pela-famem-caminha-para-consenso-apos-articulacao-de-fufuca-e-adesao-de-prefeitos-a-didi",
+   "q": "2026-12-29T01:59:48.000Z",
+   "r": 2,
+   "f": "https://johncutrim.com.br/wp-content/uploads/2026/12/didi-luis-fernando-e1798509462715.jpg"
+  },
+  {
+   "t": "Havan contesta cobrança de taxas pela prefeitura para manutenção de estátua",
    "v": [
     "Clodoaldo Corrêa",
-    "Folha do Maranhão"
+    "John Cutrim"
    ],
-   "u": "https://clodoaldocorrea.com.br/2026/12/destaque-no-fantastico-vereadora-de-ribamar-e-ligada-a-um-dos-autores-da-acao-contra-a-camara-de-sao-luis/",
-   "q": "2026-12-29T14:25:38.000Z",
+   "u": "https://clodoaldocorrea.com.br/2026/12/havan-contesta-cobranca-de-taxas-pela-prefeitura-para-manutencao-de-estatua/",
+   "q": "2026-12-28T22:30:00.000Z",
    "r": 2,
-   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/aldirlais.png"
+   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/estatua.jpg"
   },
   {
    "t": "MP recorre da decisão que suspendeu reajuste do subsídio do transporte coletivo de São Luís",
@@ -538,6 +574,237 @@
    "f": "https://balsasnoticias.com.br/wp-content/uploads/2026/12/wjpBrAYWQvxj8c2iVS9eRqgMtgForh63ysJbPYer.webp"
   },
   {
+   "t": "Flávio Dino dá 30 dias para Maranhão apresentar dados de fiscalização após avanço das queimadas",
+   "v": [
+    "Imirante"
+   ],
+   "u": "https://imirante.com/noticias/maranhao/2026/12/30/ipolitica-dino-cobra-fiscalizacao-queimadas-maranhao",
+   "q": "2026-12-30T17:48:17.000Z",
+   "r": 1
+  },
+  {
+   "t": "Por que o Tocantins registra tantos raios? Entenda o fenômeno e saiba como se proteger",
+   "v": [
+    "Bico 24 Horas"
+   ],
+   "u": "https://bico24horas.com.br/estado/por-que-o-tocantins-registra-tantos-raios-entenda-o-fenomeno-e-saiba-como-se-proteger/",
+   "q": "2026-12-30T17:44:34.000Z",
+   "r": 1,
+   "f": "https://bico24horas.com.br/wp-content/uploads/2026/12/RAIOS-Fotografo-Rafael-Batista.jpeg"
+  },
+  {
+   "t": "Réveillon deve movimentar mais de 40 mil passageiros na rodoviária de São Luís",
+   "v": [
+    "Imirante"
+   ],
+   "u": "https://imirante.com/mirantenews/noticias/sao-luis/2026/12/30/reveillon-deve-movimentar-40-mil-passageiros-r",
+   "q": "2026-12-30T17:43:56.000Z",
+   "r": 1
+  },
+  {
+   "t": "Matrículas para novos alunos da rede municipal de Teresina começam em janeiro de 2027; veja calendário",
+   "v": [
+    "G1 Piauí"
+   ],
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/30/matriculas-alunos-teresina-calendario.ghtml",
+   "q": "2026-12-30T17:43:38.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/0FWyP7CVAhprbmaAeUq2ZZZS8MM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/b/g9ZkB6Q4O4x08YKw3odQ/edicao-imagens-g1-2-.jpg"
+  },
+  {
+   "t": "Sine oferta 158 vagas de emprego no Piauí nesta quarta-feira (30); veja cargos",
+   "v": [
+    "G1 Piauí"
+   ],
+   "u": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/noticia/2026/12/30/sine-vagas-de-emprego-piaui.ghtml",
+   "q": "2026-12-30T17:42:10.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/3JMmbCWAgl_54cyBlp311RCdjVM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/Y/L0QhU8RyqAAu6DX7WAkg/cateira-1.jpg"
+  },
+  {
+   "t": "Homem é preso por transportar dois pássaros silvestres em gaiolas na BR-010, no MA",
+   "v": [
+    "G1 Maranhão"
+   ],
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/30/homem-e-preso-por-transportar-dois-passaros-silvestres-em-gaiolas-na-br-010-no-ma.ghtml",
+   "q": "2026-12-30T17:41:19.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/fsw_ZOsWdb8mdMr_wRoq-cov1io=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/D/dZpo7XS0SHuphfF40APQ/image-1600-fec5e75f9a6ae98248b8c7a11bda5e37.jpeg"
+  },
+  {
+   "t": "Passageiros enfrentam fila, atrasos e calor à espera de balsa para o Marajó no Terminal de Icoaraci, em Belém",
+   "v": [
+    "G1 Pará"
+   ],
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/30/passageiros-enfrentam-fila-atrasos-e-calor-a-espera-de-balsa-para-o-marajo-no-terminal-de-icoaraci-em-belem.ghtml",
+   "q": "2026-12-30T17:38:42.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/ucCky64CFDXzDU-15Va4y11ryO8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/1/or5DXLQZm1bAymkhWCEw/sem-titulo.png"
+  },
+  {
+   "t": "Governo cassa aposentadoria de R$ 23 mil do ex-diretor da PRF Silvinei Vasques",
+   "v": [
+    "Imirante"
+   ],
+   "u": "https://imirante.com/noticias/brasil/2026/12/30/ipolitica-governo-cassa-aposentadoria-r-23-mil-ex-diretor-prf-silvinei-vasques",
+   "q": "2026-12-30T17:33:13.000Z",
+   "r": 1
+  },
+  {
+   "t": "Réveillon Andorinhas 2027 terá quatro dias de festas, música eletrônica e gastronomia em Pirenópolis",
+   "v": [
+    "Jornal Opção Tocantins"
+   ],
+   "u": "https://www.jornalopcao.com.br/goias/reveillon-andorinhas-2027-tera-quatro-dias-de-festas-musica-eletronica-e-gastronomia-em-pirenopolis-908862/",
+   "q": "2026-12-30T17:32:57.000Z",
+   "r": 1,
+   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30173210/1798651929-6b3352321434f.webp"
+  },
+  {
+   "t": "Impactos das novas relações de trabalho na saúde mental e os riscos psicossociais são tema de estudo em Augustinópolis",
+   "v": [
+    "Bico 24 Horas"
+   ],
+   "u": "https://bico24horas.com.br/bico-do-papagaio/impactos-das-novas-relacoes-de-trabalho-na-saude-mental-e-os-riscos-psicossociais-sao-tema-de-estudo-em-augustinopolis/",
+   "q": "2026-12-30T17:30:11.000Z",
+   "r": 1,
+   "f": "https://bico24horas.com.br/wp-content/uploads/2026/12/PL6SLSRMHBLTGB88HEWEZ7Y5EZE1CNVKOSLALRVJMS.jpeg"
+  },
+  {
+   "t": "Animais exigem atenção na hora da queima de fogos; veja os cuidados que os tutores devem ter",
+   "v": [
+    "Difusora News"
+   ],
+   "u": "https://difusoranews.com/animais-exigem-atencao-na-hora-da-queima-de-fogos-veja-os-cuidados-que-os-tutores-devem-ter-com-os-bichinhos/",
+   "q": "2026-12-30T17:30:00.000Z",
+   "r": 1
+  },
+  {
+   "t": "Tocantins já contabiliza mais de 6 milhões de raios em 2026; veja os cuidados",
+   "v": [
+    "Gazeta do Cerrado"
+   ],
+   "u": "https://gazetadocerrado.com.br/tocantins/tocantins-ja-contabiliza-mais-de-6-milhoes-de-raios-em-2026-veja-os-cuidados/",
+   "q": "2026-12-30T17:27:09.000Z",
+   "r": 1,
+   "f": "https://uploads.gazetadocerrado.com.br/2025/12/RAIOS-Fotografo-Rafael-Batista-1.jpeg"
+  },
+  {
+   "t": "Mostra de cinema reúne filmes maranhenses, oficinas e rodas de conversa em janeiro",
+   "v": [
+    "G1 Maranhão"
+   ],
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/30/mostra-de-cinema-reune-filmes-maranhenses-oficinas-e-rodas-de-conversa-em-janeiro.ghtml",
+   "q": "2026-12-30T17:24:17.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/AXN6604VKYmHZFKVTNDCowPkOCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/j/ZT41rbRUCMEepR8RnzOg/mostra-vozes-e-mares-abre-inscricoes-para-curtas-metragens-produzidos-no-ma-3-.jpg"
+  },
+  {
+   "t": "Grávida, jovem que deixou amigo para trás no Pico Paraná volta à mesma trilha, passa mal e mobiliza resgate dos bombeiros",
+   "v": [
+    "Jornal Opção Tocantins"
+   ],
+   "u": "https://www.jornalopcao.com.br/ultimas-noticias/gravida-jovem-que-deixou-amigo-para-tras-no-pico-parana-volta-a-mesma-trilha-passa-mal-e-mobiliza-resgate-dos-bombeiros-908859/",
+   "q": "2026-12-30T17:23:17.000Z",
+   "r": 1,
+   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30172137/1798651295-fundo-vermelho-g1-3.webp"
+  },
+  {
+   "t": "Como engordar um gato?",
+   "v": [
+    "PortalCT"
+   ],
+   "u": "https://portalct.com.br/como-engordar-um-gato/",
+   "q": "2026-12-30T17:21:21.000Z",
+   "r": 1,
+   "f": "https://portalct.com.br/wp-content/uploads/2025/03/image-31-1024x702.jpeg"
+  },
+  {
+   "t": "VÍDEO: Raios e relâmpagos iluminam céu de cidade no Sudoeste do Piauí",
+   "v": [
+    "G1 Piauí"
+   ],
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/30/video-raios-e-relampagos-piaui.ghtml",
+   "q": "2026-12-30T17:19:58.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/x4oRttm7fuzAHXCCLXVPoRrIuiA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/t/ytXXOZRgWv4AceNGHVBg/design-sem-nome-6-.png"
+  },
+  {
+   "t": "Dois homens são presos por tentativa de feminicídio em Bacabal, no MA",
+   "v": [
+    "G1 Maranhão"
+   ],
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/30/dois-homens-sao-presos-por-tentativa-de-feminicidio-em-bacabal-no-ma.ghtml",
+   "q": "2026-12-30T17:06:10.000Z",
+   "r": 1,
+   "f": "https://s2-g1.glbimg.com/guHIqQgBg9ztOZw7saMzW61goBw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/b/M6lVrrS8KrpokQTAZJBA/montagens-1920-x-1080-px-2026-11-06t184826.937.png"
+  },
+  {
+   "t": "Blue Tree Premium São Luís projeta ocupação de 95% na noite de Réveillon",
+   "v": [
+    "O Imparcial"
+   ],
+   "u": "https://oimparcial.com.br/sao-luis/negocios/2026/12/blue-tree-ocupacao-reveillon/",
+   "q": "2026-12-30T17:06:01.000Z",
+   "r": 1
+  },
+  {
+   "t": "Câmara de Palmas aprova orçamento de R$ 2,9 bilhões para 2027; Educação concentra recursos",
+   "v": [
+    "Gazeta do Cerrado"
+   ],
+   "u": "https://gazetadocerrado.com.br/tocantins/palmas/camara-de-palmas-aprova-orcamento-de-r-29-bilhoes-para-2027-educacao-concentra-recursos/",
+   "q": "2026-12-30T17:05:18.000Z",
+   "r": 1,
+   "f": "https://uploads.gazetadocerrado.com.br/2026/12/Foto-001.jpeg"
+  },
+  {
+   "t": "Ataque a igreja em Moçambique deixa 34 cristãos decapitados e dezenas de desaparecidos",
+   "v": [
+    "Jornal Pequeno"
+   ],
+   "u": "https://jornalpequeno.com.br/2026/12/30/ataque-a-igreja-em-mocambique-deixa-34-cristaos-decapitados-e-dezenas-de-desaparecidos/",
+   "q": "2026-12-30T17:02:42.000Z",
+   "r": 1
+  },
+  {
+   "t": "Goiás na rota das tendências asiáticas: como Japão, Coreia do Sul e China movimentam a economia local",
+   "v": [
+    "Jornal Opção Tocantins"
+   ],
+   "u": "https://www.jornalopcao.com.br/ultimas-noticias/goias-na-rota-das-tendencias-asiaticas-como-japao-coreia-do-sul-e-china-movimentam-a-economia-local-908790/",
+   "q": "2026-12-30T17:00:00.000Z",
+   "r": 1,
+   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30150314/1798642993-daisoloja.webp"
+  },
+  {
+   "t": "Braide receberá R$ 33 mil e deputados estaduais terão salário de R$ 34,7 mil em 2027",
+   "v": [
+    "Blog do Minard"
+   ],
+   "u": "https://blogdominard.com.br/2026/12/braide-recebera-r-33-mil-e-deputados-estaduais-terao-salario-de-r-347-mil-em-2027/",
+   "q": "2026-12-30T16:58:30.000Z",
+   "r": 1
+  },
+  {
+   "t": "Maranhão anuncia saída de Pimentinha às vésperas de clássico",
+   "v": [
+    "Jornal Pequeno"
+   ],
+   "u": "https://jornalpequeno.com.br/2026/12/30/maranhao-anuncia-saida-de-pimentinha-as-vesperas-de-classico/",
+   "q": "2026-12-30T16:53:54.000Z",
+   "r": 1
+  },
+  {
+   "t": "Presidente do IMAPS presta contas das ações e condena ataques à instituição",
+   "v": [
+    "Diego Emir"
+   ],
+   "u": "https://diegoemir.com/2026/12/presidente-do-imaps-presta-contas-das-acoes-e-condena-ataques-a-instituicao/",
+   "q": "2026-12-30T16:52:32.000Z",
+   "r": 1
+  },
+  {
    "t": "Após Natal sem mortes, PRF reforça fiscalização nas rodovias para o Ano Novo em Goiás",
    "v": [
     "Jornal Opção Tocantins"
@@ -546,15 +813,6 @@
    "q": "2026-12-30T16:45:00.000Z",
    "r": 1,
    "f": "https://cdn.jornalopcao.com.br/assets/2026/09/20143946/1789915182-lula-prf.webp"
-  },
-  {
-   "t": "Justiça determina nova eleição da Mesa Diretora da Câmara de Penalva em até 15 dias",
-   "v": [
-    "Folha do Maranhão"
-   ],
-   "u": "https://folhadomaranhao.com/2026/12/justica-determina-nova-eleicao-da-mesa-diretora-da-camara-de-penalva-em-ate-15-dias/",
-   "q": "2026-12-30T16:39:28.000Z",
-   "r": 1
   },
   {
    "t": "Fundação Antônio Dino encerra programação dos 50 anos; Aldenora Bello segue como CACON no SUS",
@@ -585,15 +843,6 @@
    "f": "https://s2-g1.glbimg.com/G_PTPZeHqXkspAvLTwVr5DLMvzI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/UtGm2AQbiasnpXNKEmgQ/edicao-imagens-g1-57-.jpg"
   },
   {
-   "t": "Baguete recheada no forno",
-   "v": [
-    "Imirante"
-   ],
-   "u": "https://imirante.com/culinaria/sao-luis/2026/12/30/baguete-recheada-forno",
-   "q": "2026-12-30T16:21:00.000Z",
-   "r": 1
-  },
-  {
    "t": "À espera de possível visita em 2027, Goiânia é citada pelo papa Leão XIV no Vaticano; vídeo",
    "v": [
     "Jornal Opção Tocantins"
@@ -622,15 +871,6 @@
    "r": 1
   },
   {
-   "t": "Inova Indústria leva produtos maranhenses ao público durante Natal de São Luís",
-   "v": [
-    "Jornal Pequeno"
-   ],
-   "u": "https://jornalpequeno.com.br/2026/12/30/inova-industria-leva-produtos-maranhenses-ao-publico-durante-natal-de-sao-luis/",
-   "q": "2026-12-30T16:15:27.000Z",
-   "r": 1
-  },
-  {
    "t": "Mãe é investigada por desviar R$ 20 mil de formatura do próprio filho e de outras crianças",
    "v": [
     "Jornal Opção Tocantins"
@@ -650,14 +890,13 @@
    "r": 1
   },
   {
-   "t": "Presidentes do México e do Peru não irão à posse de Lula",
+   "t": "Falhas no sistema do Detran dificultam renovação da CNH",
    "v": [
-    "Jornal Opção Tocantins"
+    "Difusora News"
    ],
-   "u": "https://www.jornalopcao.com.br/ultimas-noticias/presidentes-do-mexico-e-do-peru-nao-irao-a-posse-de-lula-908816/",
-   "q": "2026-12-30T15:18:56.000Z",
-   "r": 1,
-   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30151711/1798643830-lula-g20-1.webp"
+   "u": "https://difusoranews.com/falhas-no-sistema-do-detran-dificultam-renovacao-da-cnh/",
+   "q": "2026-12-30T15:18:08.000Z",
+   "r": 1
   },
   {
    "t": "Governo do Pará altera regras para declaração do imposto sobre heranças e doações; veja o que muda",
@@ -668,16 +907,6 @@
    "q": "2026-12-30T15:13:14.000Z",
    "r": 1,
    "f": "https://s2-g1.glbimg.com/KG_kUWBmOSEaIGbR_EcL5FqXZm4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/R/PAeg0YSmAjcnQ7Bze8Aw/18695-d8516b7e-e8a1-ee52-b1cf-10519fb6ce17.jpg"
-  },
-  {
-   "t": "Condenado por participação na trama golpista, ex-diretor da PRF tem aposentadoria de R$ 23 mil cassada",
-   "v": [
-    "Jornal Opção Tocantins"
-   ],
-   "u": "https://www.jornalopcao.com.br/ultimas-noticias/condenado-por-participacao-na-trama-golpista-ex-diretor-da-prf-tem-aposentadoria-de-r-23-mil-cassada-908814/",
-   "q": "2026-12-30T15:11:38.000Z",
-   "r": 1,
-   "f": "https://cdn.jornalopcao.com.br/assets/2023/07/Silvinei-Vasques.jpg"
   },
   {
    "t": "Juíza manda ao TJ-MA processo em que Cláudio Cunha é acusado de corrupção",
@@ -708,16 +937,6 @@
    "r": 1
   },
   {
-   "t": "Falso funcionário de operadora é preso suspeito de aplicar golpes e desviar aposentadorias de idosos em Aparecida",
-   "v": [
-    "Jornal Opção Tocantins"
-   ],
-   "u": "https://www.jornalopcao.com.br/policia/homem-e-preso-suspeito-de-aplicar-golpes-financeiros-contra-idosos-em-aparecida-de-goiania-908787/",
-   "q": "2026-12-30T14:48:37.000Z",
-   "r": 1,
-   "f": "https://cdn.jornalopcao.com.br/assets/2026/12/30131730/1798636649-jiuhygtfc.webp"
-  },
-  {
    "t": "Ladrão invade joalheria pelo telhado e furta mais de R$ 1 milhão em joias em Santa Inês, diz proprietário",
    "v": [
     "G1 Maranhão"
@@ -726,6 +945,15 @@
    "q": "2026-12-30T14:45:12.000Z",
    "r": 1,
    "f": "https://s2-g1.glbimg.com/ihOU-iU_Oe0j4BxZgRfWBmsTzIE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/G/xcDikUQAamBhIDJht7AQ/montagens-1920-x-1080-px-1-.png"
+  },
+  {
+   "t": "Maranhão produz 38,4 milhões de abacaxis e ocupa a 10ª posição no Brasil",
+   "v": [
+    "Difusora News"
+   ],
+   "u": "https://difusoranews.com/maranhao-produz-384-milhoes-de-abacaxis-e-ocupa-a-10a-posicao-no-brasil/",
+   "q": "2026-12-30T14:40:57.000Z",
+   "r": 1
   },
   {
    "t": "Mulher é encontrada morta dentro de mala enterrada no quintal de casa em Ananindeua; filho e inquilino são presos",
@@ -745,6 +973,15 @@
    "q": "2026-12-30T14:29:58.000Z",
    "r": 1,
    "f": "https://s2-g1.glbimg.com/X1Hzq51A-iG0tajL8P3Hvdu_Smg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/5/lABjcLSAK6x5MZAqF6SQ/edicao-imagens-g1-5-.jpg"
+  },
+  {
+   "t": "Maranhense é indicado para comandar o Banco do Brasil",
+   "v": [
+    "Difusora News"
+   ],
+   "u": "https://difusoranews.com/maranhense-e-indicado-para-comandar-o-banco-do-brasil/",
+   "q": "2026-12-30T14:24:22.000Z",
+   "r": 1
   },
   {
    "t": "Vídeo: pedestre de 78 anos morre após ser atropelado enquanto atravessava faixa no PI",
@@ -776,6 +1013,15 @@
    "f": "https://uploads.gazetadocerrado.com.br/2026/12/F1-Ultima-folha-salarial-da-atual-gestao-do-Governo-do-Tocantins-soma-R-3307-milhoes-e-contempla-os-recursos-destinados-ao-Piso-Nacional-da-Enfermagem-Adilvan-Nogueira-Governo-do-Tocantins.jpg"
   },
   {
+   "t": "Comandante da PM mostra homem apagando pichações de parede em Coroatá",
+   "v": [
+    "Difusora News"
+   ],
+   "u": "https://difusoranews.com/comandante-da-pm-mostra-homem-apagando-pichacoes-de-parede-em-coroata/",
+   "q": "2026-12-30T13:48:48.000Z",
+   "r": 1
+  },
+  {
    "t": "Pagamento de salários no TO gera reclamações entre servidores que ainda aguardam depósito",
    "v": [
     "Gazeta do Cerrado"
@@ -784,6 +1030,16 @@
    "q": "2026-12-30T13:40:58.000Z",
    "r": 1,
    "f": "https://uploads.gazetadocerrado.com.br/2026/03/F-Fachada-norte-do-Palacio-Araguaia-Governador-Jose-Wilson-Siqueira-Campos-Foto-Ademir-dos-Anjos-GovTO-1.jpg"
+  },
+  {
+   "t": "Brandão sanciona leis que mantêm salários de Braide, vice, secretários e deputados",
+   "v": [
+    "John Cutrim"
+   ],
+   "u": "https://johncutrim.com.br/brandao-sanciona-leis-que-mantem-salarios-de-braide-vice-secretarios-e-deputados/?utm_source=rss&utm_medium=rss&utm_campaign=brandao-sanciona-leis-que-mantem-salarios-de-braide-vice-secretarios-e-deputados",
+   "q": "2026-12-30T13:38:31.000Z",
+   "r": 1,
+   "f": "https://johncutrim.com.br/wp-content/uploads/2026/10/brandao-e-braide.jpg"
   },
   {
    "t": "Desembargadora Lucicleide Pereira Belo disputa vaga no STJ",
@@ -852,15 +1108,6 @@
    "r": 1
   },
   {
-   "t": "Ministério da Saúde autoriza repasse de R$ 51,4 milhões para 24 municípios do Maranhão",
-   "v": [
-    "Folha do Maranhão"
-   ],
-   "u": "https://folhadomaranhao.com/2026/12/ministerio-da-saude-autoriza-repasse-de-r-514-milhoes-para-24-municipios-do-maranhao/",
-   "q": "2026-12-30T12:12:54.000Z",
-   "r": 1
-  },
-  {
    "t": "Corpo carbonizado é encontrado às margens de rodovia no PI; família reconhece como sendo de homem desaparecido, diz PM",
    "v": [
     "G1 Piauí"
@@ -909,14 +1156,14 @@
    "f": "https://s2-g1.glbimg.com/4MJcmxzSRUAR0HdHug5D1eocmWw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/Y/xRea5BQjOnUSFEk1WQHA/screenshot-2026-12-30-082912.png"
   },
   {
-   "t": "Criminosos invadem casa e matam mulher a tiros em Teresina; polícia investiga",
+   "t": "Consumidores podem negociar contas de energia atrasadas até esta quinta-feira (31); veja como",
    "v": [
-    "G1 Piauí"
+    "G1 Tocantins"
    ],
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/30/crime-teresina.ghtml",
-   "q": "2026-12-30T11:42:45.000Z",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/30/consumidores-podem-negociar-contas-de-energia-atrasadas-ate-esta-quinta-feira-31-veja-como.ghtml",
+   "q": "2026-12-30T11:46:30.000Z",
    "r": 1,
-   "f": "https://s2-g1.glbimg.com/8rYMaQ8cAnRuz-kBWc10bviP2Vw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/c/v/RUWApnQrqk53gc1MLY9Q/img-6544.jpg"
+   "f": "https://s2-g1.glbimg.com/AeT1jufANgSkk6Ry4gUdyosYZ0w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/c/k/j54CHQSyaU78AHkdwmow/whatsapp-image-2020-04-13-at-09.18.20.jpeg"
   },
   {
    "t": "Calor, céu nublado e chuva: veja como fica o tempo em Palmas no Ano Novo",
@@ -929,6 +1176,15 @@
    "f": "https://uploads.gazetadocerrado.com.br/2026/11/Chuva.jpeg"
   },
   {
+   "t": "Acessibilidade no réveillon de São Luís: o que foi informado sobre as festas da Prefeitura e do Estado",
+   "v": [
+    "O Imparcial"
+   ],
+   "u": "https://oimparcial.com.br/sao-luis/cidades/2026/12/acessibilidade-reveillons-sao-luis-2027/",
+   "q": "2026-12-30T11:30:00.000Z",
+   "r": 1
+  },
+  {
    "t": "Lula define nomes para o Planalto e prepara novos anúncios de ministros",
    "v": [
     "Blog do Minard"
@@ -936,16 +1192,6 @@
    "u": "https://blogdominard.com.br/2026/12/lula-define-nomes-para-o-planalto-e-prepara-novos-anuncios-de-ministros/",
    "q": "2026-12-30T11:23:32.000Z",
    "r": 1
-  },
-  {
-   "t": "Lei proíbe fogos com estampido em Palmas e no Tocantins; multa pode chegar a R$ 5 mil",
-   "v": [
-    "Gazeta do Cerrado"
-   ],
-   "u": "https://gazetadocerrado.com.br/tocantins/palmas/lei-proibe-fogos-com-estampido-em-palmas-e-no-tocantins-multa-pode-chegar-a-r-5-mil/",
-   "q": "2026-12-30T11:07:28.000Z",
-   "r": 1,
-   "f": "https://uploads.gazetadocerrado.com.br/2026/12/Fogos.jpg"
   },
   {
    "t": "Lula telefona para ditador de Cuba e presta solidariedade",
@@ -956,6 +1202,15 @@
    "q": "2026-12-30T11:06:55.000Z",
    "r": 1,
    "f": "https://gilbertoleda.com.br/wp-content/uploads/2026/12/image-244-1024x613.png"
+  },
+  {
+   "t": "Grande São Luís teve PIB de R$ 49,8 bilhões em 2023 e ficou em 5º no Nordeste, atrás de Natal",
+   "v": [
+    "O Imparcial"
+   ],
+   "u": "https://oimparcial.com.br/economia/2026/12/pib-grande-sao-luis-2023/",
+   "q": "2026-12-30T11:02:23.000Z",
+   "r": 1
   },
   {
    "t": "Velten tenta chegar ao STJ pela terceira vez",
@@ -986,16 +1241,6 @@
    "r": 1
   },
   {
-   "t": "Resultado da Lotofácil 3866: quatro apostas do Piauí acertam números; veja valores",
-   "v": [
-    "G1 Piauí"
-   ],
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/30/lotofacil-3866-resultado-pi.ghtml",
-   "q": "2026-12-30T09:40:59.000Z",
-   "r": 1,
-   "f": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png"
-  },
-  {
    "t": "Rota aventureira reúne atrativos com águas cristalinas e formações rochosas no Tocantins",
    "v": [
     "G1 Tocantins"
@@ -1006,610 +1251,696 @@
    "f": "https://s2-g1.glbimg.com/_22REfZzfEsbQjeBtmCdpdTza94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/n/EHkiUyQSCSbbdA7rv7SA/foto-e-montagem-vertical-65-.jpg"
   },
   {
-   "t": "Por que os cães adoram bolas de tênis?",
+   "t": "O que se sabe sobre o acidente que vitimou o goleiro Diógenes Vinícius, do Santos",
    "v": [
-    "PortalCT"
-   ],
-   "u": "https://portalct.com.br/por-que-os-caes-adoram-bolas-de-tenis/",
-   "q": "2026-12-30T05:01:36.000Z",
-   "r": 1,
-   "f": "https://portalct.com.br/wp-content/uploads/2025/03/image-30-1024x702.jpeg"
-  },
-  {
-   "t": "AUGUSTINÓPOLIS: Idoso morre à espera de UTI no HRAUG. Empresa suspendeu atendimentos por falta de pagamentos",
-   "v": [
-    "Folha do Bico"
-   ],
-   "u": "https://folhadobico.com.br/augustinopolis-idoso-morre-a-espera-de-uti-no-hraug-empresa-suspendeu-atendimentos-por-falta-de-pagamentos/?utm_source=rss&utm_medium=rss&utm_campaign=augustinopolis-idoso-morre-a-espera-de-uti-no-hraug-empresa-suspendeu-atendimentos-por-falta-de-pagamentos",
-   "q": "2026-12-30T00:43:45.000Z",
-   "r": 1
-  },
-  {
-   "t": "Dois jovens de 18 anos são detidos por suspeita de matar homem de 43 anos em Chapada de Areia (TO)",
-   "v": [
-    "Surgiu"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/dois-jovens-de-18-anos-sao-detidos-por-suspeita-de-matar-homem-de-43-anos-em-chapada-de-areia-to/",
-   "q": "2026-12-30T00:31:41.000Z",
-   "r": 1,
-   "f": "https://i0.wp.com/surgiu.com.br/wp-content/uploads/2026/11/image-20261116-imagejpg-4032x2688-1-1-1.jpg?resize=1600%2C900&ssl=1"
-  },
-  {
-   "t": "Brasil adia para 2034 o bloqueio do trânsito de bovinos e búfalos sem identificação",
-   "v": [
-    "Folha do Bico"
-   ],
-   "u": "https://folhadobico.com.br/brasil-adia-para-2034-o-bloqueio-do-transito-de-bovinos-e-bufalos-sem-identificacao/?utm_source=rss&utm_medium=rss&utm_campaign=brasil-adia-para-2034-o-bloqueio-do-transito-de-bovinos-e-bufalos-sem-identificacao",
-   "q": "2026-12-30T00:18:40.000Z",
-   "r": 1
-  },
-  {
-   "t": "PRAIA NORTE: Dil e Cabeça podem iniciar oficialmente campanhas na sexta (1ª)",
-   "v": [
-    "Folha do Bico"
-   ],
-   "u": "https://folhadobico.com.br/praia-norte-dil-e-cabeca-podem-iniciar-oficialmente-campanhas-na-sexta-1a/?utm_source=rss&utm_medium=rss&utm_campaign=praia-norte-dil-e-cabeca-podem-iniciar-oficialmente-campanhas-na-sexta-1a",
-   "q": "2026-12-30T00:07:14.000Z",
-   "r": 1,
-   "f": "https://folhadobico.com.br/wp-content/uploads/2026/12/111.jpg"
-  },
-  {
-   "t": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-   "v": [
-    "Gilberto Léda"
-   ],
-   "u": "https://gilbertoleda.com.br/2026/12/29/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro/",
-   "q": "2026-12-30T00:05:02.000Z",
-   "r": 1,
-   "f": "https://gilbertoleda.com.br/wp-content/uploads/2026/12/image-243-1024x613.png"
-  },
-  {
-   "t": "Charlotte Hornets x Orlando Magic: onde assistir ao vivo, horário e tudo sobre o jogo pela NBA",
-   "v": [
-    "Surgiu"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/charlotte-hornets-x-orlando-magic-onde-assistir-ao-vivo-horario-e-tudo-sobre-o-jogo-de-hoje-pela-nba/",
-   "q": "2026-12-29T23:45:58.000Z",
-   "r": 1,
-   "f": "https://i0.wp.com/cdn.surgiu.com.br/wp-content/uploads/2026/12/duelo-neon-hornets-vs-magic.jpg?resize=1670%2C941&ssl=1"
-  },
-  {
-   "t": "Polícia Civil procura homem suspeito de tentar matar jovem com 15 golpes de faca em Gurupi",
-   "v": [
-    "Bico 24 Horas"
-   ],
-   "u": "https://bico24horas.com.br/policial/policia-civil-procura-homem-suspeito-de-tentar-matar-jovem-com-15-golpes-de-faca-em-gurupi/",
-   "q": "2026-12-29T22:58:27.000Z",
-   "r": 1
-  },
-  {
-   "t": "Salário dos servidores do Tocantins: governo pode pagar até o quinto dia útil de janeiro? Entenda",
-   "v": [
-    "Surgiu"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/salario-dos-servidores-do-tocantins-governo-pode-pagar-ate-o-quinto-dia-util-de-janeiro-entenda/",
-   "q": "2026-12-29T22:43:12.000Z",
-   "r": 1,
-   "f": "https://i0.wp.com/cdn.surgiu.com.br/wp-content/uploads/2026/05/f1-governo-do-tocantins-palacio-do-araguaia-scaled-e1798584292322.jpg?resize=1930%2C1170&ssl=1"
-  },
-  {
-   "t": "Gurupi fecha 2026 com salto no Ideb, Selo Ouro na alfabetização e mais de R$ 300 mil em prêmios",
-   "v": [
-    "Portal do Amaral"
-   ],
-   "u": "https://portaldoamaral.com.br/gurupi-fecha-2026-com-salto-no-ideb-selo-ouro-na-alfabetizacao-e-mais-de-r-300-mil-em-premios/",
-   "q": "2026-12-29T22:39:41.000Z",
-   "r": 1
-  },
-  {
-   "t": "Últimos dias para renegociar dívidas de energia com descontos de até 100%",
-   "v": [
-    "Portal do Amaral"
-   ],
-   "u": "https://portaldoamaral.com.br/ultimos-dias-para-renegociar-dividas-de-energia-com-descontos-de-ate-100/",
-   "q": "2026-12-29T22:34:54.000Z",
-   "r": 1
-  },
-  {
-   "t": "Vereador cobra rateio de R$ 32 mi do Fundeb em Vargem Grande",
-   "v": [
-    "Marrapá"
-   ],
-   "u": "https://marrapa.com/2026/12/29/vereador-cobra-rateio-de-r-32-mi-do-fundeb-em-vargem-grande/",
-   "q": "2026-12-29T22:33:15.000Z",
-   "r": 1
-  },
-  {
-   "t": "Natalzão CDL Palmas define últimos ganhadores de carros, motos e iPhones nesta quarta (30)",
-   "v": [
-    "Portal do Amaral"
-   ],
-   "u": "https://portaldoamaral.com.br/natalzao-cdl-palmas-define-ultimos-ganhadores-de-carros-motos-e-iphones-nesta-quarta-30/",
-   "q": "2026-12-29T22:31:49.000Z",
-   "r": 1
-  },
-  {
-   "t": "“Filha de aluguel”: mulher viraliza ao oferecer companhia e cobrar por hora no Brasil",
-   "v": [
-    "Surgiu"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/filha-de-aluguel-mulher-viraliza-ao-oferecer-companhia-e-cobrar-por-hora-no-brasil/",
-   "q": "2026-12-29T22:21:20.000Z",
-   "r": 1,
-   "f": "https://i0.wp.com/cdn.surgiu.com.br/wp-content/uploads/2026/12/filha-de-aluguel.jpg?resize=1766%2C1154&ssl=1"
-  },
-  {
-   "t": "Prefeitura de Ribamar esclarece sobre seletivo para educação",
-   "v": [
-    "Clodoaldo Corrêa"
-   ],
-   "u": "https://clodoaldocorrea.com.br/2026/12/prefeitura-de-ribamar-esclarece-sobre-seletivo-para-educacao/",
-   "q": "2026-12-29T22:01:38.000Z",
-   "r": 1,
-   "f": "https://clodoaldocorrea.com.br/wp-content/uploads/2026/12/processo-seletivo-sao-jose-do-ribamar-ma.avif"
-  },
-  {
-   "t": "Concurso em Campo Limpo de Goiás abre 105 vagas",
-   "v": [
-    "Surgiu"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/concurso-campo-limpo-de-goias/",
-   "q": "2026-12-29T21:39:10.000Z",
-   "r": 1,
-   "f": "https://i0.wp.com/surgiu.com.br/wp-content/uploads/2026/10/alunos.jpeg?resize=1600%2C1060&ssl=1"
-  },
-  {
-   "t": "Paraíso do Tocantins volta aos holofotes: novos detalhes revelam como Jordana conheceu Vini Jr.",
-   "v": [
-    "Surgiu"
-   ],
-   "u": "https://surgiu.com.br/2026/12/29/paraiso-do-tocantins-volta-aos-holofotes-novos-detalhes-revelam-como-jordana-conheceu-vini-jr/",
-   "q": "2026-12-29T21:33:43.000Z",
-   "r": 1,
-   "f": "https://i0.wp.com/cdn.surgiu.com.br/wp-content/uploads/2026/12/jordana-e-vini.jpg?resize=1467%2C821&ssl=1"
-  },
-  {
-   "t": "Suspeito de participar da morte de agente da PRF é preso em Boa Vista do Gurupi",
-   "v": [
-    "Difusora News"
-   ],
-   "u": "https://difusoranews.com/suspeito-de-participar-da-morte-de-policial-rodoviario-federal-e-preso-em-boa-vista-do-gurupi/",
-   "q": "2026-12-29T21:25:22.000Z",
-   "r": 1
-  },
-  {
-   "t": "ARAGUATINS: Emenda de R$ 100 mil destinada por Dr. Danilo Alencar é paga para reforçar a saúde",
-   "v": [
-    "Bico 24 Horas"
-   ],
-   "u": "https://bico24horas.com.br/bico-do-papagaio/araguatins-emenda-de-r-100-mil-destinada-por-dr-danilo-alencar-e-paga-para-reforcar-a-saude/",
-   "q": "2026-12-29T21:17:29.000Z",
-   "r": 1,
-   "f": "https://bico24horas.com.br/wp-content/uploads/2026/12/ee81652a476df1d25082302d7c3bdcea.jpeg"
-  },
-  {
-   "t": "De office boy a empresário com dez unidades: a trajetória de Ricardo na construção de uma rede nacional de contabilidade",
-   "v": [
-    "Diário Tocantinense"
-   ],
-   "u": "https://diariotocantinense.com.br/2026/12/29/de-office-boy-a-empresario-com-dez-unidades-a-trajetoria-de-ricardo-na-construcao-de-uma-rede-nacional-de-contabilidade/",
-   "q": "2026-12-29T21:10:32.000Z",
-   "r": 1
-  },
-  {
-   "t": "Fim de ano: hotéis de São Luís têm alta procura e destinos do interior também devem receber turistas",
-   "v": [
-    "Difusora News"
-   ],
-   "u": "https://difusoranews.com/rascunho-automatico-4/",
-   "q": "2026-12-29T20:56:23.000Z",
-   "r": 1
-  },
-  {
-   "t": "Entrevista especial: Rainha do Crédito, Eliane Moreira dá dicas para empresários em 2027 e aponta oportunidades para o desenvolvimento do Tocantins",
-   "v": [
-    "Gazeta do Cerrado"
-   ],
-   "u": "https://gazetadocerrado.com.br/tocantins/entrevista-especial-rainha-do-credito-eliane-moreira-da-dicas-para-empresarios-em-2027-e-aponta-oportunidades-para-o-desenvolvimento-do-tocantins/",
-   "q": "2026-12-29T20:48:56.000Z",
-   "r": 1,
-   "f": "https://uploads.gazetadocerrado.com.br/2026/12/WhatsApp-Image-2026-12-29-at-17.39.39.jpeg"
-  },
-  {
-   "t": "Difusora admite crise e não dá prazo para quitar pagamentos",
-   "v": [
-    "Marrapá"
-   ],
-   "u": "https://marrapa.com/2026/12/29/difusora-admite-crise-e-nao-da-prazo-para-quitar-pagamentos/",
-   "q": "2026-12-29T20:44:23.000Z",
-   "r": 1
-  },
-  {
-   "t": "Gestão André Leão resgata tradição e prepara grande Réveillon para celebrar a chegada de 2027 em Pinheiro",
-   "v": [
-    "Diego Emir"
-   ],
-   "u": "https://diegoemir.com/2026/12/gestao-andre-leao-resgata-tradicao-e-prepara-grande-reveillon-para-celebrar-a-chegada-de-2027-em-pinheiro/",
-   "q": "2026-12-29T20:40:48.000Z",
-   "r": 1
-  },
-  {
-   "t": "Marinha abre investigação sobre acidente que matou goleiro Diógenes",
-   "v": [
-    "Jovem Pan",
-    "O Globo",
-    "Veja",
-    "Gazeta Esportiva",
-    "InfoMoney"
-   ],
-   "u": "https://jovempan.com.br/esportes/futebol/santos/marinha-abre-investigacao-sobre-acidente-que-matou-goleiro-diogenes/",
-   "q": "2026-12-30T16:48:28.000Z",
-   "r": 10,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/3xSyzrrJ-NrCAN6HMljD1lUxpD0=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/O/P/bEVzQVRia1AZixzN0P1A/design-sem-nome-7-.png",
-   "fn": "O Globo"
-  },
-  {
-   "t": "Corpo de goleiro do Santos chega ao IML de Cabo Frio após acidente de lancha em Búzios",
-   "v": [
-    "G1",
-    "ge",
+    "Gazeta do Povo",
     "Hugo Gloss",
-    "CartaCapital",
-    "Folha"
-   ],
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/30/corpo-de-goleiro-do-santos-chega-ao-iml-apos-acidente-com-lanchas-em-buzios.ghtml",
-   "q": "2026-12-30T16:32:41.000Z",
-   "r": 9,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/MpZY6H5n5Gl0ARpNkO37w5g_dGw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/H/jxsuleR2efal7tSFsKgA/morte-iml.png"
-  },
-  {
-   "t": "Rival do Santos na Libertadores presta solidariedade após morte de Diógenes",
-   "v": [
-    "Metrópoles",
-    "CNN Brasil",
-    "Jovem Pan",
     "ge",
-    "CartaCapital"
-   ],
-   "u": "https://www.metropoles.com/esportes/rival-do-santos-na-libertadores-presta-solidariedade-apos-morte-de-diogenes",
-   "q": "2026-12-30T16:46:50.000Z",
-   "r": 8,
-   "a": "Brasil",
-   "f": "https://images.metroimg.com/2026/12/gettyimages-2298648090.jpg"
-  },
-  {
-   "t": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba após ataques",
-   "v": [
     "Metrópoles",
-    "Poder360",
-    "O Globo",
-    "Agência Brasil",
-    "Exame"
-   ],
-   "u": "https://www.metropoles.com/mundo/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba-apos-ataques",
-   "q": "2026-12-30T16:40:42.000Z",
-   "r": 8,
-   "a": "Brasil",
-   "f": "https://images.metroimg.com/2025/08/20080818/papa-leao-xiv-6.jpg"
-  },
-  {
-   "t": "Governo Lula cassa aposentadoria de Silvinei Vasques",
-   "v": [
-    "Revista Oeste",
-    "Gazeta do Povo",
-    "Folha",
-    "InfoMoney",
-    "Jovem Pan"
-   ],
-   "u": "https://revistaoeste.com/politica/governo-lula-cassa-aposentadoria-de-silvinei-vasques/",
-   "q": "2026-12-30T16:37:07.000Z",
-   "r": 7,
-   "a": "Brasil",
-   "f": "https://medias.revistaoeste.com/wp-content/uploads/2024/02/Silvinei-1-300x200.jpg.webp"
-  },
-  {
-   "t": "Imprensa mundial repercute morte do goleiro Diógenes e tragédia em Búzios",
-   "v": [
-    "Folha",
-    "G1",
-    "UOL",
-    "CNN Brasil",
-    "ICL Notícias"
-   ],
-   "u": "https://www1.folha.uol.com.br/esporte/2026/12/imprensa-mundial-repercute-morte-do-goleiro-diogenes-e-tragedia-em-buzios.shtml",
-   "q": "2026-12-30T16:42:00.000Z",
-   "r": 5,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/nzrn8Kd9Iogd6H0d5rpNVBXSeNg=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/M/t/YcuxsATaOQlDAYm8GjSg/neymar-diogenes-santos-e1798595751771.webp",
-   "fn": "O Globo"
-  },
-  {
-   "t": "Lula sanciona Lei do Streaming com restrições às plataformas",
-   "v": [
-    "O Antagonista",
-    "O Globo",
-    "Revista Oeste",
-    "Folha",
-    "CNN Brasil"
-   ],
-   "u": "https://oantagonista.com.br/brasil/lula-sanciona-lei-do-streaming-com-restricoes-as-plataformas/",
-   "q": "2026-12-30T16:20:39.000Z",
-   "r": 5,
-   "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/03/Streaming-1.png"
-  },
-  {
-   "t": "Onda de calor: Inmet prorroga alerta vermelho para 100 cidades do Leste de Minas; veja a lista",
-   "v": [
-    "G1",
-    "UOL",
-    "Jovem Pan",
-    "ICL Notícias",
-    "Congresso em Foco"
-   ],
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/30/onda-de-calor-inmet-prorroga-alerta-vermelho-para-100-cidades-do-leste-de-minas-veja-a-lista.ghtml",
-   "q": "2026-12-30T16:10:48.000Z",
-   "r": 5,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/1G9nPHTifVsmXJ72_pdDHsREka8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/D/aFsbleRHeXnNwCcLWPcg/carol-2026-12-30t130810.912.png"
-  },
-  {
-   "t": "Executivos da Gucci dizem que exploram clientes como ‘vacas leiteiras’ e deflagram crise na marca",
-   "v": [
-    "Veja",
-    "Exame",
-    "Folha",
-    "G1 Economia"
-   ],
-   "u": "https://veja.abril.com.br/economia/executivos-da-gucci-dizem-que-exploram-clientes-como-vacas-leiteiras-e-deflagram-crise-na-marca/",
-   "q": "2026-12-30T16:23:30.000Z",
-   "r": 4,
-   "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2016/06/loja-luxo-gucci-londres-20110124-02-original1.jpeg"
-  },
-  {
-   "t": "Ucrânia, Cuba e 3.404 prisioneiros em casa no Ano-Novo: o que Putin e Trump trataram no 8º telefonema do ano",
-   "v": [
-    "Gazeta do Povo",
-    "Metrópoles",
-    "Poder360",
     "Veja"
    ],
-   "u": "https://www.gazetadopovo.com.br/mundo/ucrania-cuba-e-3-404-prisioneiros-em-casa-no-ano-novo-o-que-putin-e-trump-trataram-no-8o-telefonema-do-ano/",
-   "q": "2026-12-30T16:00:39.000Z",
-   "r": 4,
+   "u": "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-acidente-que-vitimou-o-goleiro-diogenes-vinicius-do-santos/",
+   "q": "2026-12-30T18:03:14.000Z",
+   "r": 12,
    "a": "Brasil",
-   "f": "https://media.gazetadopovo.com.br/2026/12/30130034/01MB3TTMVR0W8MXWVCRY6RGKKF-960x540.jpg"
+   "f": "https://media.gazetadopovo.com.br/2026/12/30144023/Design-sem-nome-1-2-960x540.jpg"
   },
   {
-   "t": "Milei, Bukele e Espriella apoiam Trump e Rubio no ataque à Cuba",
+   "t": "Governo cassa aposentadoria de Silvinei Vasques, ex-chefe da PRF",
    "v": [
-    "CartaCapital",
-    "Folha",
-    "CNN Brasil",
-    "G1 Política"
-   ],
-   "u": "https://www.cartacapital.com.br/mundo/milei-bukele-e-espriella-apoiam-trump-e-rubio-no-ataque-a-cuba/",
-   "q": "2026-12-30T14:53:09.000Z",
-   "r": 4,
-   "a": "Brasil",
-   "f": "https://www.cartacapital.com.br/wp-content/uploads/2026/04/Trump-Escudo-Foto-Casa-Branca1.jpg"
-  },
-  {
-   "t": "Empresário diz que Diógenes não sabia nadar e se jogou para salvar bebê: \"Ato de desespero e amor\"",
-   "v": [
-    "ge",
-    "UOL",
-    "CNN Brasil"
-   ],
-   "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/empresario-diz-que-diogenes-nao-sabia-nadar-e-se-jogou-para-salvar-bebe-ato-de-desespero-e-amor.ghtml",
-   "q": "2026-12-30T16:42:31.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif"
-  },
-  {
-   "t": "Justiça determina que Prefeitura do Rio ofereça água gratuita em todos os polos do Réveillon",
-   "v": [
-    "O Globo",
-    "UOL",
-    "Brasil de Fato"
-   ],
-   "u": "https://oglobo.globo.com/rio/noticia/2026/12/30/justica-determina-que-prefeitura-do-rio-ofereca-agua-gratuita-em-todos-os-polos-do-reveillon.ghtml",
-   "q": "2026-12-30T16:41:03.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/bIdY1FugR-hmREJAULeCLwPtBPc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/l/F/jBeZdWTSy9IerYmALQdw/113414387-ri-rio-de-janeiro-rj-31-12-2025-ultimo-dia-do-ano-reveillon-na-praia-de-copacabana-pal.jpg"
-  },
-  {
-   "t": "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
-   "v": [
-    "Terra",
-    "Gazeta do Povo",
-    "Brasil de Fato"
-   ],
-   "u": "https://www.terra.com.br/noticias/sem-luz-e-sem-combustivel-cuba-e-mesmo-uma-ameaca-aos-estados-unidos,72f096725b33fc12efac3d1ab424b8e91mzt9tan.html",
-   "q": "2026-12-30T16:31:49.000Z",
-   "r": 3,
-   "a": "Brasil"
-  },
-  {
-   "t": "Diógenes cuidava da carreira do irmão mais novo, goleiro do Palmeiras",
-   "v": [
-    "Metrópoles",
-    "ge",
-    "CNN Brasil"
-   ],
-   "u": "https://www.metropoles.com/sao-paulo/diogenes-cuidava-da-carreira-do-irmao-mais-novo-goleiro-do-palmeiras",
-   "q": "2026-12-30T16:16:18.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://images.metroimg.com/2026/12/isaac-soares-palmeiras-irmao-diogenes.jpg"
-  },
-  {
-   "t": "Países do Escudo das Américas reconhecem preocupações dos EUA com Cuba em declaração",
-   "v": [
-    "InfoMoney",
-    "Gazeta do Povo",
-    "Brasil de Fato"
-   ],
-   "u": "https://www.infomoney.com.br/mundo/paises-do-escudo-das-americas-reconhecem-preocupacoes-dos-eua-com-cuba-em-declaracao/",
-   "q": "2026-12-30T16:10:58.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/09/2026-03-07t145747z-744751993-rc2pzjav4kbl-rtrmadp-3-usa-trump-americas.avif?resize=300,200"
-  },
-  {
-   "t": "Empresário de Diógenes se despede de goleiro com poema; veja na íntegra",
-   "v": [
-    "G1",
-    "Metrópoles",
-    "CNN Brasil"
-   ],
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/empresario-de-diogenes-se-despede-de-goleiro-com-poema-veja-na-integra.ghtml",
-   "q": "2026-12-30T16:09:05.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/BQ3iinohXpatbo8z1OkgxQkNbCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/b/4JZp49R82drZiwB4Yvew/diogenes-2-.jpg"
-  },
-  {
-   "t": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-   "v": [
-    "InfoMoney",
-    "CNN Brasil",
-    "Folha"
-   ],
-   "u": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
-   "q": "2026-12-30T16:03:41.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/09/ChatGPT-Image-14-de-set.-de-2026-19_09_19.jpg?fit=300%2C169&quality=70&strip=all"
-  },
-  {
-   "t": "Trump escolhe responsável pela América Latina para representar os EUA na posse de Lula",
-   "v": [
+    "Poder360",
     "Revista Oeste",
-    "G1",
+    "Gazeta do Povo",
+    "Folha",
+    "Jovem Pan"
+   ],
+   "u": "https://www.poder360.com.br/poder-justica/governo-cassa-aposentadoria-de-silvinei-vasques-ex-chefe-da-prf/",
+   "q": "2026-12-30T17:40:29.000Z",
+   "r": 7,
+   "a": "Brasil",
+   "f": "https://medias.revistaoeste.com/wp-content/uploads/2024/02/Silvinei-1-300x200.jpg.webp",
+   "fn": "Revista Oeste"
+  },
+  {
+   "t": "Lula sanciona lei que tributa streaming e cria cota para obras nacionais",
+   "v": [
+    "Metrópoles",
+    "O Globo",
+    "Revista Oeste",
     "G1 Política",
     "Folha"
    ],
-   "u": "https://revistaoeste.com/politica/posse-de-lula-representante-trump/",
-   "q": "2026-12-30T16:03:30.000Z",
-   "r": 3,
+   "u": "https://www.metropoles.com/brasil/lula-sanciona-lei-que-tributa-streaming-e-cria-cota-para-obras-nacionais",
+   "q": "2026-12-30T18:03:28.000Z",
+   "r": 5,
    "a": "Brasil",
-   "f": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-12.52.21-300x240.jpeg.webp"
+   "f": "https://images.metroimg.com/2026/12/gettyimages-2285761803.jpg"
   },
   {
-   "t": "EUA emitem alerta de segurança para o Réveillon no Rio",
+   "t": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+   "v": [
+    "Terra",
+    "Gazeta do Povo",
+    "O Globo",
+    "Revista Oeste"
+   ],
+   "u": "https://www.terra.com.br/noticias/mundo/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina,2e5bfc1c4edffd3bb95a2b29dc32484c7113d1e8.html",
+   "q": "2026-12-30T18:04:53.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://media.gazetadopovo.com.br/2026/12/30150412/Donald-Trump-3-1-1-960x540.jpg",
+   "fn": "Gazeta do Povo"
+  },
+  {
+   "t": "Grávida, jovem que deixou amigo para trás no Pico Paraná é resgatada no mesmo local após passar mal",
+   "v": [
+    "Terra",
+    "G1",
+    "UOL",
+    "Hugo Gloss"
+   ],
+   "u": "https://www.terra.com.br/noticias/brasil/cidades/gravida-jovem-que-deixou-amigo-para-tras-no-pico-parana-e-resgatada-no-mesmo-local-apos-passar-mal,db5ffb2f572ca3b73a758656a028255aiqq7il9r.html",
+   "q": "2026-12-30T18:03:57.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://s2-g1.glbimg.com/DM2beJNYTdPzoyr1kpdzGeJjpOM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/r/IZ4BdWQrqM8vRzPE1BAA/colagem-1798649432724.jpg",
+   "fn": "G1"
+  },
+  {
+   "t": "Dívida pública federal cresce 14% em um ano e chega a R$ 9,6 trilhões em novembro",
+   "v": [
+    "Veja",
+    "Metrópoles",
+    "Poder360",
+    "UOL"
+   ],
+   "u": "https://veja.abril.com.br/economia/divida-publica-federal-cresce-14-em-um-ano-e-chega-a-r-96-trilhoes-em-novembro/",
+   "q": "2026-12-30T18:03:05.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/raf0993_1.jpg"
+  },
+  {
+   "t": "CEO do grupo Kering compara clientes da Gucci a vacas e os chama de loucos",
+   "v": [
+    "Metrópoles",
+    "Veja",
+    "Folha",
+    "G1 Economia"
+   ],
+   "u": "https://www.metropoles.com/colunas/ilca-maria-estevao/ceo-do-grupo-kering-compara-clientes-da-gucci-a-vacas-e-os-chama-de-loucos",
+   "q": "2026-12-30T18:00:07.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://images.metroimg.com/2026/12/gettyimages-2308425541-gucci-bolsa.jpg"
+  },
+  {
+   "t": "Vorcaro faz biópsia após exames apontarem gânglios aumentados",
+   "v": [
+    "UOL",
+    "Folha",
+    "CNN Brasil",
+    "Veja"
+   ],
+   "u": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/vorcaro-passa-por-biopsia-e-segue-sem-previsao-de-alta-diz-boletim.ghtm",
+   "q": "2026-12-30T17:53:02.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/ESPLANADA-DOS-MINISTERIOS-03-10-25.jpg?w=200",
+   "fn": "CNN Brasil"
+  },
+  {
+   "t": "Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
+   "v": [
+    "G1",
+    "Veja",
+    "CartaCapital",
+    "Brasil de Fato",
+    "G1 Política"
+   ],
+   "u": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+   "q": "2026-12-30T17:48:12.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg"
+  },
+  {
+   "t": "Morte de Diógenes: irmão do goleiro, Isaac Soares lamenta perda de familiares",
+   "v": [
+    "CNN Brasil",
+    "Metrópoles",
+    "ge",
+    "Folha"
+   ],
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/morte-de-diogenes-irmao-do-goleiro-isaac-soares-lamenta-perda-de-familiares/",
+   "q": "2026-12-30T17:31:38.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Isaac-Soares.jpg?w=582"
+  },
+  {
+   "t": "Rússia e Ucrânia intensificam bombardeios antes de trégua negociada por Trump",
    "v": [
     "Revista Oeste",
-    "ICL Notícias",
-    "Exame"
+    "Poder360",
+    "O Globo",
+    "Gazeta do Povo"
    ],
-   "u": "https://revistaoeste.com/mundo/eua-emitem-alerta-de-seguranca-para-o-reveillon-no-rio/",
-   "q": "2026-12-30T16:01:13.000Z",
-   "r": 3,
+   "u": "https://revistaoeste.com/mundo/russia-e-ucrania-ataques-tregua-ano-novo/",
+   "q": "2026-12-30T17:10:34.000Z",
+   "r": 4,
    "a": "Brasil",
-   "f": "https://medias.revistaoeste.com/wp-content/uploads/2021/11/rio-reveillon-300x185.jpg.webp"
+   "f": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Ataques-russos-deixam-10-mortos-na-Ucrania-300x225.jpeg.webp"
   },
   {
-   "t": "Rússia e Ucrânia trocam ataques horas antes da entrada em vigor da trégua de Ano-Novo",
+   "t": "Marinha suspende transporte de passageiros em Búzios e região após acidente com quatro mortos",
    "v": [
+    "CNN Brasil",
+    "Folha",
     "O Globo",
+    "Gazeta Esportiva"
+   ],
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marinha-suspende-transporte-de-passageiros-em-buzios-e-regiao-apos-acidente-com-quatro-mortos/",
+   "q": "2026-12-30T16:46:23.000Z",
+   "r": 4,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/JOGADOR-DO-SANTOS3.png?w=200"
+  },
+  {
+   "t": "Caged: Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
+   "v": [
+    "InfoMoney",
+    "CNN Brasil",
+    "Revista Oeste"
+   ],
+   "u": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/",
+   "q": "2026-12-30T17:56:49.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/05/Carteira-de-trabalho-digital.jpg?fit=300%2C169&quality=70&strip=all"
+  },
+  {
+   "t": "Com 34 mil no escuro, MPRJ cobra ‘medidas emergenciais’ da Light para restabelecer energia",
+   "v": [
+    "Veja",
+    "O Globo",
+    "ICL Notícias"
+   ],
+   "u": "https://veja.abril.com.br/brasil/com-34-mil-no-escuro-mprj-cobra-medidas-emergenciais-da-light-para-restabelecer-energia/",
+   "q": "2026-12-30T17:48:03.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/rbr8159.webp"
+  },
+  {
+   "t": "Trump aponta representante para participar da posse de Lula",
+   "v": [
+    "Congresso em Foco",
+    "G1 Política",
+    "Folha"
+   ],
+   "u": "https://www.congressoemfoco.com.br/noticia/132888/trump-aponta-representante-para-participar-da-posse-de-lula",
+   "q": "2026-12-30T17:41:10.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://medproc.congressoemfoco.com.br/IMG_000707966_V5_S20261230144240353_EN.jpg._PROC_AP2AC132888AT11CCH31536000TM0.jpg"
+  },
+  {
+   "t": "Ministério da Saúde aciona Força Nacional do SUS no Rio para conter impactos do calor",
+   "v": [
+    "InfoMoney",
+    "Agência Brasil",
+    "Congresso em Foco"
+   ],
+   "u": "https://www.infomoney.com.br/politica/ministerio-da-saude-aciona-forca-nacional-do-sus-no-rio-para-conter-impactos-do-calor/",
+   "q": "2026-12-30T17:40:11.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/12/1280px-LuciolaVilella_Copacabana_Forte_de_Copacabana_Rio_de_Janeiro_RJ_26091819097.jpg?fit=300%2C185&quality=70&strip=all"
+  },
+  {
+   "t": "Remédios psiquiátricos podem prejudicar a resposta do organismo ao calor; saiba como amenizar efeitos",
+   "v": [
+    "Folha",
+    "UOL",
+    "G1 Saúde"
+   ],
+   "u": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/remedios-psiquiatricos-podem-prejudicar-a-resposta-do-organismo-ao-calor-saiba-como-amenizar-efeitos.shtml",
+   "q": "2026-12-30T17:39:00.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://s2-g1.glbimg.com/QVIB6TIW6hEZdiJ2n0llQOEcxcw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/f/G/KkGPS7SmOY4LSbzjk62Q/drogasdiaadiacausamdecliniocognitivo.jpg",
+   "fn": "G1 Saúde"
+  },
+  {
+   "t": "Onda de calor deve durar até 2 de janeiro em 10 Estados e no DF",
+   "v": [
+    "Poder360",
+    "Agência Brasil",
+    "ICL Notícias"
+   ],
+   "u": "https://www.poder360.com.br/poder-brasil/onda-de-calor-deve-durar-ate-2-de-janeiro-em-10-estados-e-no-df/",
+   "q": "2026-12-30T17:37:43.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713841&o=rss",
+   "fn": "Agência Brasil"
+  },
+  {
+   "t": "Ao atacar Cuba, Trump sinaliza desejo de consolidar ‘uma grande América do Norte’, afirma historiador",
+   "v": [
+    "Brasil de Fato",
     "Gazeta do Povo",
     "CNN Brasil"
    ],
-   "u": "https://oglobo.globo.com/mundo/noticia/2026/12/30/russia-e-ucrania-trocam-ataques-horas-antes-da-entrada-em-vigor-da-tregua-de-ano-novo.ghtml",
-   "q": "2026-12-30T15:37:15.000Z",
+   "u": "https://www.brasildefato.com.br/2026/12/30/ao-atacar-cuba-trump-sinaliza-desejo-de-consolidar-uma-grande-america-do-norte-afirma-historiador/",
+   "q": "2026-12-30T17:33:53.000Z",
    "r": 3,
    "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/uWFhqf3VszESiDOHb3d3FCKiZfw=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/F/F/XLkrfYTjSAYmrUfgvyYQ/afp-20261230-e3mw8g4-v1-midres-ukrainerussiaconflictwar.jpg"
+   "f": "https://media.gazetadopovo.com.br/2026/12/30040805/Donald-Trump-3-1-960x540.jpg",
+   "fn": "Gazeta do Povo"
   },
   {
-   "t": "Calor extremo: Saúde publica orientações para proteger idosos",
-   "v": [
-    "Agência Brasil",
-    "CartaCapital",
-    "Canaltech"
-   ],
-   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
-   "q": "2026-12-30T15:14:00.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713811&o=rss"
-  },
-  {
-   "t": "Série de 'Harry Potter' tem duas trocas de atores já confirmadas para segunda temporada; veja aqui",
-   "v": [
-    "O Globo",
-    "Hugo Gloss",
-    "Canaltech"
-   ],
-   "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/30/serie-de-harry-potter-tem-duas-trocas-de-atores-ja-confirmadas-para-segunda-temporada-veja-aqui.ghtml",
-   "q": "2026-12-30T14:09:23.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/kEMandohFF48joGJj5byA1KL5PE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/B/x/pPatswS8GJEnP3JePDTg/elijah-oshin-rory-wilmot-dominic-mclaughlin-alessia-leoni-sienna-moosah-arabella-stanton-alastair-stout-leo-earley.jpg"
-  },
-  {
-   "t": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
-   "v": [
-    "CNN Brasil",
-    "Congresso em Foco",
-    "Gazeta do Povo"
-   ],
-   "u": "https://www.cnnbrasil.com.br/internacional/kim-jong-un-promete-ampliar-capacidade-de-misseis-de-longo-alcance-apos-ataque-dos-eua-a-cuba/",
-   "q": "2026-12-30T11:22:10.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/donald-trump-emmanuel-macron.jpg?w=200"
-  },
-  {
-   "t": "Lula convida Jorge Viana para Ministério do Meio Ambiente e futuro de Marina ainda é incerto",
-   "v": [
-    "CNN Brasil",
-    "ICL Notícias",
-    "G1 Política"
-   ],
-   "u": "https://www.cnnbrasil.com.br/politica/lula-convida-jorge-viana-para-ministerio-do-meio-ambiente-e-futuro-de-marina-ainda-e-incerto/",
-   "q": "2026-12-30T11:21:38.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/iuD-oprMqNn6cSoIJvtysjLKEUc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/0AAn5iTF6CJvmskNhanw/52624214593-280342769a-k.jpg",
-   "fn": "G1 Política"
-  },
-  {
-   "t": "Desemprego cai para 5% e atinge menor taxa desde 2012, registra IBGE",
-   "v": [
-    "Congresso em Foco",
-    "Brasil de Fato",
-    "G1 Economia"
-   ],
-   "u": "https://www.congressoemfoco.com.br/noticia/132869/desemprego-cai-para-5-e-atinge-menor-taxa-desde-2012-registra-ibge",
-   "q": "2026-12-30T10:17:50.000Z",
-   "r": 3,
-   "a": "Brasil",
-   "f": "https://medproc.congressoemfoco.com.br/IMG_000707825_V5_S20261230072459807_EN.jpg._PROC_AP2AC132869AT11CCH31536000TM0.jpg"
-  },
-  {
-   "t": "Mega da Virada: saiba tudo sobre sorteio com prêmio estimado em R$ 1 bilhão",
+   "t": "Netanyahu se nega a deixar residência oficial e Eisenkot vive em alojamento",
    "v": [
     "Metrópoles",
-    "Exame"
+    "Jovem Pan",
+    "CNN Brasil"
    ],
-   "u": "https://www.metropoles.com/brasil/mega-da-virada-saiba-tudo-sobre-sorteio-com-premio-estimado-em-r-1-bilhao",
-   "q": "2026-12-30T16:46:45.000Z",
+   "u": "https://www.metropoles.com/mundo/netanyahu-se-nega-a-deixar-residencia-oficial-e-eisenkot-vive-em-alojamento",
+   "q": "2026-12-30T17:33:07.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://images.metroimg.com/2026/10/netanyahu-israel.jpg"
+  },
+  {
+   "t": "Diógenes não sabia nadar e pulou no mar para salvar o filho, revela empresário",
+   "v": [
+    "Gazeta Esportiva",
+    "ge",
+    "Jovem Pan"
+   ],
+   "u": "https://www.gazetaesportiva.com/times/santos/empresario-revela-detalhes-morte-diogenes-santos/",
+   "q": "2026-12-30T17:32:04.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
+   "fn": "ge"
+  },
+  {
+   "t": "Chanceler de Cuba critica reunião do Escudo das Américas: “A história cobrará o preço da traição”",
+   "v": [
+    "CNN Brasil",
+    "Gazeta do Povo",
+    "Brasil de Fato"
+   ],
+   "u": "https://www.cnnbrasil.com.br/internacional/chanceler-de-cuba-critica-reuniao-do-escudo-das-americas-a-historia-cobrara-o-preco-da-traicao/",
+   "q": "2026-12-30T16:49:55.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM381E2-BASEIMAGE.jpg?w=200"
+  },
+  {
+   "t": "Piloto de lancha onde estava família de goleiro em Búzios teria sido alertado sobre mar revolto antes de acidente",
+   "v": [
+    "CNN Brasil",
+    "Gazeta Esportiva",
+    "Hugo Gloss"
+   ],
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/piloto-de-lancha-onde-estava-a-familia-de-goleiro-em-buzios-teria-sido-alertado-sobre-mar-revolto-antes-de-acidente/",
+   "q": "2026-12-30T16:44:18.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://media.hugogloss.uol.com.br/uploads/2026/12/Diogenes--617x347.jpg",
+   "fn": "Hugo Gloss"
+  },
+  {
+   "t": "Chanceler de Cuba denuncia “guerra psicológica” na ilha após ataque dos EUA",
+   "v": [
+    "CNN Brasil",
+    "Gazeta do Povo",
+    "Congresso em Foco"
+   ],
+   "u": "https://www.cnnbrasil.com.br/internacional/chanceler-de-cuba-denuncia-guerra-psicologica-na-ilha-apos-ataque-dos-eua/",
+   "q": "2026-12-30T16:39:11.000Z",
+   "r": 3,
+   "a": "Brasil",
+   "f": "https://media.gazetadopovo.com.br/2026/12/30090550/01MB3D34FMJXZHVVB7Q8EY6907-960x540.jpg",
+   "fn": "Gazeta do Povo"
+  },
+  {
+   "t": "Baralho cigano: veja as previsões de janeiro de 2027 para os 12 signos",
+   "v": [
+    "O Antagonista",
+    "Terra"
+   ],
+   "u": "https://oantagonista.com.br/ladooa/variedades/baralho-cigano-veja-as-previsoes-de-janeiro-de-2027-para-os-12-signos/",
+   "q": "2026-12-30T18:04:54.000Z",
    "r": 2,
    "a": "Brasil",
-   "f": "https://images.metroimg.com/2023/12/mega-da-virada-4.jpeg"
+   "f": "https://cdn.oantagonista.com/uploads/2026/12/aries-60-1024x683-1.png"
+  },
+  {
+   "t": "Moraes nega redução de pena de Bolsonaro e mantém condenação de 27 anos",
+   "v": [
+    "Metrópoles",
+    "O Globo",
+    "G1",
+    "G1 Política"
+   ],
+   "u": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-nega-reducao-de-pena-de-bolsonaro-e-mantem-condenacao-de-27-anos",
+   "q": "2026-12-30T18:04:01.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://images.metroimg.com/2026/12/em-prisao-domiciliar-o-ex-presidente-jair-bolsonaro-cumpre-medida-restritiva-em-sua-residencia-em-brasilia-metropoles-9-3x2-1.jpg"
+  },
+  {
+   "t": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
+   "v": [
+    "Folha",
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/esporte/2026/12/jogos-em-campos-sinteticos-batem-recorde-no-brasileiro-em-meio-a-criticas-de-atletas.shtml",
+   "q": "2026-12-30T18:02:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Putin liga para Trump e negociações sobre Ucrânia avançam para janeiro",
+   "v": [
+    "InfoMoney",
+    "Gazeta do Povo"
+   ],
+   "u": "https://www.infomoney.com.br/mundo/putin-liga-para-trump-e-negociacoes-sobre-ucrania-avancam-para-janeiro/",
+   "q": "2026-12-30T18:01:09.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-30T154712Z_1_LYNXMPEMBT101_RTROPTP_4_UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg?fit=300%2C205&quality=70&strip=all"
+  },
+  {
+   "t": "Repórteres especiais da Folha dizem quais seriam as melhores notícias para 2027",
+   "v": [
+    "Folha",
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/poder/2026/12/reporteres-especiais-da-folha-dizem-quais-seriam-as-melhores-noticias-para-2027.shtml",
+   "q": "2026-12-30T18:00:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Documentário sobre Billy Idol: o que ver na TV e no streaming na quinta-feira",
+   "v": [
+    "Folha",
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/documentario-sobre-billy-idol-o-que-ver-na-tv-e-no-streaming-na-quinta-feira.shtml",
+   "q": "2026-12-30T18:00:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Jovem que aguarda resgate na mesma montanha em que abandonou Betinho viajou de Rondônia para o Paraná de carona com caminhoneiro",
+   "v": [
+    "G1",
+    "Jovem Pan"
+   ],
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/30/thayane-smith-viagem-parana-carona-caminhoneiro-passa-mal-pico-parana.ghtml",
+   "q": "2026-12-30T17:59:53.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://s2-g1.glbimg.com/iFc3r_olE2G_cPjT7wl1OlOPoS0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/l/K2ct9xRoA2fMXSANQCTQ/thayane-pico-parana-betinho-1-.jpg"
+  },
+  {
+   "t": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+   "v": [
+    "InfoMoney",
+    "Agência Brasil"
+   ],
+   "u": "https://www.infomoney.com.br/politica/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/",
+   "q": "2026-12-30T17:59:02.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/11/pzzb1011.jpeg?fit=300%2C225&quality=70&strip=all"
+  },
+  {
+   "t": "Damares cobra ação do governo Lula após massacre de cristãos em Moçambique",
+   "v": [
+    "O Antagonista",
+    "Brasil de Fato"
+   ],
+   "u": "https://oantagonista.com.br/brasil/damares-cobra-acao-do-governo-lula-apos-massacre-de-cristaos-em-mocambique/",
+   "q": "2026-12-30T17:58:47.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://cdn.oantagonista.com/uploads/2026/04/55195540110_9a0a97d1a1_k.jpg"
+  },
+  {
+   "t": "Brasil fecha 12,7 mil empregos formais em novembro, mostra levantamento do governo",
+   "v": [
+    "Veja",
+    "G1 Política",
+    "G1 Economia"
+   ],
+   "u": "https://veja.abril.com.br/politica/brasil-fecha-127-mil-empregos-formais-em-novembro-mostra-levantamento-do-governo/",
+   "q": "2026-12-30T17:52:03.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://veja.abril.com.br/wp-content/uploads/2025/01/luiz-marinho.png"
+  },
+  {
+   "t": "Confira previsão do tempo para a virada do ano em Salvador e outras regiões da Bahia",
+   "v": [
+    "G1",
+    "CNN Brasil"
+   ],
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/30/confira-previsao-do-tempo-para-a-virada-do-ano-em-salvador-e-outras-regioes-da-bahia.ghtml",
+   "q": "2026-12-30T17:48:10.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/sao_silvestre-e1798465212443.jpg?w=200",
+   "fn": "CNN Brasil"
+  },
+  {
+   "t": "Chic Show leva a história dos bailes black à pista de dança do Sesc Santana",
+   "v": [
+    "Folha",
+    "UOL"
+   ],
+   "u": "https://www1.folha.uol.com.br/blogs/musica-em-letras/2026/12/chic-show-leva-a-historia-dos-bailes-black-a-pista-de-danca-do-sesc-santana.shtml",
+   "q": "2026-12-30T17:47:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Vorcaro realiza exames e segue sem previsão de alta",
+   "v": [
+    "Revista Oeste",
+    "Metrópoles"
+   ],
+   "u": "https://revistaoeste.com/politica/daniel-vorcaro-exames-sem-previsao-de-alta/",
+   "q": "2026-12-30T17:45:37.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://medias.revistaoeste.com/wp-content/uploads/2026/03/daniel-vorcaro-preso-acordo-300x177.jpg.webp"
+  },
+  {
+   "t": "Suspeito de incêndio que matou dois bombeiros tem prisão preventiva decretada",
+   "v": [
+    "UOL",
+    "Folha"
+   ],
+   "u": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/suspeito-de-incendio-que-matou-2-bombeiros-tem-prisao-preventiva-decretada.ghtm",
+   "q": "2026-12-30T17:43:29.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Lula escolhe número 2 do Exército para comandar a Força",
+   "v": [
+    "ICL Notícias",
+    "Folha"
+   ],
+   "u": "https://iclnoticias.com.br/lula-escolhe-numero-2-do-exercito-para-comandar/",
+   "q": "2026-12-30T17:42:21.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Lei garante Bolsa Família a safrista; veto foi derrubado",
+   "v": [
+    "UOL",
+    "Agência Brasil"
+   ],
+   "u": "https://tnonline.uol.com.br/noticias/cotidiano/lei-garante-bolsa-familia-a-safrista-veto-foi-derrubado-1186137",
+   "q": "2026-12-30T17:35:01.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713828&o=rss",
+   "fn": "Agência Brasil"
+  },
+  {
+   "t": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização",
+   "v": [
+    "Olhar Digital",
+    "Exame"
+   ],
+   "u": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+   "q": "2026-12-30T17:33:06.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://olhardigital.com.br/wp-content/uploads/2026/12/anthropic-1024x681.jpg"
+  },
+  {
+   "t": "Dona de mansão que Virgínia alugou para Réveillon 2027 pede desculpas após vizinhos reclamaram de barulho: 'Não sou conivente'",
+   "v": [
+    "O Globo",
+    "CNN Brasil"
+   ],
+   "u": "https://oglobo.globo.com/ela/noticia/2026/12/30/dona-de-mansao-que-virginia-alugou-para-reveillon-2027-pede-desculpas-apos-vizinhos-reclamaram-de-barulho-nao-sou-conivente.ghtml",
+   "q": "2026-12-30T17:31:07.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://s2-oglobo.glbimg.com/6_pHyQyueKYWoOqsKPs6RIkUDJY=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/2/W/gXPKlgQKm9kNC9ARMj9A/design-sem-nome-8-.png"
+  },
+  {
+   "t": "Em uma semana, Polícia Militar recaptura 271 presos beneficiados pela ‘saidinha’ em SP",
+   "v": [
+    "Veja",
+    "Metrópoles"
+   ],
+   "u": "https://veja.abril.com.br/brasil/em-uma-semana-policia-militar-recaptura-271-presos-beneficiados-pela-saidinha-em-sp/",
+   "q": "2026-12-30T17:30:44.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://veja.abril.com.br/wp-content/uploads/2024/02/1-PRESIDIO-DETENTOS-SAIDINHA-c-internet.jpg.jpg"
+  },
+  {
+   "t": "Snap pagará até US$ 500 milhões em acordo nos EUA sobre danos à segurança de adolescentes",
+   "v": [
+    "Folha",
+    "O Globo"
+   ],
+   "u": "https://c-level.folha.uol.com.br/negocios/2026/12/snap-pagara-ate-us-500-milhoes-em-acordo-nos-eua-sobre-danos-a-seguranca-de-adolescentes.shtml",
+   "q": "2026-12-30T17:30:00.000Z",
+   "r": 2,
+   "a": "Brasil"
+  },
+  {
+   "t": "Justiça determina que Sabesp restabeleça abastecimento de água e forneça caminhões-pipa após crise hídrica em Paranapanema",
+   "v": [
+    "G1",
+    "O Globo",
+    "Brasil de Fato"
+   ],
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/30/justica-determina-que-sabesp-restabeleca-abastecimento-de-agua-e-forneca-caminhoes-pipa-apos-crise-hidrica-em-paranapanema.ghtml",
+   "q": "2026-12-30T17:29:21.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://s2-g1.glbimg.com/dGfXt2rKHJIrBWqSXSQ0zrhZ_sU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/y/Vdg8OXSBukQSrOOz7M6g/foto-g1-1-.jpg"
+  },
+  {
+   "t": "George Soros, 96, transfere controle de fundo de US$ 28 bi para sua fundação filantrópica",
+   "v": [
+    "Folha",
+    "O Globo"
+   ],
+   "u": "https://c-level.folha.uol.com.br/negocios/2026/12/george-soros-96-transfere-controle-de-fundo-de-us-28-bi-para-sua-fundacao-filantropica.shtml",
+   "q": "2026-12-30T17:25:00.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://s2-oglobo.glbimg.com/l8NohisayI5bKdaQrtjNMg-H7hM=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/I/g/8TINSMSFq0SdNdUgF5pA/414144577.jpg",
+   "fn": "O Globo"
+  },
+  {
+   "t": "PRF reforça fiscalização nas rodovias do Amapá durante feriado de Ano-Novo",
+   "v": [
+    "G1",
+    "CNN Brasil"
+   ],
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/30/prf-reforca-fiscalizacao-nas-rodovias-do-amapa-durante-feriado-de-ano-novo.ghtml",
+   "q": "2026-12-30T17:20:41.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://s2-g1.glbimg.com/mL7XUxlKjQNQEdGCKQSx01I5mc8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/q/p/0rkT27SZSPLZU8hEhEZg/whatsapp-image-2022-01-03-at-11.20.12.jpeg"
+  },
+  {
+   "t": "CSN antecipa venda de unidade de Cimentos e reforça caixa com R$ 6,6 bilhões",
+   "v": [
+    "CNN Brasil",
+    "O Globo"
+   ],
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/csn-antecipa-venda-de-unidade-de-cimentos-e-reforca-caixa-com-r-66-bilhoes/",
+   "q": "2026-12-30T17:10:10.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Fachada-MDIC.jpg?w=200"
+  },
+  {
+   "t": "FBI investiga roubo de código de dois modelos de IA do Google, diz site",
+   "v": [
+    "Olhar Digital",
+    "Canaltech"
+   ],
+   "u": "https://olhardigital.com.br/2026/12/30/seguranca/fbi-investiga-roubo-de-codigo-de-dois-modelos-de-ia-do-google-diz-site/",
+   "q": "2026-12-30T17:06:45.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://olhardigital.com.br/wp-content/uploads/2026/12/gemini-1-1024x575.jpg"
+  },
+  {
+   "t": "Estudantes hackeiam antena da Starlink e ganham R$ 568 mil",
+   "v": [
+    "Tecnoblog",
+    "Canaltech"
+   ],
+   "u": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil/",
+   "q": "2026-12-30T17:02:19.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://files.tecnoblog.net/wp-content/uploads/2024/09/capa-musk-x-starlink-3-1060x596.png"
+  },
+  {
+   "t": "Irmã de Neymar se solidariza com esposa do goleiro Diógenes: “Você não está sozinha”",
+   "v": [
+    "CNN Brasil",
+    "Gazeta Esportiva"
+   ],
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/irma-de-neymar-se-solidariza-com-esposa-do-goleiro-diogenes-voce-nao-esta-sozinha/",
+   "q": "2026-12-30T16:59:59.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=200"
+  },
+  {
+   "t": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+   "v": [
+    "Câmara",
+    "Senado"
+   ],
+   "u": "https://www.camara.leg.br/noticias/1333317-sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+   "q": "2026-12-30T16:56:00.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://www.camara.leg.br/midias/image/2026/12/gettyimages-1588539387-768x512.jpg"
+  },
+  {
+   "t": "Ministro de Lula diz que fim da taxa das blusinhas foi “erro” e culpa medida por demissões",
+   "v": [
+    "Gazeta do Povo",
+    "O Globo"
+   ],
+   "u": "https://www.gazetadopovo.com.br/republica/ministro-de-lula-diz-que-fim-da-taxa-das-blusinhas-foi-erro-e-culpa-medida-por-demissoes/",
+   "q": "2026-12-30T16:44:23.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://media.gazetadopovo.com.br/2026/11/24110544/luiz-marinho-foto-fabio-rodrigues-pozzebom-agencia-brasil-960x540.jpg"
   },
   {
    "t": "Velório de Diógenes será na Vila Belmiro, casa do Santos, nesta quinta-feira",
    "v": [
     "ge",
-    "Metrópoles"
+    "CNN Brasil"
    ],
    "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-sera-na-vila-belmiro-casa-do-santos-nesta-quinta-feira.ghtml",
    "q": "2026-12-30T16:44:12.000Z",
@@ -1632,99 +1963,6 @@
    "f": "https://s2-oglobo.glbimg.com/g5kzrY6zaWy6ORZ9O04dvbyHrDM=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/P/U/xqy4UPS1WfpaEQKsR7Rg/getimagecontent-3-.avif"
   },
   {
-   "t": "STF e Judiciário têm ano marcado por escândalos e perda de confiança; arrumação fica para 2027",
-   "v": [
-    "Folha",
-    "UOL"
-   ],
-   "u": "https://www1.folha.uol.com.br/poder/2026/12/stf-e-judiciario-tem-ano-marcado-por-escandalos-e-perda-de-confianca-arrumacao-fica-para-2027.shtml",
-   "q": "2026-12-30T16:40:00.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Lula escolhe número 2 do Exército para comandar a Força",
-   "v": [
-    "Folha",
-    "UOL"
-   ],
-   "u": "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-numero-2-do-exercito-para-comandar-a-forca.shtml",
-   "q": "2026-12-30T16:36:00.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Governo da Venezuela diz estar \"em dia\" com CAF e pronto para novos empréstimos",
-   "v": [
-    "Terra",
-    "UOL"
-   ],
-   "u": "https://www.terra.com.br/noticias/mundo/governo-da-venezuela-diz-estar-em-dia-com-caf-e-pronto-para-novos-emprestimos,b0a0f621adfefdd2f3b4bca76a4ab5e0cyd65hi3.html",
-   "q": "2026-12-30T16:32:54.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Grávida de 5 meses passa mal durante trilha no Pico Paraná, e bombeiros são acionados para resgate; identidade da mulher choca web Grávida de 5 meses passa mal durante trilha no Pi",
-   "v": [
-    "Hugo Gloss",
-    "G1"
-   ],
-   "u": "https://hugogloss.uol.com.br/brasil/gravida-pico-parana/",
-   "q": "2026-12-30T16:32:13.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://media.hugogloss.uol.com.br/uploads/2026/01/SaveClip.App_610717230_18297329896273955_6149168550609412204_n-1-493x499.jpg"
-  },
-  {
-   "t": "Benedetti projeta temporada ainda melhor após ganhar espaço no Palmeiras",
-   "v": [
-    "Terra",
-    "Gazeta Esportiva"
-   ],
-   "u": "https://www.terra.com.br/esportes/palmeiras/benedetti-projeta-temporada-ainda-melhor-apos-ganhar-espaco-no-palmeiras,62a49ee19e617fabd369aacd1bee18dencp3rrlm.html",
-   "q": "2026-12-30T16:30:15.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Presidente de Cuba diz que país não está disposto a “se render ou se ajoelhar” diante dos EUA",
-   "v": [
-    "CNN Brasil",
-    "UOL"
-   ],
-   "u": "https://www.cnnbrasil.com.br/internacional/presidente-de-cuba-diz-que-pais-nao-esta-disposto-a-se-render-ou-se-ajoelhar-diante-dos-eua/",
-   "q": "2026-12-30T16:23:05.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1K8-BASEIMAGE.jpg?w=200"
-  },
-  {
-   "t": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
-   "v": [
-    "Tecnoblog",
-    "CNN Brasil"
-   ],
-   "u": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
-   "q": "2026-12-30T16:21:06.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://files.tecnoblog.net/wp-content/uploads/2025/10/alexandr-wang-meta-edited-1060x596.jpg"
-  },
-  {
-   "t": "Ao atacar Cuba, Trump pode acabar vendendo mais camisas de Che Guevara",
-   "v": [
-    "Gazeta do Povo",
-    "CNN Brasil"
-   ],
-   "u": "https://www.gazetadopovo.com.br/vozes/guilherme-macalossi/ao-atacar-cuba-trump-pode-acabar-vendendo-mais-camisas-de-che-guevara/",
-   "q": "2026-12-30T16:12:40.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK4R0NO-FILEDIMAGE-e1770342324235.jpg?w=200",
-   "fn": "CNN Brasil"
-  },
-  {
    "t": "Abrir a geladeira para refrescar a cozinha funciona? Ciência explica",
    "v": [
     "Canaltech",
@@ -1735,44 +1973,6 @@
    "r": 2,
    "a": "Brasil",
    "f": "https://tl.ctcdn.com.br/FFdTkmndmqC1ZI1d0IoTe7_wpfM=/1200x675/smart/filters:format(webp):quality(85)/ced9f613-08f5-4957-bcc4-7af6b060f9c3.jpg"
-  },
-  {
-   "t": "Melhor brasileira em 2025, Núbia quer “resistir ao máximo” e sonha em encerrar jejum na São Silvestre",
-   "v": [
-    "Gazeta Esportiva",
-    "ge"
-   ],
-   "u": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/nubia-oliveira-expectativa-101-sao-silvestre/",
-   "q": "2026-12-30T16:07:49.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/YyVEF9DuEW71Jl6PeZixW1Wxfpg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/R/CBM942QAi8op5vG2QKtg/whatsapp-image-2026-12-30-at-12.53.07.jpeg",
-   "fn": "ge"
-  },
-  {
-   "t": "Piloto de lancha que deixou quatro mortos em Búzios tinha antecedentes e não podia fazer transporte turístico",
-   "v": [
-    "CNN Brasil",
-    "CartaCapital"
-   ],
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/piloto-de-lancha-que-deixou-quatro-mortos-em-buzios-tinha-antecedentes-e-nao-podia-fazer-transporte-turistico/",
-   "q": "2026-12-30T16:06:44.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/JOGADOR-DO-SANTOS2.png?w=200"
-  },
-  {
-   "t": "Netanyahu se recusa a deixar residência oficial e Eisenkot vive em hotel, diz emissora",
-   "v": [
-    "Jovem Pan",
-    "CNN Brasil"
-   ],
-   "u": "https://jovempan.com.br/mundo/netanyahu-se-recusa-a-deixar-residencia-oficial-e-eisenkot-vive-em-hotel-diz-site/",
-   "q": "2026-12-30T16:06:30.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Eisenkot-Netanyahu.jpg?w=200",
-   "fn": "CNN Brasil"
   },
   {
    "t": "Calor leva a quase 10 mil atendimentos médicos no Rio em dez dias",
@@ -1787,137 +1987,40 @@
    "f": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/onda-de-calor-rj-aquecimento-global-el-nino.jpeg"
   },
   {
-   "t": "Por que guardamos objetos que não usamos mais? Entenda o que está por trás desse hábito",
-   "v": [
-    "O Antagonista",
-    "CartaCapital"
-   ],
-   "u": "https://oantagonista.com.br/ladooa/variedades/por-que-guardamos-objetos-que-nao-usamos-mais-entenda-o-que-esta-por-tras-desse-habito/",
-   "q": "2026-12-30T16:04:52.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/12/Gratidao-1024x683-1.png"
-  },
-  {
-   "t": "Prefeitura de Búzios assume custo do traslado de corpos de Diógenes e família para São Paulo",
-   "v": [
-    "Folha",
-    "Metrópoles"
-   ],
-   "u": "https://www1.folha.uol.com.br/cotidiano/2026/12/mortes-em-buzios-prefeitura-diz-que-ajudara-com-traslado-de-corpos-para-sao-paulo.shtml",
-   "q": "2026-12-30T16:04:00.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-3.jpg",
-   "fn": "Metrópoles"
-  },
-  {
-   "t": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-   "v": [
-    "Agência Brasil",
-    "Canal Rural"
-   ],
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
-   "q": "2026-12-30T15:54:00.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713828&o=rss"
-  },
-  {
-   "t": "Fulham x Arsenal - Campeonato Inglês 2026/27 - globoesporte.com",
-   "v": [
-    "ge",
-    "Gazeta Esportiva"
-   ],
-   "u": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/30-12-2026/Fulham-Arsenal.ghtml",
-   "q": "2026-12-30T15:53:13.000Z",
-   "r": 2,
-   "a": "Brasil"
-  },
-  {
-   "t": "Soros reestrutura family office e coloca gestora sob comando de sua rede filantrópica",
-   "v": [
-    "InfoMoney",
-    "O Globo"
-   ],
-   "u": "https://www.infomoney.com.br/onde-investir/soros-reestrutura-family-office-e-coloca-gestora-sob-comando-de-sua-rede-filantropica/",
-   "q": "2026-12-30T15:51:23.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-30T152208Z_1962850145_RC2FIPAPT7QT_RTRMADP_3_SOROS-FUND-MANAGEMENT-RESTRUCTURING.jpg?fit=300%2C198&quality=70&strip=all"
-  },
-  {
-   "t": "É possível querer liberdade para Cuba e ser contra Trump, diz jornalista exilado",
-   "v": [
-    "Folha",
-    "O Globo"
-   ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/e-possivel-querer-liberdade-para-cuba-e-ser-contra-trump-diz-jornalista-exilado.shtml",
-   "q": "2026-12-30T15:49:00.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/Nu0GGu7rqZH4VYQ1UhTkHt1WrA0=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/x/Z/pw15EBSuyTxMHIKWGKwg/afp-20261228-e3jd9mu-v1-midres-776612888.jpg",
-   "fn": "O Globo"
-  },
-  {
-   "t": "Esposa de Diógenes recebeu declaração da sogra horas antes de acidente",
-   "v": [
-    "Metrópoles",
-    "Correio Braziliense"
-   ],
-   "u": "https://www.metropoles.com/celebridades/esposa-de-diogenes-recebeu-declaracao-da-sogra-horas-antes-de-acidente",
-   "q": "2026-12-30T15:42:33.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://images.metroimg.com/2026/12/maria-clara-coutinho-mae-diogenes-acidente-de-lancha.jpg"
-  },
-  {
-   "t": "Emerson Fittipaldi Jr. é anunciado por equipe de Lando Norris para a temporada de 2027 da Fórmula 2",
+   "t": "Fábio Jesus supera cirurgia e mira São Silvestre, mas admite: “Não me preparei para ela”",
    "v": [
     "Gazeta Esportiva",
     "ge"
    ],
-   "u": "https://www.gazetaesportiva.com/formula-2/emerson-fittipaldi-jr-e-anunciado-por-equipe-de-lando-norris-para-a-temporada-de-2027-da-formula-2/",
-   "q": "2026-12-30T15:32:08.000Z",
+   "u": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/fabio-jesus-sao-silvestre-2026-cirurgia-preparacao/",
+   "q": "2026-12-30T16:04:02.000Z",
    "r": 2,
    "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/k9LtCMORsBsDNmAzz0BTu6vzxLI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/N/pqHUkmTq2IKHCO8HJNOg/f3b4a133-51db-b54c-450a-25f4af1730d0.jpg.webp",
-   "fn": "ge"
+   "f": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8645.JPG.webp"
   },
   {
-   "t": "Clubes paraenses lamentam morte de goleiro do Santos",
+   "t": "EUA emitem alerta de segurança para o réveillon no Rio",
+   "v": [
+    "Revista Oeste",
+    "ICL Notícias"
+   ],
+   "u": "https://revistaoeste.com/mundo/eua-emitem-alerta-de-seguranca-para-o-reveillon-no-rio/",
+   "q": "2026-12-30T16:01:13.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://medias.revistaoeste.com/wp-content/uploads/2021/11/rio-reveillon-300x185.jpg.webp"
+  },
+  {
+   "t": "Diógenes estreou no profissional em jogo do Santos na Série B; vídeo",
    "v": [
     "ge",
-    "CNN Brasil"
+    "CartaCapital"
    ],
-   "u": "https://ge.globo.com/pa/futebol/noticia/2026/12/30/clubes-paraenses-lamentam-morte-de-goleiro-do-santos.ghtml",
-   "q": "2026-12-30T15:31:02.000Z",
+   "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/30/diogenes-estreou-no-profissional-em-jogo-do-santos-na-serie-b-video.ghtml",
+   "q": "2026-12-30T15:32:28.000Z",
    "r": 2,
    "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/LH6NBC8fPeeV6cnKbo-YlzsmQb4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/F/bdRTGYRUWCUXh3n3IAHQ/55539452185-643b419992-o.jpg"
-  },
-  {
-   "t": "“Alerta Pri”: Lula sanciona lei que prevê aviso imediato em celulares sobre pessoas desaparecidas",
-   "v": [
-    "CNN Brasil",
-    "G1 Política"
-   ],
-   "u": "https://www.cnnbrasil.com.br/politica/alerta-pri-lula-sanciona-lei-que-preve-aviso-imediato-em-celulares-sobre-pessoas-desaparecidas/",
-   "q": "2026-12-30T15:28:19.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/08/voz_do_brasil_vac_abr_2704223608.jpg?w=200"
-  },
-  {
-   "t": "DIÓGENES MORRE: HIPÓTESE É QUE ONDA FEZ BARCO INCLINAR E LANÇAR PASSAGEIROS AO MAR, DIZ MARINHA",
-   "v": [
-    "UOL",
-    "Folha"
-   ],
-   "u": "https://mais.uol.com.br/v/17435943",
-   "q": "2026-12-30T15:27:24.000Z",
-   "r": 2,
-   "a": "Brasil"
+   "f": "https://s2-ge.glbimg.com/5VeYOxPTLGv7Q1gFwKGgKIKn-5o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/E/kKwUZBTrytZMBuIKiNzA/54101546418-718af14cf1-k-1-.jpg"
   },
   {
    "t": "Quem é o neto de Raúl Castro com quem os EUA negociam o futuro de Cuba",
@@ -1932,6 +2035,18 @@
    "f": "https://media.gazetadopovo.com.br/2026/12/30122023/neto-raul-castro-eua-cuba-960x540.jpg"
   },
   {
+   "t": "Calor extremo: Saúde publica orientações para proteger idosos",
+   "v": [
+    "Agência Brasil",
+    "Canaltech"
+   ],
+   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
+   "q": "2026-12-30T15:14:00.000Z",
+   "r": 2,
+   "a": "Brasil",
+   "f": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713811&o=rss"
+  },
+  {
    "t": "ABIEC apoia acionamento da Lei de Reciprocidade contra restrições da União Europeia",
    "v": [
     "Canal Rural",
@@ -1944,16 +2059,16 @@
    "f": "https://imagens-cdn.canalrural.com.br/2026/10/china-suspende-importacoes-de-carne-bovina-de-unidade-da-mbrf-em-promissao.png"
   },
   {
-   "t": "Veja como vai funcionar o aviso de multas de trânsito a partir de janeiro",
+   "t": "Lula convida Jorge Viana para o Ministério do Meio Ambiente",
    "v": [
-    "Correio Braziliense",
-    "Folha"
+    "Exame",
+    "G1 Política"
    ],
-   "u": "https://www.correiobraziliense.com.br/brasil/2026/12/7561312-veja-como-vai-funcionar-o-aviso-de-multas-de-transito-a-partir-de-janeiro.html",
-   "q": "2026-12-30T14:29:46.000Z",
+   "u": "https://exame.com/brasil/lula-convida-jorge-viana-para-o-ministerio-do-meio-ambiente/",
+   "q": "2026-12-30T14:37:27.000Z",
    "r": 2,
    "a": "Brasil",
-   "f": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/30/675x450/1_feed-obtuario-jpg-68522975.jpeg"
+   "f": "https://classic.exame.com/wp-content/uploads/2025/06/RPH08161.jpg"
   },
   {
    "t": "Áudio: Comissão de Constituição e Justiça analisou quase 300 matérias em 2026",
@@ -1993,16 +2108,16 @@
    "f": "https://media.gazetadopovo.com.br/2026/12/10150207/lula-foto-andre-borges-efe-9-1-960x540.jpg"
   },
   {
-   "t": "Esplanada dos Ministérios terá trânsito bloqueado por 7 dias para a posse de Lula",
+   "t": "Série de 'Harry Potter' tem duas trocas de atores já confirmadas para segunda temporada; veja aqui",
    "v": [
-    "Revista Oeste",
-    "Câmara"
+    "O Globo",
+    "Canaltech"
    ],
-   "u": "https://revistaoeste.com/politica/esplanada-dos-ministerios-fechada-posse-lula/",
-   "q": "2026-12-30T14:09:52.000Z",
+   "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/30/serie-de-harry-potter-tem-duas-trocas-de-atores-ja-confirmadas-para-segunda-temporada-veja-aqui.ghtml",
+   "q": "2026-12-30T14:09:23.000Z",
    "r": 2,
    "a": "Brasil",
-   "f": "https://medias.revistaoeste.com/wp-content/uploads/2025/03/esplanada-300x200.jpg.webp"
+   "f": "https://s2-oglobo.glbimg.com/kEMandohFF48joGJj5byA1KL5PE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/B/x/pPatswS8GJEnP3JePDTg/elijah-oshin-rory-wilmot-dominic-mclaughlin-alessia-leoni-sienna-moosah-arabella-stanton-alastair-stout-leo-earley.jpg"
   },
   {
    "t": "ONU é acionada após ameaças de morte e estupro contra Anielle Franco e filha de 6 anos",
@@ -2040,32 +2155,6 @@
    "f": "https://classic.exame.com/wp-content/uploads/2026/10/pressao.jpg"
   },
   {
-   "t": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
-   "v": [
-    "Folha",
-    "G1 Política",
-    "G1 Economia"
-   ],
-   "u": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
-   "q": "2026-12-30T13:21:00.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/BGf_8QNLa9UPYxOn9dgm5-W09JU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/t/CAde5BRxuAaNkrPkzPcA/globo-canal-4-20260529-2000-frame-111818.jpeg",
-   "fn": "G1 Política"
-  },
-  {
-   "t": "Conselho Deliberativo do Ceará reprova orçamento de 2027, com projeção de receita de R$ 94,3 milhões",
-   "v": [
-    "ge",
-    "Gazeta Esportiva"
-   ],
-   "u": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/30/conselho-deliberativo-do-ceara-reprova-orcamento-de-2027-com-projecao-de-receita-de-r-943-milhoes.ghtml",
-   "q": "2026-12-30T13:17:44.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/5su27_YR2KNmFhmujv1-mwvlO_E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/v/XG3g5pTxuKfJWw6LaH2g/imgg9368-749-1-.jpeg"
-  },
-  {
    "t": "A faixa pode faltar, a assinatura, não: como a posse presidencial mudou desde 1891",
    "v": [
     "Senado",
@@ -2077,56 +2166,6 @@
    "a": "Brasil",
    "f": "https://www.camara.leg.br/midias/image/2026/12/cerimonia-de-posse-luiz-inacio-lula-da-silva-rolls-royce0101233215-768x512.jpg",
    "fn": "Câmara"
-  },
-  {
-   "t": "Stellantis vende participação em negócio de baterias para carros elétricos à Samsung",
-   "v": [
-    "Folha",
-    "Exame"
-   ],
-   "u": "https://c-level.folha.uol.com.br/negocios/2026/12/stellantis-vende-participacao-em-negocio-de-baterias-para-carros-eletricos-a-samsung.shtml",
-   "q": "2026-12-30T13:07:00.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://classic.exame.com/wp-content/uploads/2026/08/Jeep_Avenger_Limited_015.jpg",
-   "fn": "Exame"
-  },
-  {
-   "t": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027",
-   "v": [
-    "CNN Brasil",
-    "Congresso em Foco"
-   ],
-   "u": "https://www.cnnbrasil.com.br/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores-a-partir-de-2027/",
-   "q": "2026-12-30T12:58:53.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://medproc.congressoemfoco.com.br/IMG_000707804_V5_S20261229172625713_EN.jpg._PROC_AP2AC132865AT11CCH31536000TM0.jpg",
-   "fn": "Congresso em Foco"
-  },
-  {
-   "t": "Neymar disponibiliza helicóptero e avião para ajudar em buscas do goleiro Diógenes, do Santos",
-   "v": [
-    "ge",
-    "Gazeta Esportiva"
-   ],
-   "u": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/neymar-disponibiliza-helicoptero-e-aviao-para-ajudar-em-buscas-do-goleiro-diogenes-do-santos.ghtml",
-   "q": "2026-12-30T12:44:06.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/S5P5ZIlESMY70mugUrfU5lRs3tU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/v/0L0JqSQ5OwcsNupGGvaw/426295026-18414192886013843-2318338436334479662-n.jpg"
-  },
-  {
-   "t": "Hackers invadem Google no Natal e roubam código de modelos do Gemini",
-   "v": [
-    "Canaltech",
-    "Tecnoblog"
-   ],
-   "u": "https://canaltech.com.br/inteligencia-artificial/hackers-invadem-google-no-natal-e-roubam-codigo-de-modelos-do-gemini/",
-   "q": "2026-12-30T12:26:00.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://tl.ctcdn.com.br/DZHsZtYhJh25bI6TF3kHHFGYZwE=/1200x675/smart/filters:format(webp):quality(85)/7959b5fa-bef0-473c-a9b3-6662703746f4.jpg"
   },
   {
    "t": "Anthropic admite que Claude também coletava dados de celulares",
@@ -2141,19 +2180,6 @@
    "f": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-4-1060x596.jpg"
   },
   {
-   "t": "Áudio: Pessoas com visão monocular ganham símbolo de acessibilidade",
-   "v": [
-    "Senado",
-    "Câmara"
-   ],
-   "u": "https://www12.senado.leg.br/noticias/audios/2026/12/pessoas-com-visao-monocular-ganham-simbolo-de-acessibilidade",
-   "q": "2026-12-30T11:39:49.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://www.camara.leg.br/midias/image/2024/03/viso-monocular.jpg",
-   "fn": "Câmara"
-  },
-  {
    "t": "MPF vê risco de lavagem de dinheiro em projeto que protege contas de políticos e investigados",
    "v": [
     "Gazeta do Povo",
@@ -2166,42 +2192,29 @@
    "f": "https://media.gazetadopovo.com.br/2026/10/05222517/Fachada-do-MPF-sob-ceu-azul-1-960x540.jpg"
   },
   {
-   "t": "A volta do Foro de São Paulo. Troca no comando do Banco do Brasil",
+   "t": "Desemprego cai para 5% e atinge menor taxa desde 2012, registra IBGE",
    "v": [
-    "Gazeta do Povo",
-    "G1 Política"
+    "Congresso em Foco",
+    "Brasil de Fato"
    ],
-   "u": "https://www.gazetadopovo.com.br/opiniao/bom-dia/volta-foro-sao-paulo-troca-comando-banco-brasil/",
-   "q": "2026-12-30T09:49:53.000Z",
+   "u": "https://www.congressoemfoco.com.br/noticia/132869/desemprego-cai-para-5-e-atinge-menor-taxa-desde-2012-registra-ibge",
+   "q": "2026-12-30T10:17:50.000Z",
    "r": 2,
    "a": "Brasil",
-   "f": "https://media.gazetadopovo.com.br/2026/12/30012214/lula-cuba-crop-20240217002144-960x540.jpg"
+   "f": "https://medproc.congressoemfoco.com.br/IMG_000707825_V5_S20261230072459807_EN.jpg._PROC_AP2AC132869AT11CCH31536000TM0.jpg"
   },
   {
-   "t": "Horas antes do ataque a Cuba, 61 contas recém-criadas em plataforma apostaram em ação militar",
+   "t": "Lula expressa solidariedade em telefonema ao presidente de Cuba",
    "v": [
-    "ICL Notícias",
+    "Brasil de Fato",
     "G1 Política"
    ],
-   "u": "https://iclnoticias.com.br/antes-do-ataque-a-cuba-61-contas-recem-criadas/",
-   "q": "2026-12-30T08:44:55.000Z",
+   "u": "https://www.brasildefato.com.br/2026/12/29/lula-expressa-solidariedade-em-telefonema-ao-presidente-de-cuba/",
+   "q": "2026-12-30T00:13:56.000Z",
    "r": 2,
    "a": "Brasil",
    "f": "https://s2-g1.glbimg.com/rbD6YWGRvjYM3OyBsNMArlSAc7g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/9/ZcmT8TSdOQT9A0EvevkQ/afp-20261215-e2lu47x-v1-midres-776603215.jpg",
    "fn": "G1 Política"
-  },
-  {
-   "t": "Conselho de Segurança da ONU encerra reunião sem resolução sobre ataque dos EUA contra Cuba",
-   "v": [
-    "Brasil de Fato",
-    "Congresso em Foco"
-   ],
-   "u": "https://www.brasildefato.com.br/2026/12/29/conselho-de-seguranca-da-onu-encerra-reuniao-sem-resolucao-sobre-ataque-dos-eua-contra-cuba/",
-   "q": "2026-12-29T22:17:11.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://medproc.congressoemfoco.com.br/IMG_000707696_V5_S20261229122311693_EN.jpg._PROC_AP2AC132850AT11CCH31536000TM0.jpg",
-   "fn": "Congresso em Foco"
   },
   {
    "t": "Lula indica Rossano Maranhão para presidência do Banco do Brasil",
@@ -2242,594 +2255,593 @@
    "f": "https://medproc.congressoemfoco.com.br/IMG_000707755_V5_S20261229143154817_EN.jpg._PROC_AP2AC132858AT11CCH31536000TM0.jpg"
   },
   {
-   "t": "Galaxy S27 Ultra pode perder câmera com zoom óptico de 3x",
+   "t": "Camilo Santana anuncia mais 2 nomes para a Casa Civil",
    "v": [
-    "Tecnoblog",
-    "Canaltech"
+    "Poder360"
    ],
-   "u": "https://tecnoblog.net/noticias/galaxy-s27-ultra-pode-perder-camera-com-zoom-optico-de-3x/",
-   "q": "2026-12-29T17:03:17.000Z",
-   "r": 2,
-   "a": "Brasil",
-   "f": "https://files.tecnoblog.net/wp-content/uploads/2026/02/s26-ultra-cameras-1060x597.jpg"
-  },
-  {
-   "t": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
-   "v": [
-    "Gazeta Esportiva"
-   ],
-   "u": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
-   "q": "2026-12-30T16:49:13.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Chicletes Ping Pong e Ploc estão de volta",
-   "v": [
-    "Veja"
-   ],
-   "u": "https://veja.abril.com.br/coluna/faria-lima-news/chicletes-ping-pong-e-ploc-estao-de-volta/",
-   "q": "2026-12-30T16:48:47.000Z",
+   "u": "https://www.poder360.com.br/poder-governo/camilo-santana-anuncia-mais-2-nomes-para-a-casa-civil/",
+   "q": "2026-12-30T18:06:01.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/capa13.webp"
+   "f": "https://static.poder360.com.br/uploads/2026/12/post-camilo-santana-30-dez.png"
   },
   {
-   "t": "Morador põe um baú para guardar duas bicicletas na própria vaga, o condomínio manda tirar e ele descobre que vaga não é depósito",
+   "t": "TIM consegue reduzir, mas ainda tem que pagar multa de R$ 1,33 milhão",
    "v": [
-    "O Antagonista"
+    "Tecnoblog"
    ],
-   "u": "https://oantagonista.com.br/ladooa/entretenimento/morador-poe-um-bau-para-guardar-duas-bicicletas-na-propria-vaga-o-condominio-manda-tirar-e-ele-descobre-que-vaga-nao-e-deposito/",
-   "q": "2026-12-30T16:48:00.000Z",
+   "u": "https://tecnoblog.net/noticias/tim-consegue-reduzir-mas-ainda-tem-que-pagar-multa-de-r-133-milhao/",
+   "q": "2026-12-30T18:05:22.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/12/oa-y30k03_0.jpg"
+   "f": "https://files.tecnoblog.net/wp-content/uploads/2022/04/tim-celular-capa-2-1060x596.png"
   },
   {
-   "t": "Rolex terá restaurante exclusivo no topo de arranha-céu em Manhattan",
-   "v": [
-    "Veja"
-   ],
-   "u": "https://veja.abril.com.br/coluna/faria-lima-news/rolex-tera-restaurante-exclusivo-no-topo-de-arranha-ceu-em-manhattan/",
-   "q": "2026-12-30T16:45:54.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2025/01/RELOGIO-ROLEX-SUBMARINER-o.jpg.jpg"
-  },
-  {
-   "t": "Vizinho que sofreu queimaduras após salvar idosos de incêndio que matou 14 em SC deixa UTI",
+   "t": "VÍDEO: motociclista bate de frente contra motoniveladora em rua vazia no interior de SP",
    "v": [
     "G1"
    ],
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/30/vizinho-que-sofreu-queimaduras-apos-salvar-idosos-de-incendio-que-matou-14-em-sc-deixa-uti.ghtml",
-   "q": "2026-12-30T16:43:21.000Z",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/30/video-motociclista-bate-de-frente-contra-motoniveladora-em-rua-vazia-no-interior-de-sp.ghtml",
+   "q": "2026-12-30T18:05:20.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/HhMR5v_hjy0e-bIsPy8qUxewsEY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/C/U0eYvHRs2GUZDcVNowWw/vizinho-uti-porto-belo.jpg"
+   "f": "https://s2-g1.glbimg.com/5hzXj_3s4BPSEdwTCfHWuS4XtuM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/C/FmyBBwQESULM14eiBdKg/foto-g1-2026-12-30t132732.107.png"
   },
   {
-   "t": "Ferrovia projetada para ter 1.527 km quer cruzar a Bahia e levar minério e grãos até um porto novo no litoral de Ilhéus",
+   "t": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
    "v": [
-    "O Antagonista"
+    "InfoMoney"
    ],
-   "u": "https://oantagonista.com.br/ladooa/entretenimento/ferrovia-projetada-para-ter-1-527-km-quer-cruzar-a-bahia-e-levar-minerio-e-graos-ate-um-porto-novo-no-litoral-de-ilheus/",
-   "q": "2026-12-30T16:43:00.000Z",
+   "u": "https://www.infomoney.com.br/mercados/bolsas-europeias-fecham-em-alta-modesta-com-tecnologia-e-petroleo-em-queda/",
+   "q": "2026-12-30T18:05:11.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/12/oad-d30k44a.jpg"
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-15T172346Z_1_LYNXMPEM9E1R7_RTROPTP_4_EUROPE-STOCKS.jpg?fit=300%2C201&quality=70&strip=all"
   },
   {
-   "t": "Veja fotos da coletiva de atletas que disputarão a 101ª São Silvestre",
-   "v": [
-    "Gazeta Esportiva"
-   ],
-   "u": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/veja-fotos-da-coletiva-de-atletas-que-disputarao-a-101a-sao-silvestre/",
-   "q": "2026-12-30T16:42:44.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Governo inclui condenação do STF na demissão de Eduardo Bolsonaro da PF",
+   "t": "Mulher é presa por torturar filha de 13 anos com colher quente e vassoura",
    "v": [
     "Metrópoles"
    ],
-   "u": "https://www.metropoles.com/brasil/governo-inclui-condenacao-do-stf-na-demissao-de-eduardo-bolsonaro-da-pf",
-   "q": "2026-12-30T16:42:33.000Z",
+   "u": "https://www.metropoles.com/colunas/mirelle-pinheiro/mulher-e-presa-por-torturar-filha-de-13-anos-com-colher-quente-e-vassoura",
+   "q": "2026-12-30T18:04:59.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://images.metroimg.com/2026/07/eduardo-bolsonaro.jpg"
+   "f": "https://images.metroimg.com/2026/06/Sirene-policia-Parana.jpg"
   },
   {
-   "t": "O fenômeno Doce Aquarella",
-   "v": [
-    "Veja"
-   ],
-   "u": "https://veja.abril.com.br/coluna/faria-lima-news/o-fenomeno-doce-aquarella/",
-   "q": "2026-12-30T16:41:23.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2024/11/bolo-aipim-com-milho.png"
-  },
-  {
-   "t": "Motorista bate carro e sai com espada na mão em Piracicaba; VÍDEO",
+   "t": "Volta Redonda prorroga inscrições de curso superior gratuito para pessoas com deficiência",
    "v": [
     "G1"
    ],
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/30/motorista-bate-carro-e-sai-com-espada-na-mao-em-piracicaba-video.ghtml",
-   "q": "2026-12-30T16:40:45.000Z",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/30/volta-redonda-prorroga-inscricoes-de-curso-superior-gratuito-para-pessoas-com-deficiencia.ghtml",
+   "q": "2026-12-30T18:04:35.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/MNvjqC6qdiPhxvp0BoJQhvXFTx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/D/kLAKbtReC7PzBfMm5Nkw/motorista-espada.jpg"
+   "f": "https://s2-g1.glbimg.com/UYxEIDw011ydIdddlztOsD-Tqn4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/V/tHwD8YSNKV9j5NJHaBqw/whatsapp-image-2026-12-30-at-14.52.39.jpeg"
   },
   {
-   "t": "Jean Oliveira é diplomado deputado estadual de Rondônia após decisão do TSE",
+   "t": "Ipswich Town x Chelsea: onde assistir ao jogo pela Premier League",
    "v": [
-    "G1"
+    "Terra"
    ],
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/30/jean-oliveira-e-diplomado.ghtml",
-   "q": "2026-12-30T16:40:16.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/Y3NIQvPDOU11p6euyQE-Vi5F3rE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/1/95o5xYSCyWJmcCWh0cfA/g1-ro-2026-38-.jpg"
-  },
-  {
-   "t": "Onda pode ter causado buraco e virado lancha de goleiro, diz Defesa Civil",
-   "v": [
-    "Metrópoles"
-   ],
-   "u": "https://www.metropoles.com/sao-paulo/onda-pode-ter-causado-buraco-e-virado-lancha-de-goleiro-diz-defesa-civil",
-   "q": "2026-12-30T16:39:55.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-3.jpg"
-  },
-  {
-   "t": "Empresário surpreende ao queimar mais de R$ 323 mil em cheques sem fundo e promissórias: 'Saúde mental'",
-   "v": [
-    "G1"
-   ],
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/30/empresario-surpreende-ao-queimar-cheques-sem-fundo-e-promissorias-saude-mental.ghtml",
-   "q": "2026-12-30T16:39:37.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://s2-g1.glbimg.com/607CK22HvYxnHuJiqCSfvB1dvvk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/E/NX3LNAR3meUpreikFwjQ/padrao-foto-texto-g1-4-.jpg"
-  },
-  {
-   "t": "Medalhista mundial, queniano Samwel Mailu cita dificuldades e mira São Silvestre",
-   "v": [
-    "Gazeta Esportiva"
-   ],
-   "u": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/samwel-mailu-dificuldades-sao-silvestre-2026/",
-   "q": "2026-12-30T16:39:15.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_8875.JPG.webp"
-  },
-  {
-   "t": "Palmeiras segue preparação para disputa da Copa São Paulo",
-   "v": [
-    "Gazeta Esportiva"
-   ],
-   "u": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-segue-preparacao-para-disputa-da-copa-sao-paulo/",
-   "q": "2026-12-30T16:38:52.000Z",
+   "u": "https://www.terra.com.br/esportes/futebol/ipswich-town-x-chelsea-onde-assistir-ao-jogo-pela-premier-league,34c5cc36166d74744ac7481d6f4faa4bxkole4ec.html",
+   "q": "2026-12-30T18:03:52.000Z",
    "r": 1,
    "a": "Brasil"
   },
   {
-   "t": "De históricas a nunca usadas: torcedor preserva história do Noroeste com mais de 200 camisas",
+   "t": "Da Ilha Christmas à Samoa Americana: Planeta leva 26 horas para entrar em 2027",
    "v": [
-    "ge"
+    "Terra"
    ],
-   "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/30/de-historicas-a-nunca-usadas-torcedor-preserva-historia-do-noroeste-com-mais-de-200-camisas.ghtml",
-   "q": "2026-12-30T16:38:44.000Z",
+   "u": "https://www.terra.com.br/diversao/arte-e-cultura/da-ilha-christmas-a-samoa-americana-planeta-leva-26-horas-para-entrar-em-2027,438f32fad4eb5026a35d97fb35d3cd5dd3nn945j.html",
+   "q": "2026-12-30T18:03:43.000Z",
    "r": 1,
-   "a": "Brasil",
-   "f": "https://s2-ge.glbimg.com/x2Ymq8mmzff1LGAeW2GltxUbxD8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/0/cISot9R5Wqa3KTz1PfbA/1.png"
+   "a": "Brasil"
   },
   {
-   "t": "Cuba libre!",
+   "t": "Dono de barraca de praia compra camarão direto do barco em pleno verão e descobre que o defeso também alcança quem armazena e vende",
+   "v": [
+    "O Antagonista"
+   ],
+   "u": "https://oantagonista.com.br/ladooa/entretenimento/dono-de-barraca-de-praia-compra-camarao-direto-do-barco-em-pleno-verao-e-descobre-que-o-defeso-tambem-alcanca-quem-armazena-e-vende/",
+   "q": "2026-12-30T18:03:00.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://cdn.oantagonista.com/uploads/2026/12/oad-d30k48a.jpg"
+  },
+  {
+   "t": "Musculação: quanto tempo demora para dar resultado?",
+   "v": [
+    "Terra"
+   ],
+   "u": "https://www.terra.com.br/vida-e-estilo/move-clube/musculacao-quanto-tempo-demora-para-dar-resultado,ac4d662817380d8f19ab6556e021744es6tdwudv.html",
+   "q": "2026-12-30T18:02:34.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Nova lei ambiental da União Europeia gera imposto moral contra o agro brasileiro",
    "v": [
     "Gazeta do Povo"
    ],
-   "u": "https://www.gazetadopovo.com.br/vozes/ricardo-gomes/cuba-libre-donald-trump-guerra-fria/",
-   "q": "2026-12-30T16:36:05.000Z",
+   "u": "https://www.gazetadopovo.com.br/economia-cooperativa/nova-lei-ambiental-da-uniao-europeia-gera-imposto-moral-contra-o-agro-brasileiro/",
+   "q": "2026-12-30T18:02:13.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://media.gazetadopovo.com.br/2026/12/30133233/cuba-trump-che-guevara-960x540.jpg"
+   "f": "https://media.gazetadopovo.com.br/2026/12/30150219/53807084555_f9e5611ac0_o-1-960x540.jpg"
   },
   {
-   "t": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
-   "v": [
-    "Canal Rural"
-   ],
-   "u": "https://www.canalrural.com.br/economia/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe-2/",
-   "q": "2026-12-30T16:34:44.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://imagens-cdn.canalrural.com.br/2026/12/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina.png"
-  },
-  {
-   "t": "BNDES aprova R$ 100 milhões para a Binatural no RenovaBio",
-   "v": [
-    "Canal Rural"
-   ],
-   "u": "https://www.canalrural.com.br/economia/bndes-aprova-r-100-milhoes-para-a-binatural-no-renovabio/",
-   "q": "2026-12-30T16:34:20.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://imagens-cdn.canalrural.com.br/2026/12/petrobras-prepara-refinarias-para-transformar-oleo-usado-em-diesel-e-saf.png"
-  },
-  {
-   "t": "Vitor Mendes: Cuiabá não deve facilitar transferência para o Internacional",
+   "t": "Anitta troca shows de Réveillon por viagem de descanso à Tailândia",
    "v": [
     "Terra"
    ],
-   "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vitor-mendes-cuiaba-nao-deve-facilitar-transferencia-para-o-internacional,677f51c3dbfd89e5a70d6f9909c502eeleby4vwf.html",
-   "q": "2026-12-30T16:34:13.000Z",
+   "u": "https://www.terra.com.br/diversao/musica/meu-sonora/pop-internacional/anitta-troca-shows-de-reveillon-por-viagem-de-descanso-a-tailandia,26a3e92c5fa22795d66934da38182a07wa0pzxmd.html",
+   "q": "2026-12-30T18:01:44.000Z",
    "r": 1,
    "a": "Brasil"
   },
   {
-   "t": "Cheias na Fronteira Oeste deixam mais de 2 mil pessoas fora de casa no RS",
+   "t": "Perdemos um goleiro muito técnico; Diógenes tinha a carreira inteira pela frente | Milly Lacombe",
    "v": [
-    "Terra"
+    "UOL"
    ],
-   "u": "https://www.terra.com.br/noticias/previsao-do-tempo/cheias-na-fronteira-oeste-deixam-mais-de-2-mil-pessoas-fora-de-casa-no-rs,45221ec7fb1292d5b61b10250e173c9f0cm4c4gv.html",
-   "q": "2026-12-30T16:33:30.000Z",
+   "u": "https://mais.uol.com.br/v/17435963",
+   "q": "2026-12-30T18:00:12.000Z",
    "r": 1,
    "a": "Brasil"
   },
   {
-   "t": "Cidade que conquista cada vez mais moradores no litoral com sua qualidade de vida e praias tranquilas",
-   "v": [
-    "O Antagonista"
-   ],
-   "u": "https://oantagonista.com.br/ladooa/turismo/cidade-que-conquista-cada-vez-mais-moradores-no-litoral-com-sua-qualidade-de-vida-e-praias-tranquilas/",
-   "q": "2026-12-30T16:33:00.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/02/ngz-Rio-das-Ostras_1743129524302-91539-scaled.jpg"
-  },
-  {
-   "t": "Papa celebra funeral de cardeal e destaca 'dedicação competente'",
-   "v": [
-    "Terra"
-   ],
-   "u": "https://www.terra.com.br/noticias/mundo/papa-celebra-funeral-de-cardeal-e-destaca-dedicacao-competente,eb17929b706f414d561e575c75fb65829do6ywyk.html",
-   "q": "2026-12-30T16:32:47.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "'Enquanto a multidão olha para o céu, nós olhamos para as pessoas': como o GLOBO prepara a sua cobertura de réveillon",
-   "v": [
-    "O Globo"
-   ],
-   "u": "https://oglobo.globo.com/o-globo-por-dentro/noticia/2026/12/30/enquanto-a-multidao-olha-para-o-ceu-nos-olhamos-para-as-pessoas-os-bastidores-da-cobertura-do-reveillon-do-globo.ghtml",
-   "q": "2026-12-30T16:32:23.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/5gZoatRruqzCN2yc8QusBwdxwI8=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/S/R/fjEtdcSMWD1MmOalBy9g/113411184-ri-rio-de-janeiro-rj-31-12-2025-reveillon-2026-vespera-da-virada-do-ano-na-praia-de-copa.jpg"
-  },
-  {
-   "t": "PBcom&press mira expansão da assessoria em 2027",
-   "v": [
-    "Terra"
-   ],
-   "u": "https://www.terra.com.br/noticias/pbcompress-mira-expansao-da-assessoria-em-2027,5893600e8e95045a195c5a53db0056bda86nd4bi.html",
-   "q": "2026-12-30T16:31:42.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Itanhaém multa Sabesp por poluição de praias depois de vazamentos de esgoto",
+   "t": "Quem é Alexandr Wang? Entenda a polêmica envolvendo o chefe de IA da Meta",
    "v": [
     "Veja"
    ],
-   "u": "https://veja.abril.com.br/brasil/itanhaem-multa-sabesp-por-poluicao-de-praias-depois-de-vazamentos-de-esgoto/",
-   "q": "2026-12-30T16:29:43.000Z",
+   "u": "https://veja.abril.com.br/tecnologia/quem-e-alexandr-wang-entenda-a-polemica-envolvendo-o-chefe-de-ia-da-meta/",
+   "q": "2026-12-30T18:00:06.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-30-131826.jpg"
+   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2296214013.jpg"
   },
   {
-   "t": "Os cuidados que turistas devem tomar antes de contratar passeio de lancha",
+   "t": "Com elenco completo, Atlético-AC intensifica treinos e aposta em jovens para surpreender no Acreano",
    "v": [
-    "Veja"
+    "ge"
    ],
-   "u": "https://veja.abril.com.br/brasil/os-cuidados-que-turistas-devem-tomar-antes-de-contratar-passeio-de-lancha/",
-   "q": "2026-12-30T16:28:04.000Z",
+   "u": "https://ge.globo.com/ac/futebol/times/atletico-ac/noticia/2026/12/30/com-elenco-completo-atletico-ac-intensifica-treinos-e-aposta-em-jovens-para-surpreender-no-acreano.ghtml",
+   "q": "2026-12-30T18:00:01.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-sb10068837a-001.jpg"
+   "f": "https://s2-ge.glbimg.com/Gg3iL3zBauwE8yZj24GBfhcepgQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/l/2Om0GBR3umPngswiAMTw/whatsapp-image-2026-12-18-at-11.32.23-2-.jpeg"
   },
   {
-   "t": "Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas formais",
-   "v": [
-    "InfoMoney"
-   ],
-   "u": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-30122026/",
-   "q": "2026-12-30T16:27:43.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2025/03/carteira-de-trabalho-digital_mcamgo_abr_240620211818-7.jpg?fit=300%2C179&quality=70&strip=all"
-  },
-  {
-   "t": "Retrospectiva 2026 no STF (3/6) : O STF e o aprofundamento da crise institucional",
-   "v": [
-    "Jovem Pan"
-   ],
-   "u": "https://jovempan.com.br/colunistas/cristiano-vilela/retrospectiva-2026-no-stf-3-6-o-stf-e-o-aprofundamento-da-crise-institucional/",
-   "q": "2026-12-30T16:26:25.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Amiga de Lulinha, Roberta Luchsinger critica criminalização de mulheres após prisão por transfobia",
-   "v": [
-    "Veja"
-   ],
-   "u": "https://veja.abril.com.br/brasil/amiga-de-lulinha-roberta-luchsinger-critica-criminalizacao-de-mulheres-apos-prisao-por-transfobia/",
-   "q": "2026-12-30T16:25:51.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/caso-transfobia-fortaleza.jpg"
-  },
-  {
-   "t": "Governo do Paraná adere a licitação do Espírito Santo para monitorar escolas por R$ 87 milhões",
-   "v": [
-    "O Globo"
-   ],
-   "u": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/governo-do-parana-adere-a-licitacao-do-espirito-santo-para-monitorar-escolas-por-r-87-milhoes.ghtml",
-   "q": "2026-12-30T16:25:00.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://s2-oglobo.glbimg.com/0K-TX17kzcOCyflXeKnGQaF7nUU=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/S/B/X4pDDJRBi7eBwtbEDS5g/images-1-.jpg"
-  },
-  {
-   "t": "Diógenes pulou sem saber nadar: o preço do instinto paterno",
-   "v": [
-    "Jovem Pan"
-   ],
-   "u": "https://jovempan.com.br/colunistas/wanderley-nogueira/diogenes-pulou-sem-saber-nadar-o-preco-do-instinto-paterno/",
-   "q": "2026-12-30T16:23:42.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Ídolos do Liverpool, Alisson e Van Dijk relembram momentos de glória em Anfield",
-   "v": [
-    "Gazeta Esportiva"
-   ],
-   "u": "https://www.gazetaesportiva.com/times/liverpool/idolos-do-liverpool-alisson-e-van-dijk-relembram-momentos-de-gloria-em-anfield/",
-   "q": "2026-12-30T16:23:10.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Sitiante vende ovos caipiras na feira da cidade e descobre que precisa de inspeção mesmo com poucas galinhas",
-   "v": [
-    "O Antagonista"
-   ],
-   "u": "https://oantagonista.com.br/ladooa/entretenimento/sitiante-vende-ovos-caipiras-na-feira-da-cidade-e-descobre-que-precisa-de-inspecao-mesmo-com-poucas-galinhas/",
-   "q": "2026-12-30T16:23:00.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/12/oad-d30k43a.jpg"
-  },
-  {
-   "t": "China estabelece regras abrangentes para aplicar lei de contraespionagem",
-   "v": [
-    "InfoMoney"
-   ],
-   "u": "https://www.infomoney.com.br/mundo/china-estabelece-regras-abrangentes-para-aplicar-lei-de-contraespionagem/",
-   "q": "2026-12-30T16:22:25.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T084313Z_232863446_RC25Y5AG9MO8_RTRMADP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.jpg?fit=300%2C200&quality=70&strip=all"
-  },
-  {
-   "t": "Camilo Santana anuncia Fernanda Pacobahyba e Maurício Muniz para equipe da Casa Civil",
-   "v": [
-    "InfoMoney"
-   ],
-   "u": "https://www.infomoney.com.br/politica/camilo-santana-anuncia-fernanda-pacobahyba-e-mauricio-muniz-para-equipe-da-casa-civil/",
-   "q": "2026-12-30T16:21:27.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/02/0d4a4032.webp?fit=300%2C225&quality=70&strip=all"
-  },
-  {
-   "t": "Docinhos de festa e o que eles dizem sobre a humanidade",
-   "v": [
-    "Jovem Pan"
-   ],
-   "u": "https://jovempan.com.br/colunistas/bia-garbato/docinhos-de-festa-e-o-que-eles-dizem-sobre-a-humanidade/",
-   "q": "2026-12-30T16:20:27.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Nasce do tamanho de um feijão, sobe sozinho até a bolsa da mãe e depois salta mais longe que um carro de comprimento",
-   "v": [
-    "O Antagonista"
-   ],
-   "u": "https://oantagonista.com.br/mundo/nasce-do-tamanho-de-um-feijao-sobe-sozinho-ate-a-bolsa-da-mae-e-depois-salta-mais-longe-que-um-carro-de-comprimento/",
-   "q": "2026-12-30T16:13:00.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://cdn.oantagonista.com/uploads/2026/12/oa-x30k09n_0.jpg"
-  },
-  {
-   "t": "EUA criam seguro para incentivar retenção de novilhas e recompor rebanho bovino",
-   "v": [
-    "CNN Brasil"
-   ],
-   "u": "https://www.cnnbrasil.com.br/agro/eua-criam-seguro-para-incentivar-retencao-de-novilhas-e-recompor-rebanho-bovino/",
-   "q": "2026-12-30T16:10:00.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/RANCHO-AMERICANO.jpg?w=200"
-  },
-  {
-   "t": "Pelo Retrovisor 2026: os fatos que marcaram o ano das big techs",
-   "v": [
-    "Olhar Digital"
-   ],
-   "u": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-2026-big-techs/",
-   "q": "2026-12-30T16:07:18.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Pernil suíno assado: aprenda a deixar a carne macia e suculenta para o Ano-Novo",
-   "v": [
-    "CartaCapital"
-   ],
-   "u": "https://www.cartacapital.com.br/receitas/pernil-suino-assado-aprenda-a-deixar-a-carne-macia-e-suculenta-para-o-ano-novo/",
-   "q": "2026-12-30T16:03:04.000Z",
-   "r": 1,
-   "a": "Brasil"
-  },
-  {
-   "t": "Há mais de 150 anos, família transforma o cultivo de uvas em tradição no RS",
-   "v": [
-    "Canal Rural"
-   ],
-   "u": "https://www.canalrural.com.br/agricultura/ha-mais-de-150-anos-familia-transforma-o-cultivo-de-uvas-em-tradicao-no-rs/",
-   "q": "2026-12-30T16:01:00.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://imagens-cdn.canalrural.com.br/2026/12/uvas-RS.jpg"
-  },
-  {
-   "t": "Startup do Recife eleva receita por funcionário em 48% com IA e agora abre portas para investidores de fora",
-   "v": [
-    "CartaCapital"
-   ],
-   "u": "https://www.cartacapital.com.br/do-micro-ao-macro/ia-empresa-recife-receita-funcionario/",
-   "q": "2026-12-30T16:00:51.000Z",
-   "r": 1,
-   "a": "Brasil",
-   "f": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-15.58.54.jpeg"
-  },
-  {
-   "t": "Farol amarelado no carro pode dar multa? Veja o que diz a lei",
+   "t": "Abastecer na onda de calor dá prejuízo? Entenda o que acontece com a gasolina e o etanol",
    "v": [
     "Canaltech"
    ],
-   "u": "https://canaltech.com.br/carros/farol-amarelado-no-carro-da-multa-veja-o-que-diz-a-lei/",
-   "q": "2026-12-30T16:00:00.000Z",
+   "u": "https://canaltech.com.br/carros/abastecer-na-onda-de-calor-da-prejuizo-entenda-o-que-acontece-com-a-gasolina-e-o-etanol/",
+   "q": "2026-12-30T18:00:00.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://tl.ctcdn.com.br/HCMdHlJUhLk4d5jsrcnrsLMtQ0I=/1200x675/smart/filters:format(webp):quality(85)/dc7f75e2-eaaa-4c0e-9722-4c40d7d0945e.png"
+   "f": "https://tl.ctcdn.com.br/fZsydBxtGtaarOMHjtHnziBFnyk=/1200x675/smart/filters:format(webp):quality(85)/822b36ab-5d85-4722-8ba0-5ea362568681.jpg"
   },
   {
-   "t": "Seguro-viagem do cartão é suficiente? Veja o que conferir antes de embarcar",
+   "t": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
+   "v": [
+    "Senado"
+   ],
+   "u": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+   "q": "2026-12-30T17:59:32.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Vitor foi atingido por bala perdida e agora precisa retomar os movimentos",
+   "v": [
+    "Terra"
+   ],
+   "u": "https://www.terra.com.br/noticias/vitor-foi-atingido-por-bala-perdida-e-agora-precisa-retomar-os-movimentos,3af89fdab11b032bcb2c4a48ff076879gou8mtu9.html",
+   "q": "2026-12-30T17:58:41.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Ataque do EUA contra Cuba inunda redes sociais com fake news",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/12/30/onda-desinformacao-video-falso-ataque-cuba-eua-trump.ghtm",
+   "q": "2026-12-30T17:58:11.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Casal britânico é condenado por manter 84 cães na \"imundice e miséria\"",
+   "v": [
+    "UOL"
+   ],
+   "u": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/casal-britanico-e-condenado-por-manter-84-caes-na-imundice-e-miseria.htm",
+   "q": "2026-12-30T17:57:35.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Influenciador Júlio Mamute volta à São Silvestre após perder mais de 120 kg e projeta cortar 2h no tempo",
+   "v": [
+    "ge"
+   ],
+   "u": "https://ge.globo.com/atletismo/noticia/2026/12/30/influenciador-julio-mamute-volta-a-sao-silvestre-apos-perder-mais-de-120-kg-e-projeta-cortar-2h-no-tempo.ghtml",
+   "q": "2026-12-30T17:56:00.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://s2-ge.glbimg.com/KrLR1bGdZ2Ok0xvdYuW-gXrqJGQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/7/A7EdqfSvmzmOyh6u4dQA/venci-a-mim-mesmo-alguns-registros-oficiais-da-nossa-epica-aventura-da-sao-silvestre-2025-post.jpg"
+  },
+  {
+   "t": "Ostentação com armas nas redes termina em prisão após ataque a agentes",
+   "v": [
+    "Metrópoles"
+   ],
+   "u": "https://www.metropoles.com/distrito-federal/na-mira/ostentacao-com-armas-nas-redes-termina-em-prisao-apos-ataque-a-agentes",
+   "q": "2026-12-30T17:55:45.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://images.metroimg.com/2026/12/foto-com-arma.jpg"
+  },
+  {
+   "t": "Vila Nova confirma clássico com Goiás no Accioly e abre check-in para sócios",
+   "v": [
+    "ge"
+   ],
+   "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/30/vila-nova-confirma-classico-com-goias-no-accioly-e-abre-check-in-para-socios.ghtml",
+   "q": "2026-12-30T17:55:07.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://s2-ge.glbimg.com/p6bheiO_-8uySkb9OtPONc7zQTg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/d/bA608USZ6oJtPwQOqNTA/accioly.jpg"
+  },
+  {
+   "t": "Feriados de 2027: confira quais são os feriados nacionais e pontos facultativos do ano",
+   "v": [
+    "Gazeta do Povo"
+   ],
+   "u": "https://www.gazetadopovo.com.br/economia/feriados-de-2027-veja-as-datas-dos-feriados-nacionais/",
+   "q": "2026-12-30T17:54:08.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://media.gazetadopovo.com.br/2026/12/03114148/Calendario_2027-960x540.jpg"
+  },
+  {
+   "t": "Onda de calor: cidade de MG registra menor umidade do ar do Brasil",
+   "v": [
+    "Metrópoles"
+   ],
+   "u": "https://www.metropoles.com/minas-gerais/onda-de-calor-cidade-de-mg-registra-menor-umidade-do-ar-do-brasil",
+   "q": "2026-12-30T17:53:39.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://images.metroimg.com/2025/08/24145151/Brasilienses-aproveitam-o-domingo-de-sol-no-Eixao-do-Lazer-mesmo-sob-alerta-laranja-do-INMET-para-baixa-umidade-e-risco-de-doencas-respiratorias-Metropoles-4.jpg"
+  },
+  {
+   "t": "Turista quer entrar no Uruguai com o carro do pai e descobre qual papel precisa levar para não ser barrado na fronteira",
+   "v": [
+    "O Antagonista"
+   ],
+   "u": "https://oantagonista.com.br/ladooa/entretenimento/turista-quer-entrar-no-uruguai-com-o-carro-do-pai-e-descobre-qual-papel-precisa-levar-para-nao-ser-barrado-na-fronteira/",
+   "q": "2026-12-30T17:53:00.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://cdn.oantagonista.com/uploads/2026/12/oad-d30k47a.jpg"
+  },
+  {
+   "t": "Atlético-PI anuncia as renovações de pivôs Gugu Flores, Jé e Dieguinho para temporada de 2027",
+   "v": [
+    "ge"
+   ],
+   "u": "https://ge.globo.com/pi/futsal/noticia/2026/12/30/atletico-pi-anuncia-as-renovacoes-de-pivos-gugu-flores-je-e-dieguinho-para-temporada-de-2027.ghtml",
+   "q": "2026-12-30T17:52:13.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://s2-ge.glbimg.com/i9C8FAJwpOKTmzXHp-UznmMcVPs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/O/UAmAMnT6C6Jb3YBBP6dA/saveclip.app-985232405-1763768455168352-5168195620593730064-n-1200x800.png"
+  },
+  {
+   "t": "O petista sensato",
+   "v": [
+    "O Antagonista"
+   ],
+   "u": "https://oantagonista.com.br/analise/o-petista-sensato/",
+   "q": "2026-12-30T17:50:03.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://cdn.oantagonista.com/uploads/2026/12/thiago-foltran-1.jpg"
+  },
+  {
+   "t": "Dólar passa a subir e caminha para fechar o ano com 4% de alta; Bolsa é estável",
+   "v": [
+    "O Globo"
+   ],
+   "u": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml",
+   "q": "2026-12-30T17:49:41.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://s2-oglobo.glbimg.com/-2IJlnExTLbSOSgqqVpu7tgZmFI=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/l/x/HdxtpDTBAq9dSXkCe9OQ/104297530-sao-paulo-sp-08-09-2023-cotacao-do-dolar-nesta-sexta-feira-08-o-dolar-fechou-o-dia-em.jpg"
+  },
+  {
+   "t": "Dinamarquês do Porto Vitória pode fazer história na Copinha",
+   "v": [
+    "ge"
+   ],
+   "u": "https://ge.globo.com/es/futebol/times/porto-vitoria/noticia/2026/12/30/dinamarques-do-porto-vitoria-pode-fazer-historia-na-copinha.ghtml",
+   "q": "2026-12-30T17:48:42.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://s2-ge.glbimg.com/KGjvmNYjMVdFfugs3rGPev5U_3I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/A/1riAqjTdGChoZKKj83gA/img-4237.jpg.jpeg"
+  },
+  {
+   "t": "Sobe para 8 o número de mortos em explosão de prédio na Alemanha",
+   "v": [
+    "Poder360"
+   ],
+   "u": "https://www.poder360.com.br/poder-internacional/sobe-para-8-o-numero-de-mortos-em-explosao-de-predio-na-alemanha/",
+   "q": "2026-12-30T17:47:36.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Para Marinho, guerras e tarifas atrapalharam emprego no Brasil",
+   "v": [
+    "CartaCapital"
+   ],
+   "u": "https://www.cartacapital.com.br/economia/para-marinho-guerras-e-tarifas-atrapalharam-emprego-no-brasil/",
+   "q": "2026-12-30T17:47:27.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://www.cartacapital.com.br/wp-content/uploads/2023/05/lula-centrais-sindicais2_mcamgo_abr_180120231818-6.jpg"
+  },
+  {
+   "t": "Moderna escapa de conta extra de US$ 1,3 bi em disputa de patentes sobre vacinas",
    "v": [
     "InfoMoney"
    ],
-   "u": "https://www.infomoney.com.br/minhas-financas/seguro-viagem-do-cartao-de-credito-e-suficiente-entenda/",
-   "q": "2026-12-30T16:00:00.000Z",
+   "u": "https://www.infomoney.com.br/business/moderna-escapa-de-conta-extra-de-us-13-bi-em-disputa-de-patentes-sobre-vacinas/",
+   "q": "2026-12-30T17:45:41.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/05/Seguro-viagem-aeroporto.jpg?fit=300%2C170&quality=70&strip=all"
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/08/2026-08-04T150024Z_1783274554_RC2LCR9UK8N7_RTRMADP_3_MODERNA-STUDY-EBOLA.jpg?fit=300%2C179&quality=70&strip=all"
   },
   {
-   "t": "Pelo Retrovisor 2026: Google amplia o Gemini, evita venda de negócio de anúncios e muda comando da DeepMind",
+   "t": "Patinetes e bikes elétricas no Litoral: veja onde é permitido rodar",
    "v": [
-    "Olhar Digital"
+    "UOL"
    ],
-   "u": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-google-2026/",
-   "q": "2026-12-30T15:57:54.000Z",
+   "u": "https://tnonline.uol.com.br/noticias/parana/patinetes-e-bikes-eletricas-no-litoral-veja-onde-e-permitido-rodar-1186139",
+   "q": "2026-12-30T17:44:45.000Z",
    "r": 1,
    "a": "Brasil"
   },
   {
-   "t": "Lei inclui educação financeira no currículo das escolas",
+   "t": "Luana Piovani critica Virginia Fonseca por ostentação em viagem de Réveillon",
    "v": [
-    "Câmara"
+    "O Globo"
    ],
-   "u": "https://www.camara.leg.br/noticias/1333218-lei-inclui-educacao-financeira-no-curriculo-das-escolas",
-   "q": "2026-12-30T15:55:00.000Z",
+   "u": "https://oglobo.globo.com/ela/noticia/2026/12/30/luana-piovani-critica-virginia-fonseca-por-ostentacao-em-viagem-de-reveillon.ghtml",
+   "q": "2026-12-30T17:43:53.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://www.camara.leg.br/midias/image/2026/12/img20230614131447972-768x512.jpg"
+   "f": "https://s2-oglobo.glbimg.com/sCE1ECNlaTcucS5zF9IWPItG3vc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/r/l/1c21LgQD2NYRBsfclrXg/befunky-collage-2026-12-30t144229.039-1-.jpg"
   },
   {
-   "t": "Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox",
+   "t": "A 55 km de Caxias do Sul, esta cidade de 48 construções italianas foi eleita pela ONU Turismo uma das melhores vilas turísticas do mundo e virou cenário de filme indicado ao Oscar",
    "v": [
-    "Olhar Digital"
+    "O Antagonista"
    ],
-   "u": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-microsoft-2026/",
-   "q": "2026-12-30T15:53:54.000Z",
+   "u": "https://oantagonista.com.br/ladooa/turismo/a-55-km-de-caxias-do-sul-esta-cidade-de-48-construcoes-italianas-foi-eleita-pela-onu-turismo-uma-das-melhores-vilas-turisticas-do-mundo-e-virou-cenario-de-filme-indicado-ao-oscar/",
+   "q": "2026-12-30T17:43:00.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://cdn.oantagonista.com/uploads/2026/12/antonio-prado-3012-capa.jpg"
+  },
+  {
+   "t": "Você é 'rolha presa'? Calma... Às vésperas do réveillon, especialista ensina a abrir corretamente um espumante",
+   "v": [
+    "O Globo"
+   ],
+   "u": "https://oglobo.globo.com/blogs/saideira/post/2026/12/voce-e-rolha-presa-calma-as-vesperas-do-reveillon-especialista-ensina-a-abrir-corretamente-um-espumante.ghtml",
+   "q": "2026-12-30T17:41:38.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://s2-oglobo.glbimg.com/fMvYPBYWXTatBvyRskBHWePcE4o=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/i/p/AACxkaQ8KBVC2cwiFjeg/header-vinicius.jpg"
+  },
+  {
+   "t": "Brasil segue com alerta vermelho para onda de calor, segundo o Inmet; veja regiões",
+   "v": [
+    "InfoMoney"
+   ],
+   "u": "https://www.infomoney.com.br/brasil/brasil-segue-com-alerta-vermelho-para-onda-de-calor-segundo-o-inmet-veja-regioes/",
+   "q": "2026-12-30T17:37:20.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://www.infomoney.com.br/wp-content/uploads/2026/12/pint9886.jpeg?fit=300%2C225&quality=70&strip=all"
+  },
+  {
+   "t": "Quem Ama Cuida: Atitude de Pilar ajuda, sem querer, espírito de Francesca a se libertar Quem Ama Cuida: Atitude de Pilar ajuda, sem querer, espírito de Francesca a se libertar",
+   "v": [
+    "Hugo Gloss"
+   ],
+   "u": "https://hugogloss.uol.com.br/tv/novelas/quem-ama-cuida-pilar-francesca/",
+   "q": "2026-12-30T17:36:01.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://media.hugogloss.uol.com.br/uploads/2026/12/HEAD-HG-1-4-617x347.jpg"
+  },
+  {
+   "t": "Novo vírus infecta milhares de iPhones e rouba senhas de usuários",
+   "v": [
+    "Canaltech"
+   ],
+   "u": "https://canaltech.com.br/smartphone/novo-virus-infecta-milhares-de-iphones-e-rouba-senhas-de-usuarios/",
+   "q": "2026-12-30T17:35:15.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://tl.ctcdn.com.br/4ACrYzdZTuXBDZqAWx5T-j9Xy6o=/1200x675/smart/filters:format(webp):quality(85)/fdba5942-3e31-49a0-a24b-c216f6f6f9b7.png"
+  },
+  {
+   "t": "Condôminos querem trocar o jardim do prédio por uma piscina e descobrem que a maioria simples na assembleia não basta para aprovar a obra",
+   "v": [
+    "O Antagonista"
+   ],
+   "u": "https://oantagonista.com.br/ladooa/entretenimento/condominos-querem-trocar-o-jardim-do-predio-por-uma-piscina-e-descobrem-que-a-maioria-simples-na-assembleia-nao-basta-para-aprovar-a-obra/",
+   "q": "2026-12-30T17:33:00.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://cdn.oantagonista.com/uploads/2026/12/oad-d30k46a.jpg"
+  },
+  {
+   "t": "A falência da MMX chega à marca do Mr. Lam, de Eike Batista",
+   "v": [
+    "Veja"
+   ],
+   "u": "https://veja.abril.com.br/economia/a-falencia-da-mmx-chega-a-marca-do-mr-lam-de-eike-batista/",
+   "q": "2026-12-30T17:30:10.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://veja.abril.com.br/wp-content/uploads/2022/08/65267264_2425948977637148_7831547673162687582_n.jpg"
+  },
+  {
+   "t": "Polícia investiga falta de coletes em lancha onde morreram goleiro do Santos e familiares",
+   "v": [
+    "ICL Notícias"
+   ],
+   "u": "https://iclnoticias.com.br/policia-investiga-falta-de-coletes-em/",
+   "q": "2026-12-30T17:26:00.000Z",
    "r": 1,
    "a": "Brasil"
   },
   {
-   "t": "Pelo Retrovisor 2026: Apple troca de CEO, lança iPhone dobrável e reajusta preços",
+   "t": "EBC terá programação especial para cobertura da posse e de shows",
    "v": [
-    "Olhar Digital"
+    "Agência Brasil"
    ],
-   "u": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-apple-2026/",
-   "q": "2026-12-30T15:49:06.000Z",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows",
+   "q": "2026-12-30T17:26:00.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713847&o=rss"
+  },
+  {
+   "t": "Lobis-Homem: Novo terror com Aaron Taylor-Johnson choca e faz público sair das salas de cinema: “Não tive estômago” Lobis-Homem: Novo terror com Aaron Taylor-Johnson choca e faz pú",
+   "v": [
+    "Hugo Gloss"
+   ],
+   "u": "https://hugogloss.uol.com.br/filmes/lobis-homem-terror/",
+   "q": "2026-12-30T17:25:54.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://media.hugogloss.uol.com.br/uploads/2026/12/IMG_3516-617x344.webp"
+  },
+  {
+   "t": "A celebração inoportuna de repórter da Globo durante cobertura sobre Diógenes",
+   "v": [
+    "Veja"
+   ],
+   "u": "https://veja.abril.com.br/brasil/a-celebracao-inoportuna-de-reporter-da-globo-durante-cobertura-sobre-diogenes/",
+   "q": "2026-12-30T17:23:30.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-13.38.10.jpeg"
+  },
+  {
+   "t": "Atual campeã da São Silvestre, Sisilia Panga mira o bi na 101ª edição: “Vou para ganhar”",
+   "v": [
+    "Gazeta Esportiva"
+   ],
+   "u": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/atual-campea-da-sao-silvestre-sisilia-panga-mira-o-bi-na-101a-edicao-vou-para-ganhar/",
+   "q": "2026-12-30T17:18:58.000Z",
    "r": 1,
    "a": "Brasil"
   },
   {
-   "t": "Brasil fecha 12,7 mil vagas de emprego em novembro",
+   "t": "A primeira dos próximos 100 anos! Veja onde assistir, horários e favoritos da 101ª São Silvestre",
+   "v": [
+    "Gazeta Esportiva"
+   ],
+   "u": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-2026-onde-assistir-horarios-favoritos/",
+   "q": "2026-12-30T17:17:15.000Z",
+   "r": 1,
+   "a": "Brasil"
+  },
+  {
+   "t": "Diálogo entre Cuba e EUA é \"mais urgente do que nunca\", diz Leão XIV",
+   "v": [
+    "Congresso em Foco"
+   ],
+   "u": "https://www.congressoemfoco.com.br/noticia/132886/dialogo-entre-cuba-e-eua-e-mais-urgente-do-que-nunca--diz-leao-xiv",
+   "q": "2026-12-30T17:15:57.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://medproc.congressoemfoco.com.br/IMG_000707959_V5_S20261230141755970_EN.jpg._PROC_AP2AC132886AT11CCH31536000TM0.jpg"
+  },
+  {
+   "t": "Cafés da manhã, coquetéis e bufê infantil: o contrato de R$ 3 mi do TJ do Amazonas",
    "v": [
     "Revista Oeste"
    ],
-   "u": "https://revistaoeste.com/economia/brasil-fecha-127-mil-vagas-de-emprego-em-novembro/",
-   "q": "2026-12-30T15:48:51.000Z",
+   "u": "https://revistaoeste.com/no-ponto/tj-amazonas-contrato-milionario-buffet/",
+   "q": "2026-12-30T17:13:10.000Z",
    "r": 1,
    "a": "Brasil",
-   "f": "https://medias.revistaoeste.com/wp-content/uploads/2023/09/carteira-de-trabalho-camara-e1694457733868-300x169.jpg.webp"
+   "f": "https://medias.revistaoeste.com/wp-content/uploads/2026/12/Cafe-da-Manha-TJAM-Destaque-300x169.jpg.webp"
+  },
+  {
+   "t": "Por que eles temem Cuba?",
+   "v": [
+    "CartaCapital"
+   ],
+   "u": "https://www.cartacapital.com.br/artigo/por-que-eles-temem-cuba/",
+   "q": "2026-12-30T17:07:48.000Z",
+   "r": 1,
+   "a": "Brasil",
+   "f": "https://www.cartacapital.com.br/wp-content/uploads/2026/06/Havana.jpg"
+  },
+  {
+   "t": "Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
+   "v": [
+    "G1 Mundo",
+    "Folha Mundo",
+    "DW Brasil",
+    "BBC News Brasil"
+   ],
+   "u": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+   "q": "2026-12-30T17:48:12.000Z",
+   "r": 4,
+   "a": "Mundo",
+   "f": "https://s2-g1.glbimg.com/jsvsTCemh9v2IN3wiWM5toV0MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/2/9a1rIBRsuOL0KKlppyBw/2026-12-29t152640z-983301027-rc2rhpai6eb3-rtrmadp-3-cuba-crisis-usa-un.jpg"
   },
   {
    "t": "Papa Leão 14 pede diálogo a Estados Unidos e Cuba",
    "v": [
     "DW Brasil",
-    "RTP",
     "Folha Mundo",
     "G1 Mundo",
     "Vatican News"
    ],
    "u": "https://www.dw.com/pt-br/papa-leão-14-pede-diálogo-a-estados-unidos-e-cuba/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
    "q": "2026-12-30T10:58:00.000Z",
-   "r": 5,
+   "r": 4,
    "a": "Mundo",
    "f": "https://s2-g1.glbimg.com/Dq4LhIWkNfo-tfJaQ5zz7ALEHlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/q/BHt8QSTdiWQprK9BpFbw/ap26364351567245.jpg",
    "fn": "G1 Mundo"
   },
   {
-   "t": "Kim Jong-un chama ataque dos EUA a Cuba de bárbaro, mas diz ter 'bons sentimentos' por Trump",
+   "t": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
    "v": [
-    "Folha Mundo",
-    "DW Brasil",
     "BBC News Brasil",
+    "DW Brasil",
     "G1 Mundo"
    ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/kim-jong-un-chama-ataque-dos-eua-a-cuba-de-barbaro-mas-diz-ter-bons-sentimentos-por-trump.shtml",
-   "q": "2026-12-30T12:10:00.000Z",
-   "r": 4,
-   "a": "Mundo",
-   "f": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-   "fn": "BBC News Brasil"
-  },
-  {
-   "t": "Rússia e Ucrânia trocam prisioneiros de guerra antes do Ano Novo",
-   "v": [
-    "RTP",
-    "Observador",
-    "G1 Mundo"
-   ],
-   "u": "https://www.rtp.pt/noticias/mundo/russia-e-ucrania-trocam-prisioneiros-de-guerra-antes-do-ano-novo_n1788619",
-   "q": "2026-12-30T16:47:33.000Z",
+   "u": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+   "q": "2026-12-30T16:52:40.000Z",
    "r": 3,
    "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/noticias/images/7e/7e1cdaff81d7f93db55f293cc4a7e171.jpg?w=350&q=50&auto=format"
+   "f": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b285/live/087212c0-0438-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
    "t": "Gucci. Clientes \"loucos\" e \"ordenhados como vacas\", diz CEO",
@@ -2859,124 +2871,17 @@
    "fn": "G1 Mundo"
   },
   {
-   "t": "Vera Jardim sai da Comissão da Liberdade Religiosa e já informou o Governo",
-   "v": [
-    "Público",
-    "RTP",
-    "Observador"
-   ],
-   "u": "https://www.publico.pt/2026/12/30/politica/noticia/vera-jardim-sai-comissao-liberdade-religiosa-ja-informou-governo-2199824",
-   "q": "2026-12-30T15:46:38.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2016/10/04193805/21221940.jpg",
-   "fn": "Observador"
-  },
-  {
-   "t": "Caçador detido por suspeita de matar dois lobos-ibéricos em aldeia de Bragança",
-   "v": [
-    "Público",
-    "Observador",
-    "CNN Portugal"
-   ],
-   "u": "https://www.publico.pt/2026/12/30/azul/noticia/cacador-detido-suspeita-matar-dois-lobosibericos-aldeia-braganca-2199798",
-   "q": "2026-12-30T15:21:46.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1023:575:nowe:0:90/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/01/09195855/2905486624-326459e4b2-b.jpg",
-   "fn": "Observador"
-  },
-  {
-   "t": "Portugal apresentou uma candidatura individual à gigafábrica de IA",
-   "v": [
-    "RTP",
-    "Observador",
-    "CNN Portugal"
-   ],
-   "u": "https://www.rtp.pt/noticias/economia/portugal-apresentou-uma-candidatura-individual-a-gigafabrica-de-ia_n1788603",
-   "q": "2026-12-30T15:19:15.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/noticias/images/59/595336c52ff8943bef05e2e701c00f3e.JPG?w=350&q=50&auto=format"
-  },
-  {
-   "t": "EUA podem voltar a atacar Cuba",
-   "v": [
-    "RTP",
-    "G1 Mundo",
-    "BBC News Brasil"
-   ],
-   "u": "https://www.rtp.pt/noticias/mundo/eua-podem-voltar-a-atacar-cuba_v1788576",
-   "q": "2026-12-30T13:16:49.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/images/2e/2e36c65e3c255783304743eacce150ba_N.jpg?"
-  },
-  {
-   "t": "13h. Véspera de Ano Novo encerra quatro urgências",
-   "v": [
-    "Observador",
-    "RTP",
-    "CNN Portugal"
-   ],
-   "u": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2550/",
-   "q": "2026-12-30T13:14:26.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/05/27133124/46746467.jpg"
-  },
-  {
-   "t": "Menino de 11 anos torna-se o principal líder budista da Mongólia",
-   "v": [
-    "RTP",
-    "BBC News Brasil",
-    "Folha Mundo"
-   ],
-   "u": "https://www.rtp.pt/noticias/mundo/menino-de-11-anos-torna-se-o-principal-lider-budista-da-mongolia_n1788565",
-   "q": "2026-12-30T12:56:39.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/noticias/images/c6/c66a99d1d6dfc1b062f94ce3f58b6163.jpg?w=350&q=50&auto=format"
-  },
-  {
-   "t": "Carris reforça transporte na passagem de ano em Lisboa",
-   "v": [
-    "Observador",
-    "CNN Portugal",
-    "RTP"
-   ],
-   "u": "https://observador.pt/2026/12/30/carris-reforca-transporte-para-facilitar-deslocacoes-na-passagem-de-ano-em-lisboa/",
-   "q": "2026-12-30T12:10:06.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1200:674:nowe:0:63/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/09/24182428/cms-7493.jpg"
-  },
-  {
    "t": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: 'Sem fundamento'",
    "v": [
     "G1 Mundo",
-    "DW Brasil",
-    "RFI"
+    "BBC News Brasil",
+    "DW Brasil"
    ],
    "u": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
    "q": "2026-12-30T12:09:13.000Z",
    "r": 3,
    "a": "Mundo",
-   "f": "https://s2-g1.glbimg.com/NrHSeFv99Ac764cBwSyznDulneQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/XyJsj1QmeSmT9G40yTGQ/2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un-1-.jpg"
-  },
-  {
-   "t": "Haverá espaço para um eixo do bom senso após ataque dos EUA a Cuba?",
-   "v": [
-    "Folha Mundo",
-    "G1 Mundo",
-    "DW Brasil"
-   ],
-   "u": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/havera-espaco-para-um-eixo-do-bom-senso-apos-ataque-dos-eua-a-cuba.shtml",
-   "q": "2026-12-30T02:00:00.000Z",
-   "r": 3,
-   "a": "Mundo",
-   "f": "https://s2-g1.glbimg.com/fD4aEXyAX7TDJWQg642QlS7DpzE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/o/V7ZNMoQxSYnxAFym1T7Q/afp-20261229-e3kx3kf-v1-highres-filescubausconflictdissident-1-.jpg",
-   "fn": "G1 Mundo"
+   "f": "https://s2-g1.glbimg.com/ghZTYzfgcDFv9clAvU27suGRLhY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/P/TPvsCUSray9myiS64LTg/imagem-cortada-84-.jpg"
   },
   {
    "t": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
@@ -2990,6 +2895,55 @@
    "r": 3,
    "a": "Mundo",
    "f": "https://s2-g1.glbimg.com/ccqUhc9Y93g1-X8rghsQiryw66Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/9/WCO8HFT9Ge95QXeUpNhA/imagem-cortada-85-.jpg"
+  },
+  {
+   "t": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+   "v": [
+    "BBC News Brasil",
+    "RFI"
+   ],
+   "u": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss",
+   "q": "2026-12-30T17:58:30.000Z",
+   "r": 2,
+   "a": "Mundo",
+   "f": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a2/live/e06c2d60-03b0-11f2-83aa-1be806eb3ef7.png"
+  },
+  {
+   "t": "PS pede audições sobre alterações ao \"simplex\" urbanístico",
+   "v": [
+    "Observador",
+    "CNN Portugal"
+   ],
+   "u": "https://observador.pt/2026/12/30/ps-pede-audicoes-urgentes-de-pinto-luz-e-goncalo-matias-sobre-alteracoes-ao-simplex-urbanistico/",
+   "q": "2026-12-30T17:49:39.000Z",
+   "r": 2,
+   "a": "Mundo",
+   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3542:1995:nowe:121:280/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/28182423/dventura-votacao-oe2027-28out-56-scaled.jpg"
+  },
+  {
+   "t": "Ataque a Cuba pode ampliar pressão dos EUA sobre América Latina, analisam professores do IDP",
+   "v": [
+    "Folha Mundo",
+    "RFI"
+   ],
+   "u": "https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ataque-a-cuba-pode-ampliar-pressao-dos-eua-sobre-america-latina-analisam-professores-do-idp.shtml",
+   "q": "2026-12-30T17:10:00.000Z",
+   "r": 2,
+   "a": "Mundo",
+   "f": "https://s.rfi.fr/media/display/31fd9272-0429-11f2-b667-c96e65c7c051/w:1024/p:16x9/2026-12-29T173135Z-372850048-RC2THPAWETIA-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg",
+   "fn": "RFI"
+  },
+  {
+   "t": "Rússia confirma nova troca de mais 700 prisioneiros com Kiev",
+   "v": [
+    "Observador",
+    "G1 Mundo"
+   ],
+   "u": "https://observador.pt/2026/12/30/russia-confirma-nova-troca-de-mais-700-prisioneiros-de-guerra-com-kiev/",
+   "q": "2026-12-30T16:56:30.000Z",
+   "r": 2,
+   "a": "Mundo",
+   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1123:nowe:0:70/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/30151058/48303724.jpg"
   },
   {
    "t": "As resoluções de Ano Novo funcionam mais vezes do que se imagina",
@@ -3018,41 +2972,16 @@
    "fn": "Observador"
   },
   {
-   "t": "É possível querer liberdade para Cuba e ser contra Trump, diz jornalista exilado",
+   "t": "IA. Portugal apresentou candidatura individual a gigafábrica",
    "v": [
-    "Folha Mundo",
-    "G1 Mundo"
+    "Observador",
+    "CNN Portugal"
    ],
-   "u": "https://www1.folha.uol.com.br/mundo/2026/12/e-possivel-querer-liberdade-para-cuba-e-ser-contra-trump-diz-jornalista-exilado.shtml",
-   "q": "2026-12-30T15:49:00.000Z",
+   "u": "https://observador.pt/2026/12/30/portugal-apresentou-uma-candidatura-individual-a-gigafabrica-de-ia/",
+   "q": "2026-12-30T15:05:41.000Z",
    "r": 2,
    "a": "Mundo",
-   "f": "https://s2-g1.glbimg.com/mno0YmtJL0b4wUnhmH1-D3hphq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/d/A/BX1yySQUOnbBmS6QYaXg/2025-10-13t121503z-76277313-rc2zaha33jje-rtrmadp-3-israel-palestinians-trump.jpg",
-   "fn": "G1 Mundo"
-  },
-  {
-   "t": "Imprensa internacional lamenta morte trágica do goleiro Diógenes, que vivia ‘melhor momento da carreira’",
-   "v": [
-    "RFI",
-    "G1 Mundo"
-   ],
-   "u": "https://www.rfi.fr/br/esportes/20261230-imprensa-internacional-lamenta-morte-tr%C3%A1gica-do-goleiro-di%C3%B3genes-que-vivia-melhor-momento-da-carreira",
-   "q": "2026-12-30T15:42:08.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://s.rfi.fr/media/display/0eedd406-0440-11f2-9b4a-b345180e84f4/w:1024/p:16x9/AFP-20261203-AGIF877082-v1-HighRes-BrazilianChampionshipA2026SantosVsBotafogo.jpg"
-  },
-  {
-   "t": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
-   "v": [
-    "BBC News Brasil",
-    "DW Brasil"
-   ],
-   "u": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
-   "q": "2026-12-30T15:40:03.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b285/live/087212c0-0438-11f2-83aa-1be806eb3ef7.jpg"
+   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1998:1126:nowe:0:56/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/05/20100145/44683614.jpg"
   },
   {
    "t": "Homem de 65 anos morre atingido por árvore que cortava",
@@ -3079,18 +3008,6 @@
    "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1440:809:nowe:0:56/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/07/23181629/19955269.jpg"
   },
   {
-   "t": "Greve leva easyJet a cancelar 60% dos voos, diz sindicato",
-   "v": [
-    "Observador",
-    "RTP"
-   ],
-   "u": "https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/",
-   "q": "2026-12-30T14:24:53.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1998:1126:nowe:0:68/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/23094146/47447565.jpg"
-  },
-  {
    "t": "Emergência climática: prejuízos de mais de 136 bilhões de dólares em 2026",
    "v": [
     "Vatican News",
@@ -3101,30 +3018,6 @@
    "r": 2,
    "a": "Mundo",
    "f": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/29/08/1798527724591.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg"
-  },
-  {
-   "t": "Prestação Social Única paga em janeiro e sem mudanças",
-   "v": [
-    "Observador",
-    "CNN Portugal"
-   ],
-   "u": "https://observador.pt/2026/12/30/prestacao-social-unica-comeca-a-ser-paga-em-janeiro-sem-alteracoes-do-parlamento/",
-   "q": "2026-12-30T13:47:25.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1440:809:nowe:0:75/q:70/plain/https://s3.observador.pt/wp-content/uploads/2022/04/19213611/dinheiro.jpg"
-  },
-  {
-   "t": "Detido suspeito de partilha de conteúdos de abusos a menores",
-   "v": [
-    "Observador",
-    "RTP"
-   ],
-   "u": "https://observador.pt/2026/12/30/pj-detem-suspeito-de-partilha-de-conteudos-de-abuso-sexual-de-menores/",
-   "q": "2026-12-30T13:44:23.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/06/03062140/21909474_770x433_acf_cropped.jpg"
   },
   {
    "t": "Presidente de Cuba diz que drones mostrados em fotos pelos EUA não representavam 'nenhuma ameaça'",
@@ -3139,16 +3032,17 @@
    "f": "https://s2-g1.glbimg.com/pizpIRlcLWAzgQ4Bqi7mFuGLhbQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/L/w8C31TSkANopg1uKHLbw/fotos-g1-1920-x-1080-px-56-.png"
   },
   {
-   "t": "China alerta que abuso da força \"abrirá a caixa de Pandora\"",
+   "t": "13h. Véspera de Ano Novo encerra quatro urgências",
    "v": [
     "Observador",
-    "RTP"
+    "CNN Portugal"
    ],
-   "u": "https://observador.pt/2026/12/30/cuba-china-alerta-que-abuso-da-forca-abrira-a-caixa-de-pandora/",
-   "q": "2026-12-30T12:51:01.000Z",
+   "u": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2550/",
+   "q": "2026-12-30T13:14:26.000Z",
    "r": 2,
    "a": "Mundo",
-   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1998:1126:nowe:0:156/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/09095220/46147336.jpg"
+   "f": "https://img.iol.pt/image/id/62a77dc50cf2ea4f0a4f999c/200.jpg",
+   "fn": "CNN Portugal"
   },
   {
    "t": "Acampada acusa câmara de prometer casas sem dizer quando",
@@ -3161,6 +3055,18 @@
    "r": 2,
    "a": "Mundo",
    "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1998:1126:nowe:1:164/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/10193923/48027391.jpg"
+  },
+  {
+   "t": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+   "v": [
+    "BBC News Brasil",
+    "Folha Mundo"
+   ],
+   "u": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
+   "q": "2026-12-30T11:46:01.000Z",
+   "r": 2,
+   "a": "Mundo",
+   "f": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
   },
   {
    "t": "O conglomerado secreto que domina a economia de Cuba",
@@ -3187,31 +3093,6 @@
    "f": "https://s2-g1.glbimg.com/glHwrvuKeqWpuMeUElxmmWakbJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/G/c9tLKITpS27rbu6RqAQg/design-sem-nome-2026-12-30t061917.547.jpg"
   },
   {
-   "t": "9h Sobe para 18 o número de vítimas mortais nas estradas",
-   "v": [
-    "RTP",
-    "CNN Portugal"
-   ],
-   "u": "https://www.rtp.pt/noticias/noticiario-antena1/9h-sobe-para-18-o-numero-de-vitimas-mortais-nas-estradas_a1_1788536",
-   "q": "2026-12-30T09:35:08.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/68b7db31d34ef72ee44a172b/200.jpg",
-   "fn": "CNN Portugal"
-  },
-  {
-   "t": "Londres e Paris criticam ataque dos EUA a Cuba",
-   "v": [
-    "RTP",
-    "Folha Mundo"
-   ],
-   "u": "https://www.rtp.pt/noticias/mundo/londres-e-paris-criticam-ataque-dos-eua-a-cuba_v1788535",
-   "q": "2026-12-30T09:34:49.000Z",
-   "r": 2,
-   "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/images/26/26b3f903df54402ceb050a5bcc890608_N.jpg?"
-  },
-  {
    "t": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
    "v": [
     "G1 Mundo",
@@ -3233,6 +3114,19 @@
    "q": "2026-12-30T05:30:00.000Z",
    "r": 2,
    "a": "Mundo"
+  },
+  {
+   "t": "Haverá espaço para um eixo do bom senso após ataque dos EUA a Cuba?",
+   "v": [
+    "Folha Mundo",
+    "G1 Mundo"
+   ],
+   "u": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/havera-espaco-para-um-eixo-do-bom-senso-apos-ataque-dos-eua-a-cuba.shtml",
+   "q": "2026-12-30T02:00:00.000Z",
+   "r": 2,
+   "a": "Mundo",
+   "f": "https://s2-g1.glbimg.com/fD4aEXyAX7TDJWQg642QlS7DpzE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/o/V7ZNMoQxSYnxAFym1T7Q/afp-20261229-e3kx3kf-v1-highres-filescubausconflictdissident-1-.jpg",
+   "fn": "G1 Mundo"
   },
   {
    "t": "Caças dos EUA colidem em pista de aeroporto no Arizona",
@@ -3284,6 +3178,157 @@
    "f": "https://s2-g1.glbimg.com/JwT686xnpsMYjXBjSRKjq8deoK0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/l/l40lCYTNeyHcnIMHH3Hg/captura-de-tela-2026-12-28-225657.png"
   },
   {
+   "t": "Greves. O que funciona nos transportes na passagem de ano",
+   "v": [
+    "Observador"
+   ],
+   "u": "https://observador.pt/2026/12/30/greves-na-cp-metro-de-lisboa-e-metro-do-porto-vao-condicionar-transportes-na-passagem-de-ano/",
+   "q": "2026-12-30T18:05:33.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:207/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/08/01103309/28469035.jpg"
+  },
+  {
+   "t": "Economia. O aumento de 2026 que nos vais custar mais em 2027",
+   "v": [
+    "Observador"
+   ],
+   "u": "https://observador.pt/newsletters/economia/economia-o-enorme-aumento-dos-combustiveis-de-2026-que-nos-vai-custar-mais-em-2027-o-adeus-ao-prr-e-o-raide-em-cuba/",
+   "q": "2026-12-30T18:03:48.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/10/14132417/pc-16x9-1.png"
+  },
+  {
+   "t": "Chega \"já enviou\" a Aguiar-Branco o projeto de revisão constitucional",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/revisao-constitucional/chega/chega-ja-enviou-a-aguiar-branco-o-projeto-de-revisao-constitucional/20261230/6b3546920cf2bb75e800f24c",
+   "q": "2026-12-30T17:59:44.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/6aba8864d34e53c759c741df/200.jpg"
+  },
+  {
+   "t": "Seguro promulga aumento do salário mínimo para 970 euros em 2027",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/salario-minimo/antonio-jose-seguro/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/20261230/6b35431e0cf2bb75e800f247",
+   "q": "2026-12-30T17:45:00.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/6b0832220cf22114c9129064/200.jpg"
+  },
+  {
+   "t": "Operação \"Força da Natureza\". Militares latino-americanos estão a ajudar a Ucrânia a recuperar localidades junto à fronteira russa",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/guerra/guerra-na-ucrania/operacao-forca-da-natureza-militares-latino-americanos-estao-a-ajudar-a-ucrania-a-recuperar-localidades-junto-a-fronteira-russa/20261230/6b3541890cf2c49bb0c8f921",
+   "q": "2026-12-30T17:38:16.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/679cf067d34e3f0bae99e499/200.jpg"
+  },
+  {
+   "t": "\"Somos gratos pelo seu empenho inabalável\". Costa elogia \"liderança e serviço incansável\" de Guterres à frente da ONU",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/antonio-guterres/antonio-costa/somos-gratos-pelo-seu-empenho-inabalavel-costa-elogia-lideranca-e-servico-incansavel-de-guterres-a-frente-da-onu/20261230/6b353e300cf26fcef58ba39a",
+   "q": "2026-12-30T17:23:58.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/6b353df30cf26fcef58ba399/200.jpg"
+  },
+  {
+   "t": "Foi ilibado de violação horas antes de morrer num acidente de viação. O verdadeiro suspeito estava a seu lado",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/violacao/acusacao-de-violacao/foi-ilibado-de-violacao-horas-antes-de-morrer-num-acidente-de-viacao-o-verdadeiro-suspeito-estava-a-seu-lado/20261230/6b353cbc0cf26fcef58ba394",
+   "q": "2026-12-30T17:17:41.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/6b353b670cf2176bbb413307/200.jpg"
+  },
+  {
+   "t": "Urgência do hospital de Beja antecipa constrangimentos no início de 2027",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/urgencia-de-beja/hospital-de-beja/urgencia-do-hospital-de-beja-antecipa-constrangimentos-no-inicio-de-2027/20261230/6b35317b0cf26fcef58ba376",
+   "q": "2026-12-30T17:09:33.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/63ab2c6c0cf2254fb28a97bc/200.jpg"
+  },
+  {
+   "t": "Governo prolonga apoio de 25 euros por botija de gás até março de 2027",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/botija-de-gas-solidaria/apoio-botija-de-gas/governo-prolonga-apoio-de-25-euros-por-botija-de-gas-ate-31-de-marco-de-2027/20261230/6b3539af0cf2c49bb0c8f916",
+   "q": "2026-12-30T17:05:28.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/630f5bb80cf2ea367d4bdc5e/200.jpg"
+  },
+  {
+   "t": "Lindsay Clancy volta a tribunal enquanto a acusação procura impedir a transmissão em directo do novo julgamento em Março",
+   "v": [
+    "Público"
+   ],
+   "u": "https://www.publico.pt/2026/12/30/impar/noticia/lindsay-clancy-volta-tribunal-acusacao-procura-impedir-transmissao-directo-novo-julgamento-marco-2199857",
+   "q": "2026-12-30T17:02:22.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Exército cubano teria condições de enfrentar as forças americanas?",
+   "v": [
+    "RFI"
+   ],
+   "u": "https://www.rfi.fr/br/am%C3%A9ricas/20261230-ex%C3%A9rcito-cubano-teria-condi%C3%A7%C3%B5es-de-enfrentar-as-for%C3%A7as-americanas",
+   "q": "2026-12-30T17:01:50.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://s.rfi.fr/media/display/567f3908-0fd4-11ea-ac9e-005056a99247/w:1024/p:16x9/cuba_militares_desfiles_20110416.JPG"
+  },
+  {
+   "t": "Eisenkot está a viver num hotel porque Netanyahu recusa abandonar a residência oficial do primeiro-ministro",
+   "v": [
+    "CNN Portugal"
+   ],
+   "u": "https://cnnportugal.iol.pt/gadi-eisenkot/benjamin-netanyahu/eisenkot-esta-a-viver-num-hotel-porque-netanyahu-recusa-abandonar-a-residencia-oficial-do-primeiro-ministro/20261230/6b35383c0cf2bb75e800f234",
+   "q": "2026-12-30T16:59:49.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://img.iol.pt/image/id/6b3536b10cf26fcef58ba38a/200.jpg"
+  },
+  {
+   "t": "Imodéstia colectiva, edição 2026",
+   "v": [
+    "Público"
+   ],
+   "u": "https://www.publico.pt/2026/12/30/newsletter/livre-estilo",
+   "q": "2026-12-30T16:50:15.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "A serra da Estrela não necessita de mais classificações, mas sim de acção, diz a Zero",
+   "v": [
+    "Público"
+   ],
+   "u": "https://www.publico.pt/2026/12/30/azul/noticia/serra-estrela-nao-necessita-classificacoes-zero-2199685",
+   "q": "2026-12-30T16:49:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
    "t": "Como a China quer regulamentar a IA",
    "v": [
     "Folha Mundo"
@@ -3294,15 +3339,35 @@
    "a": "Mundo"
   },
   {
-   "t": "Ano Novo 2027: veja a virada pelo mundo",
+   "t": "No Afeganistão, mais de 2,6 milhões de meninas privadas do direito à educação",
    "v": [
-    "G1 Mundo"
+    "Vatican News"
    ],
-   "u": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
-   "q": "2026-12-30T16:33:39.000Z",
+   "u": "https://www.vaticannews.va/pt/mundo/news/2026-12/afeganistao-mais-2-6-milhoes-meninas-privadas-direito-educacao.html",
+   "q": "2026-12-30T16:36:00.000Z",
    "r": 1,
    "a": "Mundo",
-   "f": "https://s2-g1.glbimg.com/VezZFIMrlctAliEZQByQBAYk-Y8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/c/Eg1jQaSsAoJj1FFQVc8Q/afp-20260101-89dj439-v1-midres-britainnewyear.jpg"
+   "f": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/23/14/1798033624229.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg"
+  },
+  {
+   "t": "Ninguém está preparado para um ciberataque ao banco",
+   "v": [
+    "Público"
+   ],
+   "u": "https://www.publico.pt/2026/12/30/economia/opiniao/ninguem-preparado-ciberataque-banco-2199834",
+   "q": "2026-12-30T16:32:01.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "“O Douro está muito melhor em quase tudo.” E os vinhos dos Douro Boys também",
+   "v": [
+    "Público"
+   ],
+   "u": "https://www.publico.pt/2026/12/30/terroir/noticia/douro-melhor-quase-vinhos-douro-boys-tambem-2198696",
+   "q": "2026-12-30T16:30:00.000Z",
+   "r": 1,
+   "a": "Mundo"
   },
   {
    "t": "Zâmbia quer valorizar pedras preciosas e aposta na formação de lapidadores",
@@ -3312,8 +3377,8 @@
    "u": "https://www.rtp.pt/noticias/mundo/zambia-quer-valorizar-pedras-preciosas-e-aposta-na-formacao-de-lapidadores_v1788615",
    "q": "2026-12-30T16:22:50.000Z",
    "r": 1,
-   "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/images/5c/5c2d67e005aa410073ec4b80dfce78ad_N.jpg?"
+   "f": "https://cdn-images.rtp.pt/icm/images/5c/5c2d67e005aa410073ec4b80dfce78ad_N.jpg?",
+   "a": "Mundo"
   },
   {
    "t": "Lares de idosos ganharam quase 15 mil lugares numa década, mas oferta não acompanhou o envelhecimento da população",
@@ -3375,8 +3440,8 @@
    "u": "https://www.rtp.pt/noticias/pais/ministerio-abre-1-099-vagas-para-novos-especialistas-541-para-medicos-de-familia_n1788604",
    "q": "2026-12-30T16:05:54.000Z",
    "r": 1,
-   "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/noticias/images/78/78eb1a98d48f9d02f2768042251ee5e5.jpg?w=350&q=50&auto=format"
+   "f": "https://cdn-images.rtp.pt/icm/noticias/images/78/78eb1a98d48f9d02f2768042251ee5e5.jpg?w=350&q=50&auto=format",
+   "a": "Mundo"
   },
   {
    "t": "100 anos de Bento XVI: comemorações no Vaticano, na Baviera e no mundo",
@@ -3411,16 +3476,6 @@
    "a": "Mundo"
   },
   {
-   "t": "Homem do jogo: Claudio Echeverri, “ diablito ” à solta",
-   "v": [
-    "Público"
-   ],
-   "u": "https://www.publico.pt/2026/12/30/desporto/noticia/homem-jogo-claudio-echeverri-diablito-solta-2199846",
-   "q": "2026-12-30T15:59:51.000Z",
-   "r": 1,
-   "a": "Mundo"
-  },
-  {
    "t": "Liga despede-se de 2026 com um Estoril-Alverca",
    "v": [
     "RTP"
@@ -3428,8 +3483,29 @@
    "u": "https://www.rtp.pt/noticias/1a-liga/liga-despede-se-de-2026-com-um-estoril-alverca_d1788612",
    "q": "2026-12-30T15:57:37.000Z",
    "r": 1,
+   "f": "https://cdn-images.rtp.pt/icm/noticias/images/b3/b36de28336d579268f05e516c47a03ee?w=350&q=50&rect=0,0,1499,822&auto=format",
+   "a": "Mundo"
+  },
+  {
+   "t": "É possível querer liberdade para Cuba e ser contra Trump, diz jornalista exilado",
+   "v": [
+    "Folha Mundo"
+   ],
+   "u": "https://www1.folha.uol.com.br/mundo/2026/12/e-possivel-querer-liberdade-para-cuba-e-ser-contra-trump-diz-jornalista-exilado.shtml",
+   "q": "2026-12-30T15:49:00.000Z",
+   "r": 1,
+   "a": "Mundo"
+  },
+  {
+   "t": "Imprensa internacional lamenta morte trágica do goleiro Diógenes, que vivia ‘melhor momento da carreira’",
+   "v": [
+    "RFI"
+   ],
+   "u": "https://www.rfi.fr/br/esportes/20261230-imprensa-internacional-lamenta-morte-tr%C3%A1gica-do-goleiro-di%C3%B3genes-que-vivia-melhor-momento-da-carreira",
+   "q": "2026-12-30T15:42:08.000Z",
+   "r": 1,
    "a": "Mundo",
-   "f": "https://cdn-images.rtp.pt/icm/noticias/images/b3/b36de28336d579268f05e516c47a03ee?w=350&q=50&rect=0,0,1499,822&auto=format"
+   "f": "https://s.rfi.fr/media/display/0eedd406-0440-11f2-9b4a-b345180e84f4/w:1024/p:16x9/AFP-20261203-AGIF877082-v1-HighRes-BrazilianChampionshipA2026SantosVsBotafogo.jpg"
   },
   {
    "t": "\"A liderança de Cuba está numa posição de resistência total\"",
@@ -3454,17 +3530,6 @@
    "f": "https://img.iol.pt/image/id/6b35251e0cf2c49bb0c8f8ec/200.jpg"
   },
   {
-   "t": "\"Não estou a ver o Sporting recuperar, nem o Benfica a perder 10 pontos\"",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/videos/nao-estou-a-ver-o-sporting-recuperar-nem-o-benfica-a-perder-10-pontos/6b3525140cf2176bbb4132d0",
-   "q": "2026-12-30T15:36:00.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b352712d34e6bd88742d05c/200.jpg"
-  },
-  {
    "t": "Cacique Raoni, Bonnie Tyler, Clint Eastwood, Zuenir Ventura, Warren Buffett... As mortes que marcaram 2026",
    "v": [
     "BBC News Brasil"
@@ -3474,38 +3539,6 @@
    "r": 1,
    "a": "Mundo",
    "f": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4544/live/89f61300-0465-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "t": "“Ainda há uma margem para o Sporting chegar ao segundo lugar”",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/videos/ainda-ha-uma-margem-para-o-sporting-chegar-ao-segundo-lugar/6b3523880cf2176bbb4132cc",
-   "q": "2026-12-30T15:30:00.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b3526bfd34e825221a133f4/200.jpg"
-  },
-  {
-   "t": "“O dérbi deixou o Sporting em clima de pré-temporada”",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/videos/o-derbi-deixou-o-sporting-em-clima-de-pre-temporada/6b3522e70cf26fcef58ba356",
-   "q": "2026-12-30T15:27:00.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b352661d34e825221a133f3/200.jpg"
-  },
-  {
-   "t": "Biografia Sensorial: Penamacor, uma vila à espera da meia-noite",
-   "v": [
-    "Público"
-   ],
-   "u": "https://www.publico.pt/2026/12/30/impar/opiniao/biografia-sensorial-penamacor-vila-espera-meianoite-2199811",
-   "q": "2026-12-30T15:25:19.000Z",
-   "r": 1,
-   "a": "Mundo"
   },
   {
    "t": "Retirada da ONU do sul do Líbano ameaça deixar região ocupada por Israel sem supervisão internacional",
@@ -3519,16 +3552,6 @@
    "f": "https://s.rfi.fr/media/display/1a3d174e-d47b-11f1-9fc1-1beafce15fea/w:1024/p:16x9/000-D36J2G3.jpg"
   },
   {
-   "t": "De olho nos caças F-35, Turquia diz que os sistemas antimíssil russos S-400 já saíram do país",
-   "v": [
-    "Público"
-   ],
-   "u": "https://www.publico.pt/2026/12/30/mundo/noticia/olho-cacas-f35-turquia-sistemas-antimissil-russos-s400-ja-sairam-pais-2199826",
-   "q": "2026-12-30T15:12:38.000Z",
-   "r": 1,
-   "a": "Mundo"
-  },
-  {
    "t": "Trump ironiza compra do Canal do Panamá, e presidente panamenho reage",
    "v": [
     "Folha Mundo"
@@ -3539,17 +3562,6 @@
    "a": "Mundo"
   },
   {
-   "t": "Díaz-Canel: não estamos dispostos a \"render-nos, a ajoelhar-nos\" perante os EUA",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/cuba/ataque-a-cuba/diaz-canel-nao-estamos-dispostos-a-render-nos-a-ajoelhar-nos-perante-os-eua/20261230/6b351c190cf2bb75e800f1da",
-   "q": "2026-12-30T14:59:22.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b351bd90cf2176bbb4132a5/200.jpg"
-  },
-  {
    "t": "Ação dos EUA em Cuba dá protagonismo a Rubio, mas ameaça seus planos presidenciais para 2028",
    "v": [
     "Folha Mundo"
@@ -3558,17 +3570,6 @@
    "q": "2026-12-30T14:48:00.000Z",
    "r": 1,
    "a": "Mundo"
-  },
-  {
-   "t": "Pistorius escondeu plano militar secreto antes da chegada ao poder da AfD. \"Plano Operativo Alemanha\" tem instruções claras em caso de guerra",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/boris-pistorius/afd/pistorius-escondeu-plano-militar-secreto-antes-da-chegada-ao-poder-da-afd-plano-operativo-alemanha-tem-instrucoes-claras-em-caso-de-guerra/20261230/6b3513020cf2bb75e800f1c3",
-   "q": "2026-12-30T14:19:45.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/63da87800cf2c84d7fc5f736/200.jpg"
   },
   {
    "t": "Trump envia representante especial e embaixador para a posse de Lula",
@@ -3610,28 +3611,6 @@
    "r": 1,
    "a": "Mundo",
    "f": "https://s.rfi.fr/media/display/3ccb9314-0435-11f2-b0f1-b345180e84f4/w:1024/p:16x9/2026-12-07T204740Z-1774759296-RC273PA0WQHO-RTRMADP-3-BRAZIL-ECONOMY.jpg"
-  },
-  {
-   "t": "Corpo de Diógenes Vinicius encontrado",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/geral/20261230/corpo-diogenes-vinicius-encontrado/20261230/6b3500030cf26fcef58ba2da",
-   "q": "2026-12-30T12:58:43.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b34480ed34e825221a13373/200.jpg"
-  },
-  {
-   "t": "Como Cuba está a marcar as diferenças entre dois homens que podem decidir as eleições de 2028",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/cuba/marco-rubio/como-cuba-esta-a-marcar-as-diferencas-entre-dois-homens-que-podem-decidir-as-eleicoes-de-2028/20261230/6b34f74c0cf2176bbb41322b",
-   "q": "2026-12-30T12:31:00.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b34f91cd34e6bd88742d01e/200.jpg"
   },
   {
    "t": "\"Donne Chiesa Mondo\": crianças-soldado, duas vezes vítimas",
@@ -3678,17 +3657,6 @@
    "f": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNICEF_Ecuador.jpg/image560x340cropped.jpg"
   },
   {
-   "t": "Tugan Sokhiev, o maestro russo que não quer ser responsabilizado pelas ações de Putin",
-   "v": [
-    "CNN Portugal"
-   ],
-   "u": "https://cnnportugal.iol.pt/guerra/ucrania/tugan-sokhiev-o-maestro-russo-nao-quer-ser-responsabilizado-pelas-acoes-de-putin/20261230/6b34e5e20cf2bb75e800f137",
-   "q": "2026-12-30T11:41:19.000Z",
-   "r": 1,
-   "a": "Mundo",
-   "f": "https://img.iol.pt/image/id/6b34e70b0cf2176bbb41320e/200.jpg"
-  },
-  {
    "t": "Dois jovens jesuítas, uma mesma vocação: viver para a maior glória de Deus",
    "v": [
     "Vatican News"
@@ -3720,6 +3688,28 @@
    "r": 1,
    "a": "Mundo",
    "f": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/29/jira-18.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg"
+  },
+  {
+   "t": "Site da Assembleia Nacional da França fica fora do ar após sofrer ciberataque",
+   "v": [
+    "RFI"
+   ],
+   "u": "https://www.rfi.fr/br/fran%C3%A7a/20261230-site-da-assembleia-nacional-da-fran%C3%A7a-fica-fora-do-ar-ap%C3%B3s-sofrer-ciberataque",
+   "q": "2026-12-30T10:46:21.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://s.rfi.fr/media/display/5645a778-b646-11f0-ad26-005056a97e36/w:1024/p:16x9/AP24185569190426-1.jpg"
+  },
+  {
+   "t": "México, faleceu o cardeal Arizmendi Esquivel. Leão: um “pai” para os povos indígenas",
+   "v": [
+    "Vatican News"
+   ],
+   "u": "https://www.vaticannews.va/pt/vaticano/news/2026-12/morte-cardeal-esquivel.html",
+   "q": "2026-12-30T10:41:00.000Z",
+   "r": 1,
+   "a": "Mundo",
+   "f": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/jira-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg"
   }
  ]
 }
