@@ -20,9 +20,14 @@ const VAZIAS=new Set("para pela pelo com como que quem onde mais menos após ent
 const limpa=s=>(s||"").replace(/<!\[CDATA\[|\]\]>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/<[^>]*>/g," ").replace(/&quot;/g,'"').replace(/&#0?39;|&apos;/g,"'").replace(/&nbsp;/g," ").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n)).replace(/&amp;/g,"&").replace(/\s+/g," ").trim();
 const tag=(x,t)=>(x.match(new RegExp("<"+t+"(?:\\s[^>]*)?>([\\s\\S]*?)</"+t+">"))||[])[1];
 const quando=s=>{const t=Date.parse(limpa(s).replace(/^\S+,\s*/,"").replace(/\bDez\b/,"Dec").replace(/\bFev\b/,"Feb").replace(/\bAbr\b/,"Apr").replace(/\bMai\b/,"May").replace(/\bAgo\b/,"Aug").replace(/\bSet\b/,"Sep").replace(/\bOut\b/,"Oct"));return isNaN(t)?null:t};
+// foto que o próprio site manda no RSS (só o endereço; cópia de fotoDoItem em radar-criar.js)
+function fotoDoItem(x){const s=x.replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&amp;/g,"&").replace(/&amp;|&#0*38;/g,"&"),L=[...s.matchAll(/<(?:media:content|media:thumbnail|enclosure)\b[^>]*?\burl="([^"]+)"|<img\b[^>]*?\bsrc="([^"]+)"|<(?:imagem-destaque|image|url)>\s*(https:[^<\s]+)/gi)].map(m=>m[1]||m[2]||m[3]);
+ return L.find(u=>/^https:\/\/[^\s"'<>]{8,400}$/.test(u)&&!/emoji|logo|default|icon|avatar|gravatar|pixel|feedburner|\.(svg|gif|mp4|mp3|m3u8)(\?|$)/i.test(u))||""}
 const chaves=t=>new Set(t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").match(/[a-z0-9]{4,}/g)?.filter(p=>!VAZIAS.has(p))||[]);
 async function le([nome,url,area]){try{const r=await fetch(url,{signal:AbortSignal.timeout(15000),headers:{"User-Agent":"Mozilla/5.0"}});if(!r.ok)throw new Error("HTTP "+r.status);const b=await r.arrayBuffer(),ini=new TextDecoder("latin1").decode(b.slice(0,200)),cs=/iso-8859-1|windows-1252/i.test(ini+r.headers.get("content-type"))?"windows-1252":"utf-8",x=new TextDecoder(cs).decode(b);
- return (x.match(/<item[\s>][\s\S]*?<\/item>/g)||[]).slice(0,60).map(i=>({nome,area,titulo:limpa(tag(i,"title")),link:limpa(tag(i,"link")).replace(/^https:\/\/redir\.folha[^*]*\*/,""),t:quando(tag(i,"pubDate")||""),resumo:limpa(tag(i,"description")).slice(0,280)}))}
+ const I=(x.match(/<item[\s>][\s\S]*?<\/item>/g)||[]).slice(0,60).map(i=>({nome,area,titulo:limpa(tag(i,"title")),link:limpa(tag(i,"link")).replace(/^https:\/\/redir\.folha[^*]*\*/,""),t:quando(tag(i,"pubDate")||""),resumo:limpa(tag(i,"description")).slice(0,280),foto:fotoDoItem(i)})),n={};
+ // a mesma imagem em 3 notícias ou mais é banner do site, não foto da notícia
+ I.forEach(i=>{n[i.foto]=(n[i.foto]||0)+1});I.forEach(i=>{if(n[i.foto]>2)i.foto=""});return I}
  catch(e){console.error("feed fora:",nome,e.message);return []}}
 async function recentes(feeds,horas){const agora=Date.now();return (await Promise.all(feeds.map(le))).flat().filter(i=>i.titulo&&!/^previsão do tempo/i.test(i.titulo)&&/^https:/.test(i.link)&&i.t&&i.t<agora+36e5&&agora-i.t<horas*36e5)}
 // repercussão: o mesmo assunto em vários veículos (3 palavras fortes em comum)
@@ -31,7 +36,7 @@ function agrupa(L){const G=[];L.sort((a,b)=>b.t-a.t).forEach(i=>{const k=chaves(
 // Veículo que não respondeu agora continua com os títulos da leitura anterior, enquanto estiverem no prazo
 async function manchetes(){const outro=process.argv[3],arq=outro||new URL("../radar.json",import.meta.url),d=outro&&!existsSync(outro)?{}:JSON.parse(readFileSync(arq,"utf8")),velhas=Array.isArray(d.manchetes)?d.manchetes:[];
  const ler=async(area,horas,porV,max)=>{const L=await recentes(FEEDS.filter(f=>f[2]===area),horas),n={},vivos=new Set(L.map(i=>i.nome)),extra=area==="Região"?{}:{a:area};
-  const M=agrupa(L).map(({itens:I})=>({t:I[0].titulo.slice(0,180),v:[...new Set(I.map(i=>i.nome))].slice(0,5),u:I[0].link,q:new Date(I[0].t).toISOString(),r:conta(I),...extra,...(area==="Região"&&I.some(i=>PERTO.test(i.titulo+" "+i.resumo))?{perto:1}:{})}));
+  const M=agrupa(L).map(({itens:I})=>({t:I[0].titulo.slice(0,180),v:[...new Set(I.map(i=>i.nome))].slice(0,5),u:I[0].link,q:new Date(I[0].t).toISOString(),r:conta(I),...extra,...(p=>p?{f:p.foto,...(p.nome!==I[0].nome?{fn:p.nome}:{})}:{})(I.find(i=>i.foto)),...(area==="Região"&&I.some(i=>PERTO.test(i.titulo+" "+i.resumo))?{perto:1}:{})}));
   const ja=new Set(M.map(m=>m.u)),nomes=new Set(FEEDS.filter(f=>f[2]===area).map(f=>f[0]));
   M.push(...velhas.filter(m=>nomes.has(m.v[0])&&!m.v.some(v=>vivos.has(v))&&!ja.has(m.u)&&Date.now()-Date.parse(m.q)<horas*36e5).map(({a,...m})=>({...m,...extra})));
   return {M:M.sort((a,b)=>(b.perto||0)-(a.perto||0)||b.r-a.r||(b.q>a.q?1:-1)).filter(m=>(n[m.v[0]]=(n[m.v[0]]||0)+1)<=porV).slice(0,max),s:vivos.size}};
@@ -55,7 +60,7 @@ function confere(){const e=[],d=JSON.parse(readFileSync(new URL("../radar.json",
   if(m.img&&(!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(m.img.url)||!m.img.credito||!/^https:\/\/commons\.wikimedia\.org\//.test(m.img.pagina)))e.push(m.id+": img precisa de url, pagina e credito da Wikimedia");
   if(!Number.isInteger(m.rep)||m.rep<1||m.rep>40)e.push(m.id+": falta \"rep\": quantidade de veículos que deram o assunto (o número de \"veiculos\" na coleta)");
   if(!Array.isArray(m.fontes)||!m.fontes.length||m.fontes.some(f=>!f.n||!/^https:\/\//.test(f.u)))e.push(m.id+": fontes com nome e link https")});
- if(d.manchetes!==undefined&&(!Array.isArray(d.manchetes)||d.manchetes.length>340||d.manchetes.some(m=>!m.t||m.t.length>180||!/^https:\/\//.test(m.u)||!Array.isArray(m.v)||!m.v.length||isNaN(Date.parse(m.q))||!(m.r>=1))))e.push("manchetes inválidas: rode de novo o comando manchetes");
+ if(d.manchetes!==undefined&&(!Array.isArray(d.manchetes)||d.manchetes.length>340||d.manchetes.some(m=>!m.t||m.t.length>180||!/^https:\/\//.test(m.u)||!Array.isArray(m.v)||!m.v.length||isNaN(Date.parse(m.q))||!(m.r>=1)||(m.f&&!/^https:\/\//.test(m.f)))))e.push("manchetes inválidas: rode de novo o comando manchetes");
  if(e.length){console.error(e.join("\n"));process.exit(1)}console.log("radar.json ok:",d.materias.length,"matérias")}
 // fotos livres (Wikimedia Commons) para as matérias ainda sem "img": uma busca a cada 10 s, porque o acervo limita buscas seguidas
 async function fotos(){const d=JSON.parse(readFileSync(new URL("../radar.json",import.meta.url),"utf8")),sai=[],cache={};
